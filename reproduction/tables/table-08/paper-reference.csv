@@ -1,0 +1,101 @@
+case,metric,unit,variant,author,paper
+22/3/0/left/1,concept_match,binary,fresh,1,"Table 8, concept pullover sweater"
+22/3/0/left/1,weight,coefficient,fresh,0.1905,Table 8
+22/3/0/left/2,concept_match,binary,fresh,1,"Table 8, concept necklacings"
+22/3/0/left/2,weight,coefficient,fresh,0.1726,Table 8
+22/3/0/left/3,concept_match,binary,fresh,1,"Table 8, concept museum bust"
+22/3/0/left/3,weight,coefficient,fresh,0.172,Table 8
+22/3/0/left/4,concept_match,binary,fresh,1,"Table 8, concept water on chest"
+22/3/0/left/4,weight,coefficient,fresh,0.1484,Table 8
+22/3/0/left/5,concept_match,binary,fresh,1,"Table 8, concept on chest"
+22/3/0/left/5,weight,coefficient,fresh,0.1204,Table 8
+22/3/0/right/1,concept_match,binary,fresh,1,"Table 8, concept frieze pants"
+22/3/0/right/1,weight,coefficient,fresh,0.1977,Table 8
+22/3/0/right/2,concept_match,binary,fresh,1,"Table 8, concept pair of short pantlegs"
+22/3/0/right/2,weight,coefficient,fresh,0.1654,Table 8
+22/3/0/right/3,concept_match,binary,fresh,1,"Table 8, concept curtains"
+22/3/0/right/3,weight,coefficient,fresh,0.158,Table 8
+22/3/0/right/4,concept_match,binary,fresh,1,"Table 8, concept classic pants"
+22/3/0/right/4,weight,coefficient,fresh,0.1186,Table 8
+22/3/0/right/5,concept_match,binary,fresh,1,"Table 8, concept summer trousers"
+22/3/0/right/5,weight,coefficient,fresh,0.1148,Table 8
+22/3/1/left/1,concept_match,binary,fresh,1,"Table 8, concept long jacket"
+22/3/1/left/1,weight,coefficient,fresh,0.1569,Table 8
+22/3/1/left/2,concept_match,binary,fresh,1,"Table 8, concept invite job applications"
+22/3/1/left/2,weight,coefficient,fresh,0.146,Table 8
+22/3/1/left/3,concept_match,binary,fresh,1,"Table 8, concept card case"
+22/3/1/left/3,weight,coefficient,fresh,0.1157,Table 8
+22/3/1/left/4,concept_match,binary,fresh,1,"Table 8, concept invitation card"
+22/3/1/left/4,weight,coefficient,fresh,0.0733,Table 8
+22/3/1/left/5,concept_match,binary,fresh,1,"Table 8, concept pc card"
+22/3/1/left/5,weight,coefficient,fresh,0.0571,Table 8
+22/3/1/right/1,concept_match,binary,fresh,1,"Table 8, concept shirt arm"
+22/3/1/right/1,weight,coefficient,fresh,0.304,Table 8
+22/3/1/right/2,concept_match,binary,fresh,1,"Table 8, concept nest table"
+22/3/1/right/2,weight,coefficient,fresh,0.1871,Table 8
+22/3/1/right/3,concept_match,binary,fresh,1,"Table 8, concept tablebases"
+22/3/1/right/3,weight,coefficient,fresh,0.1627,Table 8
+22/3/1/right/4,concept_match,binary,fresh,1,"Table 8, concept tabletopped"
+22/3/1/right/4,weight,coefficient,fresh,0.1433,Table 8
+22/3/1/right/5,concept_match,binary,fresh,1,"Table 8, concept table"
+22/3/1/right/5,weight,coefficient,fresh,0.063,Table 8
+22/3/2/left/1,concept_match,binary,fresh,1,"Table 8, concept open fence"
+22/3/2/left/1,weight,coefficient,fresh,0.1835,Table 8
+22/3/2/left/2,concept_match,binary,fresh,1,"Table 8, concept wig head"
+22/3/2/left/2,weight,coefficient,fresh,0.1754,Table 8
+22/3/2/left/3,concept_match,binary,fresh,1,"Table 8, concept hearing"
+22/3/2/left/3,weight,coefficient,fresh,0.1661,Table 8
+22/3/2/left/4,concept_match,binary,fresh,1,"Table 8, concept earsies"
+22/3/2/left/4,weight,coefficient,fresh,0.1175,Table 8
+22/3/2/left/5,concept_match,binary,fresh,1,"Table 8, concept human ears"
+22/3/2/left/5,weight,coefficient,fresh,0.0388,Table 8
+22/3/2/right/1,concept_match,binary,fresh,1,"Table 8, concept iliotibial band"
+22/3/2/right/1,weight,coefficient,fresh,0.2007,Table 8
+22/3/2/right/2,concept_match,binary,fresh,1,"Table 8, concept dress and skirts"
+22/3/2/right/2,weight,coefficient,fresh,0.1926,Table 8
+22/3/2/right/3,concept_match,binary,fresh,1,"Table 8, concept shirtdress"
+22/3/2/right/3,weight,coefficient,fresh,0.1881,Table 8
+22/3/2/right/4,concept_match,binary,fresh,1,"Table 8, concept drawer under telephone"
+22/3/2/right/4,weight,coefficient,fresh,0.1648,Table 8
+22/3/2/right/5,concept_match,binary,fresh,1,"Table 8, concept under dress"
+22/3/2/right/5,weight,coefficient,fresh,0.1175,Table 8
+22/3/3/left/1,concept_match,binary,fresh,1,"Table 8, concept backpack"
+22/3/3/left/1,weight,coefficient,fresh,0.1874,Table 8
+22/3/3/left/2,concept_match,binary,fresh,1,"Table 8, concept hairpin for bun"
+22/3/3/left/2,weight,coefficient,fresh,0.1719,Table 8
+22/3/3/left/3,concept_match,binary,fresh,1,"Table 8, concept shoulder blade"
+22/3/3/left/3,weight,coefficient,fresh,0.1514,Table 8
+22/3/3/left/4,concept_match,binary,fresh,1,"Table 8, concept back tee"
+22/3/3/left/4,weight,coefficient,fresh,0.1467,Table 8
+22/3/3/left/5,concept_match,binary,fresh,1,"Table 8, concept pin back hair"
+22/3/3/left/5,weight,coefficient,fresh,0.1119,Table 8
+22/3/3/right/1,concept_match,binary,fresh,1,"Table 8, concept facial"
+22/3/3/right/1,weight,coefficient,fresh,0.1993,Table 8
+22/3/3/right/2,concept_match,binary,fresh,1,"Table 8, concept inregisters"
+22/3/3/right/2,weight,coefficient,fresh,0.1785,Table 8
+22/3/3/right/3,concept_match,binary,fresh,1,"Table 8, concept polydactylies"
+22/3/3/right/3,weight,coefficient,fresh,0.1489,Table 8
+22/3/3/right/4,concept_match,binary,fresh,1,"Table 8, concept feet touch cold floor"
+22/3/3/right/4,weight,coefficient,fresh,0.1425,Table 8
+22/3/3/right/5,concept_match,binary,fresh,1,"Table 8, concept foot"
+22/3/3/right/5,weight,coefficient,fresh,0.0561,Table 8
+22/3/4/left/1,concept_match,binary,fresh,1,"Table 8, concept ceiling floor"
+22/3/4/left/1,weight,coefficient,fresh,0.177,Table 8
+22/3/4/left/2,concept_match,binary,fresh,1,"Table 8, concept outdoor ceiling"
+22/3/4/left/2,weight,coefficient,fresh,0.117,Table 8
+22/3/4/left/3,concept_match,binary,fresh,1,"Table 8, concept ceiling under roof"
+22/3/4/left/3,weight,coefficient,fresh,0.0685,Table 8
+22/3/4/left/4,concept_match,binary,fresh,1,"Table 8, concept something ceiling"
+22/3/4/left/4,weight,coefficient,fresh,0.0683,Table 8
+22/3/4/left/5,concept_match,binary,fresh,1,"Table 8, concept ceiling"
+22/3/4/left/5,weight,coefficient,fresh,0.0138,Table 8
+22/3/4/right/1,concept_match,binary,fresh,1,"Table 8, concept controlling wrist"
+22/3/4/right/1,weight,coefficient,fresh,0.1977,Table 8
+22/3/4/right/2,concept_match,binary,fresh,1,"Table 8, concept short jacket"
+22/3/4/right/2,weight,coefficient,fresh,0.1939,Table 8
+22/3/4/right/3,concept_match,binary,fresh,1,"Table 8, concept cool tankards"
+22/3/4/right/3,weight,coefficient,fresh,0.1829,Table 8
+22/3/4/right/4,concept_match,binary,fresh,1,"Table 8, concept small mug"
+22/3/4/right/4,weight,coefficient,fresh,0.1414,Table 8
+22/3/4/right/5,concept_match,binary,fresh,1,"Table 8, concept wrist timepiece"
+22/3/4/right/5,weight,coefficient,fresh,0.086,Table 8

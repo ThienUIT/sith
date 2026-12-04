@@ -1,0 +1,97 @@
+case,metric,unit,variant,author,paper
+23/11/0/left/1,concept_match,binary,fresh,1,"Table 12, concept c t splice"
+23/11/0/left/1,weight,coefficient,fresh,0.1914,Table 12
+23/11/0/left/2,concept_match,binary,fresh,1,"Table 12, concept cjd"
+23/11/0/left/2,weight,coefficient,fresh,0.1284,Table 12
+23/11/0/left/3,concept_match,binary,fresh,1,"Table 12, concept csdl"
+23/11/0/left/3,weight,coefficient,fresh,0.0907,Table 12
+23/11/0/left/4,concept_match,binary,fresh,1,"Table 12, concept cpsa"
+23/11/0/left/4,weight,coefficient,fresh,0.0829,Table 12
+23/11/0/left/5,concept_match,binary,fresh,1,"Table 12, concept cpsu"
+23/11/0/left/5,weight,coefficient,fresh,0.0688,Table 12
+23/11/0/right/1,concept_match,binary,fresh,1,"Table 12, concept mcos"
+23/11/0/right/1,weight,coefficient,fresh,0.0904,Table 12
+23/11/0/right/2,concept_match,binary,fresh,1,"Table 12, concept msfc"
+23/11/0/right/2,weight,coefficient,fresh,0.0805,Table 12
+23/11/0/right/3,concept_match,binary,fresh,1,"Table 12, concept mvcs"
+23/11/0/right/3,weight,coefficient,fresh,0.0779,Table 12
+23/11/0/right/4,concept_match,binary,fresh,1,"Table 12, concept mcls"
+23/11/0/right/4,weight,coefficient,fresh,0.0678,Table 12
+23/11/0/right/5,concept_match,binary,fresh,1,"Table 12, concept μcs"
+23/11/0/right/5,weight,coefficient,fresh,0.0656,Table 12
+23/11/1/left/1,concept_match,binary,fresh,1,"Table 12, concept surname ma"
+23/11/1/left/1,weight,coefficient,fresh,0.1616,Table 12
+23/11/1/left/2,concept_match,binary,fresh,1,"Table 12, concept msw"
+23/11/1/left/2,weight,coefficient,fresh,0.1225,Table 12
+23/11/1/left/3,concept_match,binary,fresh,1,"Table 12, concept vsv marv"
+23/11/1/left/3,weight,coefficient,fresh,0.0733,Table 12
+23/11/1/left/4,concept_match,binary,fresh,1,"Table 12, concept μsv"
+23/11/1/left/4,weight,coefficient,fresh,0.0496,Table 12
+23/11/1/right/1,concept_match,binary,fresh,1,"Table 12, concept p adic numbers"
+23/11/1/right/1,weight,coefficient,fresh,0.1837,Table 12
+23/11/1/right/2,concept_match,binary,fresh,1,"Table 12, concept fims"
+23/11/1/right/2,weight,coefficient,fresh,0.1502,Table 12
+23/11/1/right/3,concept_match,binary,fresh,1,"Table 12, concept pcas"
+23/11/1/right/3,weight,coefficient,fresh,0.1478,Table 12
+23/11/1/right/4,concept_match,binary,fresh,1,"Table 12, concept pbem"
+23/11/1/right/4,weight,coefficient,fresh,0.1368,Table 12
+23/11/2/left/1,concept_match,binary,fresh,1,"Table 12, concept dilli bags"
+23/11/2/left/1,weight,coefficient,fresh,0.172,Table 12
+23/11/2/left/2,concept_match,binary,fresh,1,"Table 12, concept ohle"
+23/11/2/left/2,weight,coefficient,fresh,0.1633,Table 12
+23/11/2/left/3,concept_match,binary,fresh,1,"Table 12, concept dalk"
+23/11/2/left/3,weight,coefficient,fresh,0.1148,Table 12
+23/11/2/left/4,concept_match,binary,fresh,1,"Table 12, concept dillies"
+23/11/2/left/4,weight,coefficient,fresh,0.0817,Table 12
+23/11/2/left/5,concept_match,binary,fresh,1,"Table 12, concept dalks"
+23/11/2/left/5,weight,coefficient,fresh,0.0614,Table 12
+23/11/2/right/1,concept_match,binary,fresh,1,"Table 12, concept isopolitical"
+23/11/2/right/1,weight,coefficient,fresh,0.1671,Table 12
+23/11/2/right/2,concept_match,binary,fresh,1,"Table 12, concept isonyms"
+23/11/2/right/2,weight,coefficient,fresh,0.1439,Table 12
+23/11/2/right/3,concept_match,binary,fresh,1,"Table 12, concept isoniazid"
+23/11/2/right/3,weight,coefficient,fresh,0.1303,Table 12
+23/11/2/right/4,concept_match,binary,fresh,1,"Table 12, concept isonym"
+23/11/2/right/4,weight,coefficient,fresh,0.039,Table 12
+23/11/2/right/5,concept_match,binary,fresh,1,"Table 12, concept isonymic"
+23/11/2/right/5,weight,coefficient,fresh,0.0082,Table 12
+23/11/3/left/1,concept_match,binary,fresh,1,"Table 12, concept linnaean taxonomy"
+23/11/3/left/1,weight,coefficient,fresh,0.2169,Table 12
+23/11/3/left/2,concept_match,binary,fresh,1,"Table 12, concept lccns"
+23/11/3/left/2,weight,coefficient,fresh,0.1738,Table 12
+23/11/3/left/3,concept_match,binary,fresh,1,"Table 12, concept uaw"
+23/11/3/left/3,weight,coefficient,fresh,0.1724,Table 12
+23/11/3/left/4,concept_match,binary,fresh,1,"Table 12, concept limans"
+23/11/3/left/4,weight,coefficient,fresh,0.1192,Table 12
+23/11/3/left/5,concept_match,binary,fresh,1,"Table 12, concept lccn"
+23/11/3/left/5,weight,coefficient,fresh,0.0164,Table 12
+23/11/3/right/1,concept_match,binary,fresh,1,"Table 12, concept sci information"
+23/11/3/right/1,weight,coefficient,fresh,0.1868,Table 12
+23/11/3/right/2,concept_match,binary,fresh,1,"Table 12, concept skil"
+23/11/3/right/2,weight,coefficient,fresh,0.1837,Table 12
+23/11/3/right/3,concept_match,binary,fresh,1,"Table 12, concept sacrococcygeal fistula"
+23/11/3/right/3,weight,coefficient,fresh,0.1702,Table 12
+23/11/3/right/4,concept_match,binary,fresh,1,"Table 12, concept splotchiness"
+23/11/3/right/4,weight,coefficient,fresh,0.1547,Table 12
+23/11/3/right/5,concept_match,binary,fresh,1,"Table 12, concept stelliform"
+23/11/3/right/5,weight,coefficient,fresh,0.1277,Table 12
+23/11/4/left/1,concept_match,binary,fresh,1,"Table 12, concept c t fart"
+23/11/4/left/1,weight,coefficient,fresh,0.1888,Table 12
+23/11/4/left/2,concept_match,binary,fresh,1,"Table 12, concept filial child"
+23/11/4/left/2,weight,coefficient,fresh,0.1805,Table 12
+23/11/4/left/3,concept_match,binary,fresh,1,"Table 12, concept fnma"
+23/11/4/left/3,weight,coefficient,fresh,0.1659,Table 12
+23/11/4/left/4,concept_match,binary,fresh,1,"Table 12, concept feal"
+23/11/4/left/4,weight,coefficient,fresh,0.1173,Table 12
+23/11/4/left/5,concept_match,binary,fresh,1,"Table 12, concept fulah"
+23/11/4/left/5,weight,coefficient,fresh,0.0979,Table 12
+23/11/4/right/1,concept_match,binary,fresh,1,"Table 12, concept dioxin"
+23/11/4/right/1,weight,coefficient,fresh,0.1743,Table 12
+23/11/4/right/2,concept_match,binary,fresh,1,"Table 12, concept disenvelopment"
+23/11/4/right/2,weight,coefficient,fresh,0.1489,Table 12
+23/11/4/right/3,concept_match,binary,fresh,1,"Table 12, concept dbcs"
+23/11/4/right/3,weight,coefficient,fresh,0.1391,Table 12
+23/11/4/right/4,concept_match,binary,fresh,1,"Table 12, concept dasc"
+23/11/4/right/4,weight,coefficient,fresh,0.1074,Table 12
+23/11/4/right/5,concept_match,binary,fresh,1,"Table 12, concept dohcs"
+23/11/4/right/5,weight,coefficient,fresh,0.0598,Table 12

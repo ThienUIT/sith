@@ -1,0 +1,18 @@
+{
+  "source_commit": "f728c732130a80f8c625831233598318e15cb23c",
+  "head-normalization": {
+    "data/dictionaries/conceptnet.txt": "006e2db8e2fabe32323afc9073861229fcba8a893f7045ace947aa4ed9c1d3b1",
+    "data/models/ViT-L-14/laion2b_s32b_b82k/dictionaries/conceptnet.pt": "2bc56d13b8a699803215acb7acee470a679cbfe1203dc98c9c7fe6e46b785243",
+    "data/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-20_right_foldln_conceptnet_comp-0.3_sparsity-5.pt": "8a94783c0d6f514be7631749a9e8e26042afb9618bd039f7d757c3b396b4b438",
+    "data/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-21_right_foldln_conceptnet_comp-0.3_sparsity-5.pt": "7862db1f605cbfca601c9e9da32747c7d98945794d058e1687037c63f25b129e",
+    "data/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-22_right_foldln_conceptnet_comp-0.3_sparsity-5.pt": "3ff95ce1efa40f33ef6f4b624eaa08014d01dadd9b1e3cbaf152dac374c1257e",
+    "data/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-23_right_foldln_conceptnet_comp-0.3_sparsity-5.pt": "9ea4db02f9e7d1561dfe68de3e155c4e49a23f0ebfda37c85ea4cb648be111c9",
+    "data/flowers-102/split_coop.csv": "d19f0490dd90b7a3b4f822daffb23e96c993ba35751bb9bfb183d39e762fbc56",
+    "data/dtd/split_coop.csv": "ba6d6a515136130f176dba6bf8e26100344eae3627172e468f453a87dcd500c8",
+    "data/fgvc-aircraft-2013b/data/images_variant_test.txt": "06b5f65d559c399d6887d660dcec09dbf661576c0f3bd85e981e976b2bed3511",
+    "data/stanford-cars/labels.csv": "cbc532dd9748948e53db6c0e793bc9373ca2247e3643691d803bee21f507a71b",
+    "data/stanford-cars/metadata.csv": "793f2a1372306ae048d07c01057aee1ff693ebcaee9a84bc191de9d5c7002542",
+    "data/stanford-cars/split_coop.csv": "86d28c0564fc422629d7d20deee3d0794f3ffbc13acb3d65d4fd9fc90e395550"
+  },
+  "weight_sha256": "0fce40ac684817a17ab8aa6014f0a933f602effa13a41c2618b6716667974e09"
+}

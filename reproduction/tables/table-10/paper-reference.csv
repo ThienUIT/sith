@@ -1,0 +1,99 @@
+case,metric,unit,variant,author,paper
+23/4/0/left/1,concept_match,binary,fresh,1,"Table 10, concept group of groups of women"
+23/4/0/left/1,weight,coefficient,fresh,0.2365,Table 10
+23/4/0/left/2,concept_match,binary,fresh,1,"Table 10, concept saint agnes eves"
+23/4/0/left/2,weight,coefficient,fresh,0.2199,Table 10
+23/4/0/left/3,concept_match,binary,fresh,1,"Table 10, concept women's writing"
+23/4/0/left/3,weight,coefficient,fresh,0.1835,Table 10
+23/4/0/left/4,concept_match,binary,fresh,1,"Table 10, concept girlswear"
+23/4/0/left/4,weight,coefficient,fresh,0.167,Table 10
+23/4/0/left/5,concept_match,binary,fresh,1,"Table 10, concept business girl"
+23/4/0/left/5,weight,coefficient,fresh,0.1587,Table 10
+23/4/0/right/1,concept_match,binary,fresh,1,"Table 10, concept father and son"
+23/4/0/right/1,weight,coefficient,fresh,0.1844,Table 10
+23/4/0/right/2,concept_match,binary,fresh,1,"Table 10, concept men's aesthetic"
+23/4/0/right/2,weight,coefficient,fresh,0.1623,Table 10
+23/4/0/right/3,concept_match,binary,fresh,1,"Table 10, concept gay male s"
+23/4/0/right/3,weight,coefficient,fresh,0.153,Table 10
+23/4/0/right/4,concept_match,binary,fresh,1,"Table 10, concept groomsmen"
+23/4/0/right/4,weight,coefficient,fresh,0.1394,Table 10
+23/4/0/right/5,concept_match,binary,fresh,1,"Table 10, concept sexy guys"
+23/4/0/right/5,weight,coefficient,fresh,0.0826,Table 10
+23/4/1/left/1,concept_match,binary,fresh,1,"Table 10, concept young boy"
+23/4/1/left/1,weight,coefficient,fresh,0.1956,Table 10
+23/4/1/left/2,concept_match,binary,fresh,1,"Table 10, concept solo comedian"
+23/4/1/left/2,weight,coefficient,fresh,0.1526,Table 10
+23/4/1/left/3,concept_match,binary,fresh,1,"Table 10, concept child in camp"
+23/4/1/left/3,weight,coefficient,fresh,0.144,Table 10
+23/4/1/left/4,concept_match,binary,fresh,1,"Table 10, concept juvenile vagrant"
+23/4/1/left/4,weight,coefficient,fresh,0.1348,Table 10
+23/4/1/left/5,concept_match,binary,fresh,1,"Table 10, concept transit worker"
+23/4/1/left/5,weight,coefficient,fresh,0.1348,Table 10
+23/4/1/right/1,concept_match,binary,fresh,1,"Table 10, concept unhappy couples"
+23/4/1/right/1,weight,coefficient,fresh,0.271,Table 10
+23/4/1/right/2,concept_match,binary,fresh,1,"Table 10, concept tag team"
+23/4/1/right/2,weight,coefficient,fresh,0.2025,Table 10
+23/4/1/right/3,concept_match,binary,fresh,1,"Table 10, concept co founders"
+23/4/1/right/3,weight,coefficient,fresh,0.186,Table 10
+23/4/1/right/4,concept_match,binary,fresh,1,"Table 10, concept tandem bicycles"
+23/4/1/right/4,weight,coefficient,fresh,0.1748,Table 10
+23/4/1/right/5,concept_match,binary,fresh,1,"Table 10, concept couples together"
+23/4/1/right/5,weight,coefficient,fresh,0.0864,Table 10
+23/4/2/left/1,concept_match,binary,fresh,1,"Table 10, concept junior bridesmaids"
+23/4/2/left/1,weight,coefficient,fresh,0.2663,Table 10
+23/4/2/left/2,concept_match,binary,fresh,1,"Table 10, concept generic kids"
+23/4/2/left/2,weight,coefficient,fresh,0.188,Table 10
+23/4/2/left/3,concept_match,binary,fresh,1,"Table 10, concept children training"
+23/4/2/left/3,weight,coefficient,fresh,0.1834,Table 10
+23/4/2/left/4,concept_match,binary,fresh,1,"Table 10, concept kids who brothers"
+23/4/2/left/4,weight,coefficient,fresh,0.1712,Table 10
+23/4/2/left/5,concept_match,binary,fresh,1,"Table 10, concept kids together"
+23/4/2/left/5,weight,coefficient,fresh,0.0932,Table 10
+23/4/2/right/1,concept_match,binary,fresh,1,"Table 10, concept man health worker"
+23/4/2/right/1,weight,coefficient,fresh,0.1322,Table 10
+23/4/2/right/2,concept_match,binary,fresh,1,"Table 10, concept clumsy spouse"
+23/4/2/right/2,weight,coefficient,fresh,0.1137,Table 10
+23/4/2/right/3,concept_match,binary,fresh,1,"Table 10, concept heterosexual woman in love"
+23/4/2/right/3,weight,coefficient,fresh,0.1052,Table 10
+23/4/2/right/4,concept_match,binary,fresh,1,"Table 10, concept testing routine on spouse"
+23/4/2/right/4,weight,coefficient,fresh,0.1015,Table 10
+23/4/2/right/5,concept_match,binary,fresh,1,"Table 10, concept spouse scares"
+23/4/2/right/5,weight,coefficient,fresh,0.0781,Table 10
+23/4/3/left/1,concept_match,binary,fresh,1,"Table 10, concept father and daughter"
+23/4/3/left/1,weight,coefficient,fresh,0.3078,Table 10
+23/4/3/left/2,concept_match,binary,fresh,1,"Table 10, concept two children"
+23/4/3/left/2,weight,coefficient,fresh,0.1726,Table 10
+23/4/3/left/3,concept_match,binary,fresh,1,"Table 10, concept both periodicals"
+23/4/3/left/3,weight,coefficient,fresh,0.1435,Table 10
+23/4/3/left/4,concept_match,binary,fresh,1,"Table 10, concept both cities in california"
+23/4/3/left/4,weight,coefficient,fresh,0.1289,Table 10
+23/4/3/left/5,concept_match,binary,fresh,1,"Table 10, concept two pennies worth"
+23/4/3/left/5,weight,coefficient,fresh,0.1212,Table 10
+23/4/3/right/1,concept_match,binary,fresh,1,"Table 10, concept vocal quintet"
+23/4/3/right/1,weight,coefficient,fresh,0.1821,Table 10
+23/4/3/right/2,concept_match,binary,fresh,1,"Table 10, concept group of homosexuals"
+23/4/3/right/2,weight,coefficient,fresh,0.1609,Table 10
+23/4/3/right/3,concept_match,binary,fresh,1,"Table 10, concept group complaining"
+23/4/3/right/3,weight,coefficient,fresh,0.1424,Table 10
+23/4/3/right/4,concept_match,binary,fresh,1,"Table 10, concept group of men"
+23/4/3/right/4,weight,coefficient,fresh,0.0983,Table 10
+23/4/3/right/5,concept_match,binary,fresh,1,"Table 10, concept five man group"
+23/4/3/right/5,weight,coefficient,fresh,0.0679,Table 10
+23/4/4/left/1,concept_match,binary,fresh,1,"Table 10, concept mother son"
+23/4/4/left/1,weight,coefficient,fresh,0.2272,Table 10
+23/4/4/left/2,concept_match,binary,fresh,1,"Table 10, concept friction between moms and sons"
+23/4/4/left/2,weight,coefficient,fresh,0.1833,Table 10
+23/4/4/left/3,concept_match,binary,fresh,1,"Table 10, concept k i"
+23/4/4/left/3,weight,coefficient,fresh,0.1807,Table 10
+23/4/4/left/4,concept_match,binary,fresh,1,"Table 10, concept businesswomen"
+23/4/4/left/4,weight,coefficient,fresh,0.1704,Table 10
+23/4/4/left/5,concept_match,binary,fresh,1,"Table 10, concept trans lesbians"
+23/4/4/left/5,weight,coefficient,fresh,0.1539,Table 10
+23/4/4/right/1,concept_match,binary,fresh,1,"Table 10, concept teen lolita"
+23/4/4/right/1,weight,coefficient,fresh,0.156,Table 10
+23/4/4/right/2,concept_match,binary,fresh,1,"Table 10, concept dads girl"
+23/4/4/right/2,weight,coefficient,fresh,0.1514,Table 10
+23/4/4/right/3,concept_match,binary,fresh,1,"Table 10, concept little girl's hair"
+23/4/4/right/3,weight,coefficient,fresh,0.1105,Table 10
+23/4/4/right/4,concept_match,binary,fresh,1,"Table 10, concept daughter dad"
+23/4/4/right/4,weight,coefficient,fresh,0.081,Table 10

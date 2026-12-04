@@ -1,0 +1,22 @@
+{
+  "path": "figures/figure-05",
+  "title": "Grounding case studies",
+  "inputs": "CC12M shard and ConceptNet codes",
+  "archive_sources": [
+    "hybrid/cc12m-grounding/figure5-examples.json",
+    "hybrid/cc12m-grounding/manifest.json"
+  ],
+  "steps": {
+    "gallery": [
+      "reproduction/modules/grounding/grounding_cc12m.py"
+    ],
+    "cases": [
+      "reproduction/modules/grounding/grounding_cc12m.py",
+      "--figure5-only"
+    ]
+  },
+  "scope": "Compare top concept names in four paper examples. Gallery is 4,017 images. The adjacent-rank diagnostic is a separate case.",
+  "paper_section": "Figure 5",
+  "page": 7,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

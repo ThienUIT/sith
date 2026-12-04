@@ -1,0 +1,7 @@
+case,metric,unit,variant,author,paper
+full,accuracy,%,baseline,73.5,Table 3
+test,worst_group,%,baseline,47.9,Table 3
+test,overall,%,textspan,81.8,Table 3
+test,worst_group,%,textspan,68.0,Table 3
+test,overall,%,qwen,82.7,Table 3
+test,worst_group,%,qwen,70.6,Table 3

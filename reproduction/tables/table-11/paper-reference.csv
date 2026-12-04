@@ -1,0 +1,99 @@
+case,metric,unit,variant,author,paper
+23/8/0/left/1,concept_match,binary,fresh,1,"Table 11, concept ground zeroes"
+23/8/0/left/1,weight,coefficient,fresh,0.2402,Table 11
+23/8/0/left/2,concept_match,binary,fresh,1,"Table 11, concept yellow green color"
+23/8/0/left/2,weight,coefficient,fresh,0.1565,Table 11
+23/8/0/left/3,concept_match,binary,fresh,1,"Table 11, concept blue yellow"
+23/8/0/left/3,weight,coefficient,fresh,0.1186,Table 11
+23/8/0/left/4,concept_match,binary,fresh,1,"Table 11, concept bluish yellow"
+23/8/0/left/4,weight,coefficient,fresh,0.104,Table 11
+23/8/0/right/1,concept_match,binary,fresh,1,"Table 11, concept pink red"
+23/8/0/right/1,weight,coefficient,fresh,0.3144,Table 11
+23/8/0/right/2,concept_match,binary,fresh,1,"Table 11, concept red telephone"
+23/8/0/right/2,weight,coefficient,fresh,0.1571,Table 11
+23/8/0/right/3,concept_match,binary,fresh,1,"Table 11, concept red and white factors"
+23/8/0/right/3,weight,coefficient,fresh,0.1503,Table 11
+23/8/0/right/4,concept_match,binary,fresh,1,"Table 11, concept scarlet reds"
+23/8/0/right/4,weight,coefficient,fresh,0.1473,Table 11
+23/8/0/right/5,concept_match,binary,fresh,1,"Table 11, concept red background"
+23/8/0/right/5,weight,coefficient,fresh,0.1369,Table 11
+23/8/1/left/1,concept_match,binary,fresh,1,"Table 11, concept orange green"
+23/8/1/left/1,weight,coefficient,fresh,0.2026,Table 11
+23/8/1/left/2,concept_match,binary,fresh,1,"Table 11, concept cyanodiethylgold"
+23/8/1/left/2,weight,coefficient,fresh,0.1773,Table 11
+23/8/1/left/3,concept_match,binary,fresh,1,"Table 11, concept orange blossoms"
+23/8/1/left/3,weight,coefficient,fresh,0.1121,Table 11
+23/8/1/left/4,concept_match,binary,fresh,1,"Table 11, concept peach color"
+23/8/1/left/4,weight,coefficient,fresh,0.1075,Table 11
+23/8/1/left/5,concept_match,binary,fresh,1,"Table 11, concept orange mint"
+23/8/1/left/5,weight,coefficient,fresh,0.0234,Table 11
+23/8/1/right/1,concept_match,binary,fresh,1,"Table 11, concept royal purple"
+23/8/1/right/1,weight,coefficient,fresh,0.2482,Table 11
+23/8/1/right/2,concept_match,binary,fresh,1,"Table 11, concept purple pills"
+23/8/1/right/2,weight,coefficient,fresh,0.1838,Table 11
+23/8/1/right/3,concept_match,binary,fresh,1,"Table 11, concept purple thing"
+23/8/1/right/3,weight,coefficient,fresh,0.1546,Table 11
+23/8/1/right/4,concept_match,binary,fresh,1,"Table 11, concept purple states"
+23/8/1/right/4,weight,coefficient,fresh,0.1496,Table 11
+23/8/1/right/5,concept_match,binary,fresh,1,"Table 11, concept violet purple"
+23/8/1/right/5,weight,coefficient,fresh,0.1063,Table 11
+23/8/2/left/1,concept_match,binary,fresh,1,"Table 11, concept yellowred"
+23/8/2/left/1,weight,coefficient,fresh,0.2565,Table 11
+23/8/2/left/2,concept_match,binary,fresh,1,"Table 11, concept yellow press"
+23/8/2/left/2,weight,coefficient,fresh,0.14,Table 11
+23/8/2/left/3,concept_match,binary,fresh,1,"Table 11, concept yellow clothes"
+23/8/2/left/3,weight,coefficient,fresh,0.1292,Table 11
+23/8/2/left/4,concept_match,binary,fresh,1,"Table 11, concept yellow fever"
+23/8/2/left/4,weight,coefficient,fresh,0.1128,Table 11
+23/8/2/left/5,concept_match,binary,fresh,1,"Table 11, concept yellow hot"
+23/8/2/left/5,weight,coefficient,fresh,0.0585,Table 11
+23/8/2/right/1,concept_match,binary,fresh,1,"Table 11, concept blue pink"
+23/8/2/right/1,weight,coefficient,fresh,0.2813,Table 11
+23/8/2/right/2,concept_match,binary,fresh,1,"Table 11, concept blue and white ceramics"
+23/8/2/right/2,weight,coefficient,fresh,0.1795,Table 11
+23/8/2/right/3,concept_match,binary,fresh,1,"Table 11, concept prussian blue"
+23/8/2/right/3,weight,coefficient,fresh,0.1376,Table 11
+23/8/2/right/4,concept_match,binary,fresh,1,"Table 11, concept blue films"
+23/8/2/right/4,weight,coefficient,fresh,0.1281,Table 11
+23/8/2/right/5,concept_match,binary,fresh,1,"Table 11, concept blue hair"
+23/8/2/right/5,weight,coefficient,fresh,0.0649,Table 11
+23/8/3/left/1,concept_match,binary,fresh,1,"Table 11, concept white and green"
+23/8/3/left/1,weight,coefficient,fresh,0.2461,Table 11
+23/8/3/left/2,concept_match,binary,fresh,1,"Table 11, concept bi asexual"
+23/8/3/left/2,weight,coefficient,fresh,0.1951,Table 11
+23/8/3/left/3,concept_match,binary,fresh,1,"Table 11, concept mint green"
+23/8/3/left/3,weight,coefficient,fresh,0.1517,Table 11
+23/8/3/left/4,concept_match,binary,fresh,1,"Table 11, concept variscite"
+23/8/3/left/4,weight,coefficient,fresh,0.1491,Table 11
+23/8/3/left/5,concept_match,binary,fresh,1,"Table 11, concept mint cream"
+23/8/3/left/5,weight,coefficient,fresh,0.1123,Table 11
+23/8/3/right/1,concept_match,binary,fresh,1,"Table 11, concept cobalt ocher"
+23/8/3/right/1,weight,coefficient,fresh,0.2203,Table 11
+23/8/3/right/2,concept_match,binary,fresh,1,"Table 11, concept orange red colored"
+23/8/3/right/2,weight,coefficient,fresh,0.2014,Table 11
+23/8/3/right/3,concept_match,binary,fresh,1,"Table 11, concept padparadscha sapphire"
+23/8/3/right/3,weight,coefficient,fresh,0.1789,Table 11
+23/8/3/right/4,concept_match,binary,fresh,1,"Table 11, concept orange revolution"
+23/8/3/right/4,weight,coefficient,fresh,0.1673,Table 11
+23/8/3/right/5,concept_match,binary,fresh,1,"Table 11, concept orange yellow"
+23/8/3/right/5,weight,coefficient,fresh,0.0787,Table 11
+23/8/4/left/1,concept_match,binary,fresh,1,"Table 11, concept copper brown"
+23/8/4/left/1,weight,coefficient,fresh,0.1957,Table 11
+23/8/4/left/2,concept_match,binary,fresh,1,"Table 11, concept browns"
+23/8/4/left/2,weight,coefficient,fresh,0.1584,Table 11
+23/8/4/left/3,concept_match,binary,fresh,1,"Table 11, concept brown packages"
+23/8/4/left/3,weight,coefficient,fresh,0.1409,Table 11
+23/8/4/left/4,concept_match,binary,fresh,1,"Table 11, concept brown shower"
+23/8/4/left/4,weight,coefficient,fresh,0.1259,Table 11
+23/8/4/left/5,concept_match,binary,fresh,1,"Table 11, concept brown notes"
+23/8/4/left/5,weight,coefficient,fresh,0.1227,Table 11
+23/8/4/right/1,concept_match,binary,fresh,1,"Table 11, concept nashville warbler"
+23/8/4/right/1,weight,coefficient,fresh,0.1951,Table 11
+23/8/4/right/2,concept_match,binary,fresh,1,"Table 11, concept navy look"
+23/8/4/right/2,weight,coefficient,fresh,0.1743,Table 11
+23/8/4/right/3,concept_match,binary,fresh,1,"Table 11, concept colors blue yellow and red"
+23/8/4/right/3,weight,coefficient,fresh,0.1707,Table 11
+23/8/4/right/4,concept_match,binary,fresh,1,"Table 11, concept facebook sl s"
+23/8/4/right/4,weight,coefficient,fresh,0.1658,Table 11
+23/8/4/right/5,concept_match,binary,fresh,1,"Table 11, concept blue yellow"
+23/8/4/right/5,weight,coefficient,fresh,0.1068,Table 11

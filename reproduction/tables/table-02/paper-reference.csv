@@ -1,0 +1,81 @@
+case,metric,unit,variant,author,paper
+20/4/0/1,concept,text,repo,two girls,Table 2
+20/4/0/1,weight,coefficient,repo,0.2121,Table 2
+20/4/0/2,concept,text,repo,doublepack,Table 2
+20/4/0/2,weight,coefficient,repo,0.2065,Table 2
+20/4/0/3,concept,text,repo,two combatants,Table 2
+20/4/0/3,weight,coefficient,repo,0.1902,Table 2
+20/4/0/4,concept,text,repo,comedy duos,Table 2
+20/4/0/4,weight,coefficient,repo,0.1666,Table 2
+20/4/0/5,concept,text,repo,two credit cards,Table 2
+20/4/0/5,weight,coefficient,repo,0.1612,Table 2
+20/4/0/1,concept,text,fresh,two girls,Table 2
+20/4/0/1,weight,coefficient,fresh,0.2121,Table 2
+20/4/0/2,concept,text,fresh,doublepack,Table 2
+20/4/0/2,weight,coefficient,fresh,0.2065,Table 2
+20/4/0/3,concept,text,fresh,two combatants,Table 2
+20/4/0/3,weight,coefficient,fresh,0.1902,Table 2
+20/4/0/4,concept,text,fresh,comedy duos,Table 2
+20/4/0/4,weight,coefficient,fresh,0.1666,Table 2
+20/4/0/5,concept,text,fresh,two credit cards,Table 2
+20/4/0/5,weight,coefficient,fresh,0.1612,Table 2
+21/11/3/1,concept,text,repo,ocean beach,Table 2
+21/11/3/1,weight,coefficient,repo,0.1334,Table 2
+21/11/3/2,concept,text,repo,surf culture,Table 2
+21/11/3/2,weight,coefficient,repo,0.117,Table 2
+21/11/3/3,concept,text,repo,sandiego,Table 2
+21/11/3/3,weight,coefficient,repo,0.1116,Table 2
+21/11/3/4,concept,text,repo,catalina island,Table 2
+21/11/3/4,weight,coefficient,repo,0.1069,Table 2
+21/11/3/5,concept,text,repo,southern california,Table 2
+21/11/3/5,weight,coefficient,repo,0.0213,Table 2
+21/11/3/1,concept,text,fresh,ocean beach,Table 2
+21/11/3/1,weight,coefficient,fresh,0.1334,Table 2
+21/11/3/2,concept,text,fresh,surf culture,Table 2
+21/11/3/2,weight,coefficient,fresh,0.117,Table 2
+21/11/3/3,concept,text,fresh,sandiego,Table 2
+21/11/3/3,weight,coefficient,fresh,0.1116,Table 2
+21/11/3/4,concept,text,fresh,catalina island,Table 2
+21/11/3/4,weight,coefficient,fresh,0.1069,Table 2
+21/11/3/5,concept,text,fresh,southern california,Table 2
+21/11/3/5,weight,coefficient,fresh,0.0213,Table 2
+22/7/0/1,concept,text,repo,late december,Table 2
+22/7/0/1,weight,coefficient,repo,0.19,Table 2
+22/7/0/2,concept,text,repo,winterwear,Table 2
+22/7/0/2,weight,coefficient,repo,0.1833,Table 2
+22/7/0/3,concept,text,repo,barren trees in winter,Table 2
+22/7/0/3,weight,coefficient,repo,0.1729,Table 2
+22/7/0/4,concept,text,repo,winter buds,Table 2
+22/7/0/4,weight,coefficient,repo,0.1554,Table 2
+22/7/0/5,concept,text,repo,winter in valley,Table 2
+22/7/0/5,weight,coefficient,repo,0.1383,Table 2
+22/7/0/1,concept,text,fresh,late december,Table 2
+22/7/0/1,weight,coefficient,fresh,0.19,Table 2
+22/7/0/2,concept,text,fresh,winterwear,Table 2
+22/7/0/2,weight,coefficient,fresh,0.1833,Table 2
+22/7/0/3,concept,text,fresh,barren trees in winter,Table 2
+22/7/0/3,weight,coefficient,fresh,0.1729,Table 2
+22/7/0/4,concept,text,fresh,winter buds,Table 2
+22/7/0/4,weight,coefficient,fresh,0.1554,Table 2
+22/7/0/5,concept,text,fresh,winter in valley,Table 2
+22/7/0/5,weight,coefficient,fresh,0.1383,Table 2
+23/8/0/1,concept,text,repo,pink red,Table 2
+23/8/0/1,weight,coefficient,repo,0.3144,Table 2
+23/8/0/2,concept,text,repo,red telephone,Table 2
+23/8/0/2,weight,coefficient,repo,0.1571,Table 2
+23/8/0/3,concept,text,repo,red and white factors,Table 2
+23/8/0/3,weight,coefficient,repo,0.1503,Table 2
+23/8/0/4,concept,text,repo,scarlet reds,Table 2
+23/8/0/4,weight,coefficient,repo,0.1473,Table 2
+23/8/0/5,concept,text,repo,red background,Table 2
+23/8/0/5,weight,coefficient,repo,0.1369,Table 2
+23/8/0/1,concept,text,fresh,pink red,Table 2
+23/8/0/1,weight,coefficient,fresh,0.3144,Table 2
+23/8/0/2,concept,text,fresh,red telephone,Table 2
+23/8/0/2,weight,coefficient,fresh,0.1571,Table 2
+23/8/0/3,concept,text,fresh,red and white factors,Table 2
+23/8/0/3,weight,coefficient,fresh,0.1503,Table 2
+23/8/0/4,concept,text,fresh,scarlet reds,Table 2
+23/8/0/4,weight,coefficient,fresh,0.1473,Table 2
+23/8/0/5,concept,text,fresh,red background,Table 2
+23/8/0/5,weight,coefficient,fresh,0.1369,Table 2

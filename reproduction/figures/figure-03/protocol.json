@@ -1,0 +1,57 @@
+{
+  "path": "figures/figure-03",
+  "title": "Fidelity and interpretability",
+  "inputs": "conceptnet text/embeddings, image mean and OpenCLIP checkpoint",
+  "archive_sources": [
+    "figure-comparison.csv",
+    "figure-coverage.csv",
+    "hybrid/local-completion/judge-round-summary.json"
+  ],
+  "steps": {
+    "conceptnet": [
+      "reproduction/common/offline_run.py",
+      "entry-point",
+      "reproduction/modules/fidelity/fidelity_grid.py",
+      "--dictionary",
+      "conceptnet",
+      "--layer",
+      "23",
+      "--side",
+      "right",
+      "--method",
+      "topk",
+      "omp",
+      "comp-0.2",
+      "comp-0.3",
+      "comp-0.4",
+      "--solver",
+      "repo",
+      "--batch-size",
+      "32"
+    ],
+    "judge-pilot-packet": [
+      "reproduction/modules/fidelity/coherence_packet.py",
+      "export"
+    ],
+    "judge-full-packet": [
+      "reproduction/modules/judging/judge_round.py",
+      "prepare"
+    ],
+    "judge-summary": [
+      "reproduction/modules/judging/judge_round.py",
+      "summarize",
+      "{run}/hybrid/SITH-Judge-Scores.zip"
+    ],
+    "judge-fidelity-grid": [
+      "reproduction/common/compare_results.py",
+      "figures"
+    ],
+    "judge-coherence-grid": [
+      "reproduction/modules/fidelity/coherence_local.py"
+    ]
+  },
+  "scope": "Compare cosine and judge scores separately. Qwen on 12 vectors per configuration is an alternate judge. The local solver requires building the included DLL.",
+  "paper_section": "Figure 3",
+  "page": 5,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

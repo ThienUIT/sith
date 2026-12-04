@@ -1,0 +1,18 @@
+{
+  "path": "tables/table-17",
+  "title": "Supplement examples on vit-h-14",
+  "inputs": "Author PDF, ConceptNet text, CC12M shard and the pinned OpenCLIP checkpoint",
+  "archive_sources": [
+    "hybrid/appendix-architectures/vit-h-14/results.json"
+  ],
+  "steps": {
+    "examples": [
+      "reproduction/modules/appendix/appendix_architectures_local.py",
+      "vit-h-14"
+    ]
+  },
+  "scope": "Architecture checkpoint follows the archived revision. The fixed ConceptNet sample has 32,768 entries. Report overlap and distinguish the 256 calibration and 1,024 retrieval images.",
+  "paper_section": "Table 17",
+  "page": null,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

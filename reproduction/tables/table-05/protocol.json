@@ -1,0 +1,57 @@
+{
+  "path": "tables/table-05",
+  "title": "Zero-shot classification editing",
+  "inputs": "Flowers 102 test, FGVC-Aircraft variant test and DTD test, ConceptNet and four right-vector K=5 decompositions",
+  "archive_sources": [
+    "table5-comparison.csv",
+    "table5-repo-codes-flowers.json",
+    "table5-repo-codes-aircraft.json",
+    "table5-repo-codes-textures.json",
+    "table5-fresh-codes-aircraft.json"
+  ],
+  "steps": {
+    "flowers": [
+      "reproduction/common/offline_run.py",
+      "classification",
+      "flowers",
+      "--batch-size",
+      "8"
+    ],
+    "aircraft": [
+      "reproduction/common/offline_run.py",
+      "classification",
+      "aircraft",
+      "--batch-size",
+      "8"
+    ],
+    "textures": [
+      "reproduction/common/offline_run.py",
+      "classification",
+      "textures",
+      "--batch-size",
+      "8"
+    ],
+    "random-flowers": [
+      "reproduction/modules/classification/table5_random.py",
+      "flowers",
+      "--output",
+      "{run}/random-flowers.json"
+    ],
+    "random-aircraft": [
+      "reproduction/modules/classification/table5_random.py",
+      "aircraft",
+      "--output",
+      "{run}/random-aircraft.json"
+    ],
+    "random-textures": [
+      "reproduction/modules/classification/table5_random.py",
+      "textures",
+      "--output",
+      "{run}/random-textures.json"
+    ]
+  },
+  "scope": "Compare top-1 on identical test examples within each dataset. Report the Aircraft decrease and keep the local permutation control distinguishable from the author's Random.",
+  "paper_section": "Table 5",
+  "page": null,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

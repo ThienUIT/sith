@@ -1,0 +1,99 @@
+case,metric,unit,variant,author,paper
+23/0/0/left/1,concept_match,binary,fresh,1,"Table 9, concept interknits"
+23/0/0/left/1,weight,coefficient,fresh,0.1811,Table 9
+23/0/0/left/2,concept_match,binary,fresh,1,"Table 9, concept comfortable clothes"
+23/0/0/left/2,weight,coefficient,fresh,0.1682,Table 9
+23/0/0/left/3,concept_match,binary,fresh,1,"Table 9, concept embroidered into cloth with sewing"
+23/0/0/left/3,weight,coefficient,fresh,0.1634,Table 9
+23/0/0/left/4,concept_match,binary,fresh,1,"Table 9, concept made from cloth"
+23/0/0/left/4,weight,coefficient,fresh,0.152,Table 9
+23/0/0/left/5,concept_match,binary,fresh,1,"Table 9, concept cloth car seat"
+23/0/0/left/5,weight,coefficient,fresh,0.1429,Table 9
+23/0/0/right/1,concept_match,binary,fresh,1,"Table 9, concept leathery skin"
+23/0/0/right/1,weight,coefficient,fresh,0.2421,Table 9
+23/0/0/right/2,concept_match,binary,fresh,1,"Table 9, concept encaustics"
+23/0/0/right/2,weight,coefficient,fresh,0.189,Table 9
+23/0/0/right/3,concept_match,binary,fresh,1,"Table 9, concept persulphates"
+23/0/0/right/3,weight,coefficient,fresh,0.1549,Table 9
+23/0/0/right/4,concept_match,binary,fresh,1,"Table 9, concept gloss stick"
+23/0/0/right/4,weight,coefficient,fresh,0.1489,Table 9
+23/0/0/right/5,concept_match,binary,fresh,1,"Table 9, concept rubber and latex"
+23/0/0/right/5,weight,coefficient,fresh,0.1392,Table 9
+23/0/1/left/1,concept_match,binary,fresh,1,"Table 9, concept steel aluminium"
+23/0/1/left/1,weight,coefficient,fresh,0.1945,Table 9
+23/0/1/left/2,concept_match,binary,fresh,1,"Table 9, concept played with small metal rod"
+23/0/1/left/2,weight,coefficient,fresh,0.1439,Table 9
+23/0/1/left/3,concept_match,binary,fresh,1,"Table 9, concept metal helmet"
+23/0/1/left/3,weight,coefficient,fresh,0.1322,Table 9
+23/0/1/left/4,concept_match,binary,fresh,1,"Table 9, concept metal jewelry"
+23/0/1/left/4,weight,coefficient,fresh,0.1264,Table 9
+23/0/1/left/5,concept_match,binary,fresh,1,"Table 9, concept piece of metal furniture"
+23/0/1/left/5,weight,coefficient,fresh,0.1173,Table 9
+23/0/1/right/1,concept_match,binary,fresh,1,"Table 9, concept embroidered into cloth with sewing"
+23/0/1/right/1,weight,coefficient,fresh,0.1977,Table 9
+23/0/1/right/2,concept_match,binary,fresh,1,"Table 9, concept suede leather"
+23/0/1/right/2,weight,coefficient,fresh,0.153,Table 9
+23/0/1/right/3,concept_match,binary,fresh,1,"Table 9, concept goatskins"
+23/0/1/right/3,weight,coefficient,fresh,0.1333,Table 9
+23/0/1/right/4,concept_match,binary,fresh,1,"Table 9, concept fruit leather"
+23/0/1/right/4,weight,coefficient,fresh,0.1299,Table 9
+23/0/1/right/5,concept_match,binary,fresh,1,"Table 9, concept soft leather"
+23/0/1/right/5,weight,coefficient,fresh,0.1166,Table 9
+23/0/2/left/1,concept_match,binary,fresh,1,"Table 9, concept food color"
+23/0/2/left/1,weight,coefficient,fresh,0.1818,Table 9
+23/0/2/left/2,concept_match,binary,fresh,1,"Table 9, concept look at paintings of food"
+23/0/2/left/2,weight,coefficient,fresh,0.1671,Table 9
+23/0/2/left/3,concept_match,binary,fresh,1,"Table 9, concept drinking yogurt"
+23/0/2/left/3,weight,coefficient,fresh,0.1571,Table 9
+23/0/2/left/4,concept_match,binary,fresh,1,"Table 9, concept packaged breakfast food"
+23/0/2/left/4,weight,coefficient,fresh,0.142,Table 9
+23/0/2/left/5,concept_match,binary,fresh,1,"Table 9, concept peanut pastes"
+23/0/2/left/5,weight,coefficient,fresh,0.1356,Table 9
+23/0/2/right/1,concept_match,binary,fresh,1,"Table 9, concept leather flower"
+23/0/2/right/1,weight,coefficient,fresh,0.14,Table 9
+23/0/2/right/2,concept_match,binary,fresh,1,"Table 9, concept leather trades"
+23/0/2/right/2,weight,coefficient,fresh,0.1352,Table 9
+23/0/2/right/3,concept_match,binary,fresh,1,"Table 9, concept leatherwork"
+23/0/2/right/3,weight,coefficient,fresh,0.1072,Table 9
+23/0/2/right/4,concept_match,binary,fresh,1,"Table 9, concept upholstered with leather"
+23/0/2/right/4,weight,coefficient,fresh,0.1056,Table 9
+23/0/2/right/5,concept_match,binary,fresh,1,"Table 9, concept leather case"
+23/0/2/right/5,weight,coefficient,fresh,0.1003,Table 9
+23/0/3/left/1,concept_match,binary,fresh,1,"Table 9, concept knittabilities"
+23/0/3/left/1,weight,coefficient,fresh,0.2002,Table 9
+23/0/3/left/2,concept_match,binary,fresh,1,"Table 9, concept wood and plastic"
+23/0/3/left/2,weight,coefficient,fresh,0.186,Table 9
+23/0/3/left/3,concept_match,binary,fresh,1,"Table 9, concept credit plastic"
+23/0/3/left/3,weight,coefficient,fresh,0.1829,Table 9
+23/0/3/left/4,concept_match,binary,fresh,1,"Table 9, concept plastic art"
+23/0/3/left/4,weight,coefficient,fresh,0.1398,Table 9
+23/0/3/left/5,concept_match,binary,fresh,1,"Table 9, concept plastic furniture"
+23/0/3/left/5,weight,coefficient,fresh,0.1332,Table 9
+23/0/3/right/1,concept_match,binary,fresh,1,"Table 9, concept comforting drink"
+23/0/3/right/1,weight,coefficient,fresh,0.2469,Table 9
+23/0/3/right/2,concept_match,binary,fresh,1,"Table 9, concept paramount titles"
+23/0/3/right/2,weight,coefficient,fresh,0.1969,Table 9
+23/0/3/right/3,concept_match,binary,fresh,1,"Table 9, concept steel wines"
+23/0/3/right/3,weight,coefficient,fresh,0.1965,Table 9
+23/0/3/right/4,concept_match,binary,fresh,1,"Table 9, concept stainless iron"
+23/0/3/right/4,weight,coefficient,fresh,0.1802,Table 9
+23/0/4/left/1,concept_match,binary,fresh,1,"Table 9, concept glass making"
+23/0/4/left/1,weight,coefficient,fresh,0.2246,Table 9
+23/0/4/left/2,concept_match,binary,fresh,1,"Table 9, concept nanotherapeutics"
+23/0/4/left/2,weight,coefficient,fresh,0.1837,Table 9
+23/0/4/left/3,concept_match,binary,fresh,1,"Table 9, concept vodka luges"
+23/0/4/left/3,weight,coefficient,fresh,0.1649,Table 9
+23/0/4/left/4,concept_match,binary,fresh,1,"Table 9, concept mold on liquids"
+23/0/4/left/4,weight,coefficient,fresh,0.1409,Table 9
+23/0/4/left/5,concept_match,binary,fresh,1,"Table 9, concept glass ingredient"
+23/0/4/left/5,weight,coefficient,fresh,0.1257,Table 9
+23/0/4/right/1,concept_match,binary,fresh,1,"Table 9, concept uncensorship"
+23/0/4/right/1,weight,coefficient,fresh,0.1668,Table 9
+23/0/4/right/2,concept_match,binary,fresh,1,"Table 9, concept putting images on paper"
+23/0/4/right/2,weight,coefficient,fresh,0.1632,Table 9
+23/0/4/right/3,concept_match,binary,fresh,1,"Table 9, concept posting children's art work on"
+23/0/4/right/3,weight,coefficient,fresh,0.1536,Table 9
+23/0/4/right/4,concept_match,binary,fresh,1,"Table 9, concept paper tickets"
+23/0/4/right/4,weight,coefficient,fresh,0.1452,Table 9
+23/0/4/right/5,concept_match,binary,fresh,1,"Table 9, concept literary journalism"
+23/0/4/right/5,weight,coefficient,fresh,0.1344,Table 9

@@ -1,0 +1,39 @@
+{
+  "path": "tables/table-03",
+  "title": "Waterbirds background suppression",
+  "inputs": "Waterbirds official validation/test metadata and images. Qwen needs paired packet and score files.",
+  "archive_sources": [
+    "table3-baseline.json",
+    "table3-textspan-zero-ablation.json",
+    "hybrid/local-completion/summary.json"
+  ],
+  "steps": {
+    "baseline": [
+      "reproduction/common/offline_run.py",
+      "waterbirds"
+    ],
+    "textspan": [
+      "reproduction/modules/waterbirds/waterbirds_textspan.py"
+    ],
+    "packet": [
+      "reproduction/modules/waterbirds/waterbirds_packet.py",
+      "export"
+    ],
+    "qwen": [
+      "reproduction/modules/waterbirds/waterbirds_local.py",
+      "--scores",
+      "{run}/hybrid/waterbirds-scores-6f36e58d1826.json",
+      "--output",
+      "{run}/hybrid/waterbirds-local.json"
+    ],
+    "summarize": [
+      "reproduction/modules/waterbirds/summarize_waterbirds.py",
+      "{run}/hybrid/waterbirds-local.json",
+      "{run}/hybrid/waterbirds-scores-6f36e58d1826.json"
+    ]
+  },
+  "scope": "Report overall, worst-group and the four groups. Qwen uses validation-selected 10% and five matched random seeds. Exact GPT-5-mini scores are unavailable.",
+  "paper_section": "Table 3",
+  "page": null,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

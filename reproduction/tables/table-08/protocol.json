@@ -1,0 +1,17 @@
+{
+  "path": "tables/table-08",
+  "title": "Supplement concept and coefficient examples",
+  "inputs": "Author PDF, ConceptNet text and fresh codes for the specified heads",
+  "archive_sources": [
+    "supplement-concepts-comparison.csv"
+  ],
+  "steps": {
+    "compare-examples": [
+      "reproduction/modules/appendix/supplement_concepts.py"
+    ]
+  },
+  "scope": "The match is for PDF text/coefficient coverage. Image retrieval has a different sample scope.",
+  "paper_section": "Table 8",
+  "page": null,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

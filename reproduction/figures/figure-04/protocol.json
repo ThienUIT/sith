@@ -1,0 +1,41 @@
+{
+  "path": "figures/figure-04",
+  "title": "Accuracy after layer-23 reconstruction",
+  "inputs": "Flowers, Pets, Cars and gated ImageNet validation, ConceptNet codes from Figure 3",
+  "archive_sources": [
+    "figure4-flowers.json",
+    "figure4-pets.json",
+    "figure4-cars.json",
+    "figure4-imagenet.json"
+  ],
+  "steps": {
+    "flowers": [
+      "reproduction/common/offline_run.py",
+      "entry-point",
+      "reproduction/modules/reconstruction/reconstruct_layer.py",
+      "flowers"
+    ],
+    "pets": [
+      "reproduction/common/offline_run.py",
+      "entry-point",
+      "reproduction/modules/reconstruction/reconstruct_layer.py",
+      "pets"
+    ],
+    "cars": [
+      "reproduction/common/offline_run.py",
+      "entry-point",
+      "reproduction/modules/reconstruction/reconstruct_layer.py",
+      "cars"
+    ],
+    "imagenet": [
+      "reproduction/common/offline_run.py",
+      "entry-point",
+      "reproduction/modules/reconstruction/reconstruct_layer.py",
+      "imagenet"
+    ]
+  },
+  "scope": "Compare top-1 with zero-attention and original-model baselines. Retain folded identity and zero-VO-with-bias controls.",
+  "paper_section": "Figure 4",
+  "page": 6,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

@@ -1,0 +1,19 @@
+{
+  "path": "figures/figure-07",
+  "title": "Spectral direction alignment after adaptation",
+  "inputs": "Flowers 102, Oxford Pets, CUB-200, plus six LoRA/Full V/O checkpoint exports",
+  "archive_sources": [
+    "hybrid/figure7-cub-comparison.csv"
+  ],
+  "steps": {
+    "evaluate-checkpoint": [
+      "reproduction/modules/adaptation/adaptation_local.py",
+      "--output-dir",
+      "{run}/hybrid/runs"
+    ]
+  },
+  "scope": "Seed 11. CUB uses 4,794 train, 1,200 validation and 5,794 official test. Six conditions use 64 heads each. Author heatmap values are approximate.",
+  "paper_section": "Figure 7",
+  "page": 8,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

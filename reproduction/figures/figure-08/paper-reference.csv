@@ -1,0 +1,7 @@
+case,metric,unit,variant,author,paper
+cub-full-vo,alignment_yes,%,qwen-1.5b,75.0,Figure 8
+cub-lora,alignment_yes,%,qwen-1.5b,70.51,Figure 8
+flowers-full-vo,alignment_yes,%,qwen-1.5b,81.84,Figure 8
+flowers-lora,alignment_yes,%,qwen-1.5b,75.78,Figure 8
+pets-full-vo,alignment_yes,%,qwen-1.5b,80.66,Figure 8
+pets-lora,alignment_yes,%,qwen-1.5b,68.75,Figure 8

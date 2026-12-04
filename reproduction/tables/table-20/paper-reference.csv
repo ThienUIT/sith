@@ -1,0 +1,11 @@
+case,metric,unit,variant,author,paper
+23/13/0/left,paper_concept_overlap,count,mobileclip2-l-14,5,"Table 20, lexical overlap"
+23/13/1/left,paper_concept_overlap,count,mobileclip2-l-14,4,"Table 20, lexical overlap"
+23/13/2/left,paper_concept_overlap,count,mobileclip2-l-14,4,"Table 20, lexical overlap"
+23/13/3/left,paper_concept_overlap,count,mobileclip2-l-14,5,"Table 20, lexical overlap"
+23/13/4/left,paper_concept_overlap,count,mobileclip2-l-14,5,"Table 20, lexical overlap"
+23/13/0/right,paper_concept_overlap,count,mobileclip2-l-14,4,"Table 20, lexical overlap"
+23/13/1/right,paper_concept_overlap,count,mobileclip2-l-14,5,"Table 20, lexical overlap"
+23/13/2/right,paper_concept_overlap,count,mobileclip2-l-14,5,"Table 20, lexical overlap"
+23/13/3/right,paper_concept_overlap,count,mobileclip2-l-14,4,"Table 20, lexical overlap"
+23/13/4/right,paper_concept_overlap,count,mobileclip2-l-14,3,"Table 20, lexical overlap"

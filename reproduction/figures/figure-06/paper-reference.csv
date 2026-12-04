@@ -1,0 +1,13 @@
+case,metric,unit,variant,author,paper
+20/sith,grounding,%,qwen-vl,59.52,Figure 6
+20/textspan,grounding,%,qwen-vl,40.625,Figure 6
+20/textspan-conceptnet,grounding,%,qwen-vl,21.875,Figure 6
+21/sith,grounding,%,qwen-vl,61.33,Figure 6
+21/textspan,grounding,%,qwen-vl,34.375,Figure 6
+21/textspan-conceptnet,grounding,%,qwen-vl,43.75,Figure 6
+22/sith,grounding,%,qwen-vl,62.35,Figure 6
+22/textspan,grounding,%,qwen-vl,43.75,Figure 6
+22/textspan-conceptnet,grounding,%,qwen-vl,34.375,Figure 6
+23/sith,grounding,%,qwen-vl,76.71,Figure 6
+23/textspan,grounding,%,qwen-vl,43.75,Figure 6
+23/textspan-conceptnet,grounding,%,qwen-vl,25.0,Figure 6

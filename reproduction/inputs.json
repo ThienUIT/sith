@@ -1,0 +1,79 @@
+{
+  "conceptnet": {
+    "remedy": "Run scripts/download_dictionary.py --dictionary conceptnet or see DATA.md.",
+    "paths": [
+      {"path": "{data}/dictionaries/conceptnet.txt", "sha256": "006e2db8e2fabe32323afc9073861229fcba8a893f7045ace947aa4ed9c1d3b1"}
+    ]
+  },
+  "clip-assets": {
+    "remedy": "Prepare matching ViT-L/14 model resources and prime its OpenCLIP cache as described in DATA.md.",
+    "paths": [
+      {"path": "{data}/models/ViT-L-14/laion2b_s32b_b82k/image_mean.pt", "sha256": "a5e709c5472d832acd0a73aebf4cb732c5356ffc20369c8519cd259197fffc34"},
+      {"path": "{data}/models/ViT-L-14/laion2b_s32b_b82k/dictionaries/conceptnet.pt", "sha256": "2bc56d13b8a699803215acb7acee470a679cbfe1203dc98c9c7fe6e46b785243"}
+    ]
+  },
+  "dictionaries": {
+    "remedy": "Prepare the four dictionaries and matching tensor embeddings using DATA.md.",
+    "paths": [
+      "{data}/dictionaries/efros.txt",
+      "{data}/dictionaries/laion.txt",
+      "{data}/dictionaries/wordnet.txt",
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/dictionaries/efros.pt",
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/dictionaries/laion.pt",
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/dictionaries/wordnet.pt"
+    ]
+  },
+  "author-codes": {
+    "remedy": "Prepare the four K=5 right-vector decompositions with scripts/decompose.py, following HUONG-DAN-CHAY.md.",
+    "paths": [
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-20_right_foldln_conceptnet_comp-0.3_sparsity-5.pt",
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-21_right_foldln_conceptnet_comp-0.3_sparsity-5.pt",
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-22_right_foldln_conceptnet_comp-0.3_sparsity-5.pt",
+      "{data}/models/ViT-L-14/laion2b_s32b_b82k/decompositions/layer-23_right_foldln_conceptnet_comp-0.3_sparsity-5.pt"
+    ]
+  },
+  "flowers": {
+    "remedy": "Download Flowers 102 and its recorded metadata/split using DATA.md.",
+    "paths": [
+      "{data}/flowers-102/jpg",
+      {"path": "{data}/flowers-102/metadata.csv", "sha256": "8ea1cd283c3829a980b8fdb2b704e8b5818b33ff5a7fc68bfe20ce8d3574d0db"},
+      {"path": "{data}/flowers-102/split_coop.csv", "sha256": "d19f0490dd90b7a3b4f822daffb23e96c993ba35751bb9bfb183d39e762fbc56"}
+    ]
+  },
+  "aircraft": {
+    "remedy": "Download FGVC-Aircraft with torchvision and preserve the variant split files.",
+    "paths": ["{data}/fgvc-aircraft-2013b/data/images", "{data}/fgvc-aircraft-2013b/data/images_variant_test.txt", "{data}/fgvc-aircraft-2013b/data/images_variant_val.txt"]
+  },
+  "textures": {
+    "remedy": "Download DTD and the SITH metadata/split using DATA.md.",
+    "paths": ["{data}/dtd/images", "{data}/dtd/metadata.csv", "{data}/dtd/split_coop.csv"]
+  },
+  "pets": {
+    "remedy": "Download Oxford-IIIT Pets and its recorded metadata/split using DATA.md.",
+    "paths": ["{data}/oxford-iiit-pet/images", "{data}/oxford-iiit-pet/metadata.csv", "{data}/oxford-iiit-pet/split_coop.csv"]
+  },
+  "cars": {
+    "remedy": "Prepare Stanford Cars with the SITH metadata and split using DATA.md.",
+    "paths": ["{data}/stanford-cars/test", "{data}/stanford-cars/metadata.csv", "{data}/stanford-cars/split_coop.csv"]
+  },
+  "cub": {
+    "remedy": "Extract the official CUB-200-2011 archive and keep the recorded seed-11 split.",
+    "paths": ["{data}/CUB_200_2011/images", "{data}/CUB_200_2011/train_test_split.txt", "{data}/CUB_200_2011/image_class_labels.txt", "{data}/CUB_200_2011/images.txt", "{data}/CUB_200_2011/classes.txt"]
+  },
+  "imagenet": {
+    "remedy": "Get all validation shards from the recorded ImageNet revision in DATA.md.",
+    "paths": [{"path": "{data}/imagenet-1k/data/validation-*.parquet", "glob": true, "count": 14}]
+  },
+  "cc12m": {
+    "remedy": "Get the CC12M shard specified in DATA.md. A different shard changes the held-out cohort.",
+    "paths": [{"path": "{data}/cc12m/cc12m-train-0000.tar", "sha256": "2caf89277c63a8f0ce384232957ecbf9808fcb08e93811336adbf61326a79b66"}]
+  },
+  "waterbirds": {
+    "remedy": "Extract the official Waterbirds dataset using DATA.md.",
+    "paths": [{"path": "{data}/waterbird_complete95_forest2water2/metadata.csv", "sha256": "2f023b9dc371f6fbb82c7cb810ff0f03e19c54c8055a2e37517ae7bb56644362"}]
+  },
+  "paper": {
+    "remedy": "Pass --paper-pdf with the recorded paper and supplement or put it at data/paper.pdf.",
+    "paths": [{"path": "{paper}", "sha256": "34ae68eec9ff08147515b875f98e48d87206ac81d559df7131e52edd90f1a977"}]
+  }
+}

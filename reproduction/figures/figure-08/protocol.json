@@ -1,0 +1,38 @@
+{
+  "path": "figures/figure-08",
+  "title": "Domain alignment after adaptation",
+  "inputs": "Six verified adaptation exports, generated blind packet and judge score ZIP",
+  "archive_sources": [
+    "hybrid/local-completion/judge-round-summary.json",
+    "hybrid/local-completion/judge-round-quality.json"
+  ],
+  "steps": {
+    "evaluate-checkpoint": [
+      "reproduction/modules/adaptation/adaptation_local.py",
+      "--output-dir",
+      "{run}/hybrid/runs"
+    ],
+    "packet": [
+      "reproduction/modules/adaptation/figure8_packet.py"
+    ],
+    "judge-full-packet": [
+      "reproduction/modules/judging/judge_round.py",
+      "prepare"
+    ],
+    "judge-summary": [
+      "reproduction/modules/judging/judge_round.py",
+      "summarize",
+      "{run}/hybrid/SITH-Judge-Scores.zip"
+    ],
+    "review-retry": [
+      "reproduction/modules/judging/judge_recheck.py",
+      "review",
+      "--retry",
+      "{run}/hybrid/SITH-Judge-Recheck-Retry-Pilot.zip"
+    ]
+  },
+  "scope": "Completed alternate Qwen2.5-1.5B scoring has 3,072 items. The Qwen2.5-3B retry is an 18-item pilot. Judge percentages are descriptive across protocols.",
+  "paper_section": "Figure 8",
+  "page": 8,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

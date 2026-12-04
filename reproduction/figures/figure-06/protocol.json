@@ -1,0 +1,33 @@
+{
+  "path": "figures/figure-06",
+  "title": "Grounding judge scores",
+  "inputs": "CC12M shard, generated collage packet and blinded judge outputs",
+  "archive_sources": [
+    "hybrid/local-completion/judge-round-summary.json",
+    "hybrid/local-completion/judge-round-quality.json"
+  ],
+  "steps": {
+    "gallery": [
+      "reproduction/modules/grounding/grounding_cc12m.py"
+    ],
+    "judge-full-packet": [
+      "reproduction/modules/judging/judge_round.py",
+      "prepare"
+    ],
+    "judge-summary": [
+      "reproduction/modules/judging/judge_round.py",
+      "summarize",
+      "{run}/hybrid/SITH-Judge-Scores.zip"
+    ],
+    "review-retry": [
+      "reproduction/modules/judging/judge_recheck.py",
+      "review",
+      "--retry",
+      "{run}/hybrid/SITH-Judge-Recheck-Retry-Pilot.zip"
+    ]
+  },
+  "scope": "Exploratory 96 collages. The Qwen vision pilot failed its controls. The paper and local judge protocols differ.",
+  "paper_section": "Figure 6",
+  "page": 7,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}

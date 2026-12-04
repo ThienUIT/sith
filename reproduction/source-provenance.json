@@ -1,0 +1,240 @@
+{
+  "source_commit": "f728c732130a80f8c625831233598318e15cb23c",
+  "files": {
+    "reproduction/common/evaluators/classification/test.py": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/classification/test.py",
+      "original_sha256": "91d9fa6cbb471dfc0115b4e7d8964a397265485bb3a992280f1bd832ab9c3371",
+      "release_sha256": "91d9fa6cbb471dfc0115b4e7d8964a397265485bb3a992280f1bd832ab9c3371"
+    },
+    "reproduction/common/evaluators/fidelity/compute_fidelity.py": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/fidelity/compute_fidelity.py",
+      "original_sha256": "420ec8988b02ffb86e31a79e794c71ba0251ccb6756c1c5c11357926e53c96a1",
+      "release_sha256": "420ec8988b02ffb86e31a79e794c71ba0251ccb6756c1c5c11357926e53c96a1"
+    },
+    "reproduction/common/evaluators/fidelity/compute_coherence.py": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/fidelity/compute_coherence.py",
+      "original_sha256": "513250d310e0814a95d04f4d0e31f0f1b0d8be12bf5d20d6b2987cd7847c6b8a",
+      "release_sha256": "513250d310e0814a95d04f4d0e31f0f1b0d8be12bf5d20d6b2987cd7847c6b8a"
+    },
+    "reproduction/common/evaluators/fidelity/prompt.txt": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/fidelity/prompt.txt",
+      "original_sha256": "85cf0805df11e4d86e709ef05c772c06ae92bcb38bba07e91cf49c1567c39028",
+      "release_sha256": "85cf0805df11e4d86e709ef05c772c06ae92bcb38bba07e91cf49c1567c39028"
+    },
+    "reproduction/common/evaluators/spurious/test_waterbirds.py": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/spurious/test_waterbirds.py",
+      "original_sha256": "493eea4bbd0dde46f0d3cd8719b1ddf07640204bfa5d9ea0c8a8d83a7cc38415",
+      "release_sha256": "493eea4bbd0dde46f0d3cd8719b1ddf07640204bfa5d9ea0c8a8d83a7cc38415"
+    },
+    "reproduction/common/evaluators/spurious/query_gpt.py": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/spurious/query_gpt.py",
+      "original_sha256": "ec4006ed248aa371cb5520d626cf17ab748e17539bde580e392071bd7f758262",
+      "release_sha256": "ec4006ed248aa371cb5520d626cf17ab748e17539bde580e392071bd7f758262"
+    },
+    "reproduction/common/evaluators/spurious/prompt.txt": {
+      "origin": "f728c732130a80f8c625831233598318e15cb23c:experiments/spurious/prompt.txt",
+      "original_sha256": "282fe9c3654f2a67d453b555f5e1552fb055ce60f8aa1e0499eedc63cfb4a58c",
+      "release_sha256": "282fe9c3654f2a67d453b555f5e1552fb055ce60f8aa1e0499eedc63cfb4a58c"
+    },
+    "reproduction/common/offline_run.py": {
+      "origin": "reports/ars-local-20261129/offline_run.py",
+      "original_sha256": "5ff56918f176e79fcfd416de34cb2416c401f5e5ada92e7c35136b8a7ffc92c6",
+      "release_sha256": "951eca00f7b810aa2a89f3b0b854cf352e94a23bf7a02865d2cfc7920dc41cdc"
+    },
+    "reproduction/modules/fidelity/fidelity_grid.py": {
+      "origin": "reports/ars-local-20261129/fidelity_grid.py",
+      "original_sha256": "5ca0ed89060e4920c28a44a6e6f26d50724d459abee66856dd12fbfe2adfb777",
+      "release_sha256": "5ca0ed89060e4920c28a44a6e6f26d50724d459abee66856dd12fbfe2adfb777"
+    },
+    "reproduction/modules/reconstruction/reconstruct_layer.py": {
+      "origin": "reports/ars-local-20261129/reconstruct_layer.py",
+      "original_sha256": "9e9d2b9cacbdc6dc0a9e1e51ffb3072c608ca86043ff9c5d7ff48b0bce0a63f3",
+      "release_sha256": "9e37d8041b03a2c95567ffa4b1a67a01aba30d1ae4cca4abbf9e8dae3f815cec"
+    },
+    "reproduction/modules/adaptation/lora_flowers_local.py": {
+      "origin": "reports/ars-local-20261129/lora_flowers_local.py",
+      "original_sha256": "e5fe659f92990f4a93efc65e591c28622024f9b81c51a1b10e7c6f6f3486d18f",
+      "release_sha256": "e5fe659f92990f4a93efc65e591c28622024f9b81c51a1b10e7c6f6f3486d18f"
+    },
+    "reproduction/modules/adaptation/adaptation_local.py": {
+      "origin": "reports/ars-local-20261129/adaptation_local.py",
+      "original_sha256": "121a681b3c973a778d9d54675f8a1a3d6571566d6e5708b1b7c9e5a834d54d01",
+      "release_sha256": "121a681b3c973a778d9d54675f8a1a3d6571566d6e5708b1b7c9e5a834d54d01"
+    },
+    "reproduction/modules/grounding/grounding_local.py": {
+      "origin": "reports/ars-local-20261129/grounding_local.py",
+      "original_sha256": "4b8852c61022c8054ae4b37af99771760fd0dd7b0f4ee4cd274532a899ebcca2",
+      "release_sha256": "876d3be7d5eea38f8f202421e5b40eb7037205eacd76da384ff911095f311a66"
+    },
+    "reproduction/modules/grounding/grounding_cc12m.py": {
+      "origin": "reports/ars-local-20261129/grounding_cc12m.py",
+      "original_sha256": "9c4984d1c006b4a78afd0caf06bee2654cca661b3a7d1f52ed67eb5aa03da92d",
+      "release_sha256": "9c4984d1c006b4a78afd0caf06bee2654cca661b3a7d1f52ed67eb5aa03da92d"
+    },
+    "reproduction/modules/appendix/appendix_architectures_local.py": {
+      "origin": "reports/ars-local-20261129/appendix_architectures_local.py",
+      "original_sha256": "073af7d84e3ed8a7c0f91ae6a6d3aa13c6cc0a457379a1d5e00d05d1a1fbb6e4",
+      "release_sha256": "073af7d84e3ed8a7c0f91ae6a6d3aa13c6cc0a457379a1d5e00d05d1a1fbb6e4"
+    },
+    "reproduction/modules/classification/table5_random.py": {
+      "origin": "reports/ars-local-20261129/table5_random.py",
+      "original_sha256": "7c79f703e380fffc75980503d70af2e12c5ea519113b74bea8150da919229f6e",
+      "release_sha256": "7c79f703e380fffc75980503d70af2e12c5ea519113b74bea8150da919229f6e"
+    },
+    "reproduction/modules/fidelity/coordinate_descent.c": {
+      "origin": "reports/ars-local-20261129/coordinate_descent.c",
+      "original_sha256": "88197928935fd85725f771c46fe207210e3da853e5e32266bd4036572c71fdfc",
+      "release_sha256": "88197928935fd85725f771c46fe207210e3da853e5e32266bd4036572c71fdfc"
+    },
+    "reproduction/modules/fidelity/build_solver.cmd": {
+      "origin": "reports/ars-local-20261129/build_solver.cmd",
+      "original_sha256": "e58c810661d675f0c1e7d880e38373fc168e545ebfdc3d1a17dd9f219d06cbb3",
+      "release_sha256": "cb33df74b089c2545ff923880bc0f629ad57469112f0d08e8b49a2d85e6ea5cf"
+    },
+    "reproduction/modules/fidelity/local_nnls.py": {
+      "origin": "reports/ars-local-20261129/local_nnls.py",
+      "original_sha256": "18f377810736823a212aa076f6d5ff2c99c6701097a4d28ddd0a0597a780fa5d",
+      "release_sha256": "18f377810736823a212aa076f6d5ff2c99c6701097a4d28ddd0a0597a780fa5d"
+    },
+    "reproduction/modules/appendix/supplement_concepts.py": {
+      "origin": "reports/ars-local-20261129/supplement_concepts.py",
+      "original_sha256": "6fcefd794fa1b492cf5f42f436215b7da7a64ed1caf7f1029bf74cb2284d465a",
+      "release_sha256": "1596910e231f950e3d151e52717b30e0d3b6747afc93ff191230cbd7f6c4681b"
+    },
+    "reproduction/modules/appendix/paper_reference.py": {
+      "origin": "reports/ars-local-20261129/paper_reference.py",
+      "original_sha256": "052f25433be3052e22445cdb259a2f150493f45d94257b179d6d06452833694c",
+      "release_sha256": "e014d817358e8b775966688f59e297f61ee16721d007aeddca5589535040d8a6"
+    },
+    "reproduction/common/compare_results.py": {
+      "origin": "reports/ars-local-20261129/compare_results.py",
+      "original_sha256": "8a6969a6be6ee779bc599a906a6bdbf338e39a2edf99282ec400b6b89fba3648",
+      "release_sha256": "1a0c8fe0d6881939577a585b41d1f01762167ade658f73bf709f1fc323cd78e3"
+    },
+    "reproduction/modules/waterbirds/waterbirds_textspan.py": {
+      "origin": "reports/ars-local-20261129/waterbirds_textspan.py",
+      "original_sha256": "5c888eacc13b589f1616a8d08aaf7fec1f2b75c338fea312768e75001a997db6",
+      "release_sha256": "0a31e2b4b2bf1e2ffae1a9f47d3e990454d0102b23876caa4c2c30ada8d54f5c"
+    },
+    "reproduction/modules/waterbirds/waterbirds_packet.py": {
+      "origin": "reports/ars-local-20261129/hybrid/waterbirds_packet.py",
+      "original_sha256": "067b56224faa266373bee8a00a0c1c5ae9735df9e80ad7d08be417f914240ba4",
+      "release_sha256": "feeec07be983a526e0a3614b47713c930ac508db26de2c259d2277df1aac9f42"
+    },
+    "reproduction/modules/waterbirds/waterbirds_local.py": {
+      "origin": "reports/ars-local-20261129/hybrid/waterbirds_local.py",
+      "original_sha256": "fece944bce9086680ba2e5c587bb8ec0a65fc14f80cd271db06c5d9a06358152",
+      "release_sha256": "0b56af3057ad920b3fb5981ef562bc3c0e75ded0946c091147d5780bea9f5813"
+    },
+    "reproduction/modules/adaptation/figure8_packet.py": {
+      "origin": "reports/ars-local-20261129/hybrid/figure8_packet.py",
+      "original_sha256": "245a1a2670eb1001ce452de3cf8c64b3482184b047d8fba28e2cfcbf7599e01c",
+      "release_sha256": "4dd91dbf91b34ee56e95c3266cbe24618dbce27d4c91ed4dcae1334d3a9f4f2d"
+    },
+    "reproduction/modules/adaptation/cub_data.py": {
+      "origin": "reports/ars-local-20261129/hybrid/cub_data.py",
+      "original_sha256": "f1eb1d58b8e4a0820a9256dfd19fd0a4a3b26f3da3633090c2e2c44438df298a",
+      "release_sha256": "f1eb1d58b8e4a0820a9256dfd19fd0a4a3b26f3da3633090c2e2c44438df298a"
+    },
+    "reproduction/modules/fidelity/coherence_packet.py": {
+      "origin": "reports/ars-local-20261129/hybrid/coherence_packet.py",
+      "original_sha256": "4243568e9c941f5161e5a4652791ba134099802959bdb87af3bd1ae55a1aa914",
+      "release_sha256": "4243568e9c941f5161e5a4652791ba134099802959bdb87af3bd1ae55a1aa914"
+    },
+    "reproduction/modules/judging/judge_round.py": {
+      "origin": "reports/ars-local-20261129/hybrid/judge_round.py",
+      "original_sha256": "77b39da5ff5aa494d1d5e01d884ecec8b8d54787c4a355c9eb4a078035105f23",
+      "release_sha256": "14351ba838f2a45ff5b8f31239ee8ef8533489f82a544d601ed82a7afdfdc6f3"
+    },
+    "reproduction/modules/judging/judge_recheck.py": {
+      "origin": "reports/ars-local-20261129/hybrid/judge_recheck.py",
+      "original_sha256": "f3f75b6f826d66ad3a888f767cb9c9b4892de54e81be389bbaf7a3e3241d82ad",
+      "release_sha256": "f3f75b6f826d66ad3a888f767cb9c9b4892de54e81be389bbaf7a3e3241d82ad"
+    },
+    "reproduction/modules/fidelity/build_coherence_notebook.py": {
+      "origin": "reports/ars-local-20261129/hybrid/build_coherence_notebook.py",
+      "original_sha256": "9263d1634c7cc88c8650b89cbc0af5f39b767c08dd7aca0a1a5fcfaa73a13453",
+      "release_sha256": "9263d1634c7cc88c8650b89cbc0af5f39b767c08dd7aca0a1a5fcfaa73a13453"
+    },
+    "reproduction/modules/waterbirds/summarize_waterbirds.py": {
+      "origin": "reports/ars-local-20261129/hybrid/summarize_waterbirds.py",
+      "original_sha256": "0b5f82e9754f3c3bef3153b8d2257ed3f2732c8833db8c9699fb11d572f86e81",
+      "release_sha256": "0b5f82e9754f3c3bef3153b8d2257ed3f2732c8833db8c9699fb11d572f86e81"
+    },
+    "reproduction/modules/adaptation/notebooks/SITH-Adaptation-Colab.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-Adaptation-Colab.ipynb",
+      "original_sha256": "04746d1832df6af10016f695afbb9d8a9232a63bb2aa1b8190dac5b7187c001f",
+      "release_sha256": "a14ac2cda08e7d4d39044389dde32a7c1ec47db6fe890555d571b9d59909d730"
+    },
+    "reproduction/modules/adaptation/notebooks/SITH-Adaptation-Colab-Flowers-Pets.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-Adaptation-Colab-Flowers-Pets.ipynb",
+      "original_sha256": "14d610648f288d266a51a64aa2acab50f8ada848af1e659689134e81ac0198d8",
+      "release_sha256": "93f3de25514e435f5249aceff5449a093e38bdbc6310e26b981fd7c4aa49b3a5"
+    },
+    "reproduction/modules/judging/notebooks/SITH-Judge-Round-Colab.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-Judge-Round-Colab.ipynb",
+      "original_sha256": "558c6d73ddec16ec47693586e8a3e4a4cc57a100cbe190e31f937f21e36b5498",
+      "release_sha256": "4fe8d8cc82d46e934ef21f82406b251de8b1e73be78f850128db8ebe64343627"
+    },
+    "reproduction/modules/judging/notebooks/SITH-Judge-Recheck-Retry-Colab.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-Judge-Recheck-Retry-Colab.ipynb",
+      "original_sha256": "a8ae44f0b4db43c83ce6f3c0b96ab9adfd644116e5c6c9efefbeabf950a49c94",
+      "release_sha256": "62b50609aee8dd5491623a9401451c0734527d48f5074f60235a04c6fc861248"
+    },
+    "reproduction/modules/waterbirds/notebooks/SITH-Waterbirds-Colab.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-Waterbirds-Colab.ipynb",
+      "original_sha256": "0397d4f51ac076912493b86ec80f36b1d46ee581b38e1cc2acdf395bfedc3f5d",
+      "release_sha256": "228ae1788a1abf6ad2f42afceb49b067e8dc93d116c6fe5afa2f953165eeaf46"
+    },
+    "reproduction/modules/classification/cached_benchmarks.py": {
+      "origin": "reports/reproduce-cache/cached_benchmarks.py",
+      "original_sha256": "9d9d4106136d463bf3be02af856735533e263d2ea2ea4044a840b76adb20aec4",
+      "release_sha256": "22ee454f06429c9b7ba98897701734a3860219949e458d075fe41419a805133f"
+    },
+    "reproduction/modules/classification/head_norm_experiment.py": {
+      "origin": "reports/reproduce-cache/head_norm_experiment.py",
+      "original_sha256": "9f7d668be074a6ac9bc4c39dc15eb50bd41d901719110517bc9b118862b419b3",
+      "release_sha256": "7846b87370efac1f5097cb9996bfd5c93e7083159abbb8b0acc2ea07c2dac3e3"
+    },
+    "reproduction/modules/classification/head_norm_analysis.py": {
+      "origin": "reports/reproduce-cache/head_norm_analysis.py",
+      "original_sha256": "c5a91d955532fae70e151bbfe258f38debd8835e5854005f8a1a6ffbd2666c13",
+      "release_sha256": "10434515db2ba725729c15db0b6b6f4663b0ee62d46432d96a1bcbcbb5f4f622"
+    },
+    "reproduction/modules/classification/classification_editing.py": {
+      "origin": "reports/reproduce-cache/classification_editing.py",
+      "original_sha256": "3a144be1dfcbaebae387c45bb65f996b11397a98d7a0bcb6960222cb77d1ec8b",
+      "release_sha256": "942b27dba8f01377d531a2ad416feb8c2781aea6d9cfdf9cc248f144042dacaa"
+    },
+    "reproduction/modules/classification/layer_classification_editing.py": {
+      "origin": "reports/reproduce-cache/layer_classification_editing.py",
+      "original_sha256": "da8ac1ab30a62928d9345b0b25672932f73dbeaaa7f1cb28505bced0c6768dcb",
+      "release_sha256": "83aa27a772c1aab15c9590ee4a9aecf4e188768e59cd1a919c5c38c8dae3f90b"
+    },
+    "reproduction/modules/classification/random_control.py": {
+      "origin": "reports/reproduce-cache/random_control.py",
+      "original_sha256": "d7fa0f6c50f2c8e2d1eb429e3884b3510bf1abebad0d216019622be1b419adf6",
+      "release_sha256": "d7fa0f6c50f2c8e2d1eb429e3884b3510bf1abebad0d216019622be1b419adf6"
+    },
+    "reproduction/modules/adaptation/notebooks/SITH-LoRA-Flowers-Colab.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-LoRA-Flowers-Colab.ipynb",
+      "original_sha256": "4c3ab1496e47134815325825826e0a631daeef839d67c4b0a4503983f36d7937",
+      "release_sha256": "d1b947137a2de974089cc5e1f25c2c2c2096f4185cd70a81736a8a919bc5c012"
+    },
+    "reproduction/modules/fidelity/notebooks/SITH-Coherence-Colab.ipynb": {
+      "origin": "reports/ars-local-20261129/hybrid/SITH-Coherence-Colab.ipynb",
+      "original_sha256": "ef1eaf87e2170416a65c67b94c21138573b4e4e006a9df704edf86d44372354a",
+      "release_sha256": "1011627d0f9719eac48ab02ddd1dc2b42ab3b27e89fa550dc754737ba7474b8d"
+    },
+    "reproduction/modules/fidelity/coherence_local.py": {
+      "origin": "reports/ars-local-20261129/coherence_local.py",
+      "original_sha256": "f4d0fbf7edeb378e803cef75b0c9832b34071130e89f01339615ca2570129c4a",
+      "release_sha256": "d4a54877b94298d73c2cd5a4ca50d7efe1657675b54d84f3994456f97000d594"
+    },
+    "reproduction/common/paper-plot-values.csv": {
+      "origin": "reports/ars-local-20261129/paper-plot-values.csv",
+      "original_sha256": "260495fb34af97403030d6882b7dec7bd32d49d5857520a60245a9c113f54dbf",
+      "release_sha256": "260495fb34af97403030d6882b7dec7bd32d49d5857520a60245a9c113f54dbf"
+    }
+  }
+}

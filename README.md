@@ -69,7 +69,7 @@ git clone https://github.com/frangente/SITH.git
 cd SITH
 uv sync --frozen                       # core dependencies
 uv sync --group scripts --frozen       # + dependencies for data preparation scripts
-uv sync --group experiments --frozen   # + dependencies for experiments
+uv sync --locked --group reproduction  # SITH reproduction dependencies
 ```
 
 ### Windows / PowerShell quick start
@@ -78,9 +78,8 @@ The project uses uv and a local `.venv`; an existing Conda environment is not
 required. If Conda is active in your terminal, run `conda deactivate` first.
 
 ```powershell
-cd D:\CodingFunny\SITH
 uv python install 3.12
-uv sync --python 3.12 --managed-python --group scripts --group experiments --frozen
+uv sync --locked --python 3.12 --no-dev --group reproduction
 uv run --frozen python -c "import sys, torch, sith; print(sys.executable); print(torch.__version__); print('CUDA:', torch.cuda.is_available())"
 ```
 
@@ -97,7 +96,7 @@ Download the resources and run the classification example from the repository ro
 uv run --frozen --group scripts python scripts/download_dictionary.py --dictionary conceptnet
 uv run --frozen --group scripts python scripts/download_model_data.py --model-name ViT-L-14 --pretrained laion2b_s32b_b82k
 uv run --frozen python scripts/decompose.py --model-name ViT-L-14 --pretrained laion2b_s32b_b82k --layers 20 21 22 23 --rank 64 --method comp-0.3 --sparsity 5 --dictionary conceptnet --sv-type right --fold-ln --device cuda --batch-size 8
-uv run --frozen --group experiments python experiments/classification/test.py --dataset flowers --fold-ln --filter-dictionary --num-workers 0
+uv run --no-sync python reproduction/common/evaluators/classification/test.py --dataset flowers --fold-ln --filter-dictionary --num-workers 0
 ```
 
 The decomposition command computes any missing layer 20-23 resources required
@@ -198,16 +197,17 @@ uv run python scripts/decompose.py \
 
 ## Reproducing the Paper
 
-The experiments from the paper are organized under `experiments/`, with one subdirectory per experiment. For additional details on how to run each experiment, please refer to the corresponding README in each directory.
+The [reproduction index](reproduction/README.md) links each Table and Figure to its local runner, module, notebook and comparison references. The [Windows guide](HUONG-DAN-CHAY.md) and [data guide](DATA.md) describe installation and input preparation.
 
-| Section  | Experiment                           | Directory                                                    | Status |
-| -------- | ------------------------------------ | ------------------------------------------------------------ | ------ |
-| Sec. 4.1 | Interpretability-Fidelity Analysis   | [`experiments/fidelity/`](experiments/fidelity/)             | ✅     |
-| Sec. 4.2 | Grounding Singular Vectors to Images | [`experiments/grounding/`](experiments/grounding/)           | 🚫     |
-| Sec. 5.1 | Suppressing Spurious Correlations    | [`experiments/spurious/`](experiments/spurious/)             | ✅     |
-| Sec. 5.2 | Removing NSFW Concepts               | [`experiments/nsfw/`](experiments/nsfw/)                     | ✅     |
-| Sec. 5.3 | Improving Classification Performance | [`experiments/classification/`](experiments/classification/) | ✅     |
-| Sec. 6   | Interpreting Model Adaptation        | [`experiments/finetune/`](experiments/finetune/)             | 🚫     |
+```powershell
+uv sync --locked --python 3.12 --no-dev --group reproduction
+uv run --no-sync python reproduction/run.py environment --mode smoke --run-id cpu-check
+uv run --no-sync python reproduction/run.py figure-04 --mode smoke --run-id cuda-check
+uv run --no-sync python reproduction/run.py --all --mode full --check
+uv run --no-sync python reproduction/run.py --all --mode full --run-id experiment-01
+```
+
+The full workflow records stage status under results/experiment-01. If a notebook input is produced there, use the linked module notebook and put its checked output in the run inbox. Continue with the same command and --resume.
 
 ## Citation
 

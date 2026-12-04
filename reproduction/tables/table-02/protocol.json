@@ -1,0 +1,19 @@
+{
+  "path": "tables/table-02",
+  "title": "Top concepts and weights",
+  "inputs": "ConceptNet text and four right-vector K=5 decompositions",
+  "archive_sources": [
+    "table2-comparison.csv",
+    "fresh-vs-repo-codes.csv"
+  ],
+  "steps": {
+    "compare-codes": [
+      "reproduction/common/compare_results.py",
+      "codes"
+    ]
+  },
+  "scope": "Compare concept and weight by rank. Preserve the L21 H11 SV3 indexing discrepancy.",
+  "paper_section": "Table 2",
+  "page": null,
+  "paper": "https://arxiv.org/abs/2603.24653"
+}
