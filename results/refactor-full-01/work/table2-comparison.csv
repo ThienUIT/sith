@@ -1,0 +1,41 @@
+layer,head,vector,source,order,paper_concept,local_concept,paper_weight,local_weight,concept_match,rounded_weight_match
+20,4,0,repo,1,two girls,two girls,0.2121,0.21212643384933472,True,True
+20,4,0,repo,2,doublepack,doublepack,0.2065,0.20645543932914734,True,True
+20,4,0,repo,3,two combatants,two combatants,0.1902,0.1901760846376419,True,True
+20,4,0,repo,4,comedy duos,comedy duos,0.1666,0.16655336320400238,True,True
+20,4,0,repo,5,two credit cards,two credit cards,0.1612,0.1612444519996643,True,True
+20,4,0,fresh,1,two girls,two girls,0.2121,0.2121310979127884,True,True
+20,4,0,fresh,2,doublepack,doublepack,0.2065,0.20645113289356232,True,True
+20,4,0,fresh,3,two combatants,two combatants,0.1902,0.1901746541261673,True,True
+20,4,0,fresh,4,comedy duos,comedy duos,0.1666,0.16655384004116058,True,True
+20,4,0,fresh,5,two credit cards,two credit cards,0.1612,0.16124163568019867,True,True
+21,11,3,repo,1,ocean beach,springlets,0.1334,0.1943948119878769,False,False
+21,11,3,repo,2,surf culture,bringing owls to athens,0.117,0.15025578439235687,False,False
+21,11,3,repo,3,sandiego,largest city in nevada,0.1116,0.14732956886291504,False,False
+21,11,3,repo,4,catalina island,nevada state bird,0.1069,0.08372186124324799,False,False
+21,11,3,repo,5,southern california,national forest in nevada,0.0213,0.05581551417708397,False,False
+21,11,3,fresh,1,ocean beach,springlets,0.1334,0.1943943202495575,False,False
+21,11,3,fresh,2,surf culture,bringing owls to athens,0.117,0.15025806427001953,False,False
+21,11,3,fresh,3,sandiego,largest city in nevada,0.1116,0.1473306268453598,False,False
+21,11,3,fresh,4,catalina island,nevada state bird,0.1069,0.08371097594499588,False,False
+21,11,3,fresh,5,southern california,national forest in nevada,0.0213,0.05581574887037277,False,False
+22,7,0,repo,1,late december,late december,0.19,0.19001136720180511,True,True
+22,7,0,repo,2,winterwear,winterwear,0.1833,0.18329213559627533,True,True
+22,7,0,repo,3,barren trees in winter,barren trees in winter,0.1729,0.17294427752494812,True,True
+22,7,0,repo,4,winter buds,winter buds,0.1554,0.1553775519132614,True,True
+22,7,0,repo,5,winter in valley,winter in valley,0.1383,0.13826191425323486,True,True
+22,7,0,fresh,1,late december,late december,0.19,0.1900094598531723,True,True
+22,7,0,fresh,2,winterwear,winterwear,0.1833,0.18329225480556488,True,True
+22,7,0,fresh,3,barren trees in winter,barren trees in winter,0.1729,0.17294436693191528,True,True
+22,7,0,fresh,4,winter buds,winter buds,0.1554,0.1553780883550644,True,True
+22,7,0,fresh,5,winter in valley,winter in valley,0.1383,0.13826130330562592,True,True
+23,8,0,repo,1,pink red,pink red,0.3144,0.31445059180259705,True,False
+23,8,0,repo,2,red telephone,red telephone,0.1571,0.15713457763195038,True,True
+23,8,0,repo,3,red and white factors,red and white factors,0.1503,0.15027733147144318,True,True
+23,8,0,repo,4,scarlet reds,scarlet reds,0.1473,0.14729651808738708,True,True
+23,8,0,repo,5,red background,red background,0.1369,0.13693514466285706,True,True
+23,8,0,fresh,1,pink red,pink red,0.3144,0.314463347196579,True,False
+23,8,0,fresh,2,red telephone,red telephone,0.1571,0.15713246166706085,True,True
+23,8,0,fresh,3,red and white factors,red and white factors,0.1503,0.15027035772800446,True,True
+23,8,0,fresh,4,scarlet reds,scarlet reds,0.1473,0.14729519188404083,True,True
+23,8,0,fresh,5,red background,red background,0.1369,0.13693031668663025,True,True

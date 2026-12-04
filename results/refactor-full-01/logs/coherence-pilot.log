@@ -1,0 +1,5 @@
+
+2026-12-04T04:29:59.921156+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/fidelity/coherence_packet.py export
+Exported 120 blind clusters (12 SVs x 5 methods x 2 K) to D:\CodingFunny\SITH\results\refactor-full-01\work\hybrid\coherence-packet.json
+Saved unblinding key to D:\CodingFunny\SITH\results\refactor-full-01\work\hybrid\coherence-key.json
+Packet SHA-256: 09462ba599f633e2527c2cd092fb23fbef5258fe6940eada6c8899c20fa297b7

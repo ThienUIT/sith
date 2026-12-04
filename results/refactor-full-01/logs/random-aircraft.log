@@ -1,0 +1,84 @@
+
+2026-12-04T04:12:00.622386+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/classification/table5_random.py aircraft --output D:\CodingFunny\SITH\results\refactor-full-01\work/random-aircraft.json
+Python 3.12.15, torch 2.11.0+cu128, open_clip 3.3.0, GPU NVIDIA GeForce RTX 5060 Ti
+SITH source: D:\CodingFunny\SITH\src\sith\__init__.py
+Encoding class names:   0%|          | 0/100 [00:00<?, ?it/s]Encoding class names:   1%|          | 1/100 [00:00<01:08,  1.45it/s]Encoding class names:   7%|▋         | 7/100 [00:00<00:08, 11.36it/s]Encoding class names:  12%|█▏        | 12/100 [00:00<00:04, 18.86it/s]Encoding class names:  17%|█▋        | 17/100 [00:00<00:03, 25.55it/s]Encoding class names:  22%|██▏       | 22/100 [00:01<00:02, 31.29it/s]Encoding class names:  27%|██▋       | 27/100 [00:01<00:02, 35.92it/s]Encoding class names:  33%|███▎      | 33/100 [00:01<00:01, 40.17it/s]Encoding class names:  38%|███▊      | 38/100 [00:01<00:01, 42.65it/s]Encoding class names:  43%|████▎     | 43/100 [00:01<00:01, 44.28it/s]Encoding class names:  49%|████▉     | 49/100 [00:01<00:01, 46.06it/s]Encoding class names:  54%|█████▍    | 54/100 [00:01<00:00, 46.69it/s]Encoding class names:  60%|██████    | 60/100 [00:01<00:00, 47.73it/s]Encoding class names:  65%|██████▌   | 65/100 [00:01<00:00, 48.20it/s]Encoding class names:  70%|███████   | 70/100 [00:02<00:00, 48.45it/s]Encoding class names:  75%|███████▌  | 75/100 [00:02<00:00, 48.75it/s]Encoding class names:  80%|████████  | 80/100 [00:02<00:00, 48.79it/s]Encoding class names:  85%|████████▌ | 85/100 [00:02<00:00, 48.94it/s]Encoding class names:  90%|█████████ | 90/100 [00:02<00:00, 49.11it/s]Encoding class names:  95%|█████████▌| 95/100 [00:02<00:00, 48.84it/s]Encoding class names: 100%|██████████| 100/100 [00:02<00:00, 37.29it/s]
+aircraft: 3333 test images. Calculating SITH interventions.
+aircraft: batch 1/105, 24.2s
+aircraft: batch 10/105, 38.7s
+aircraft: batch 20/105, 54.9s
+aircraft: batch 30/105, 71.3s
+aircraft: batch 40/105, 88.9s
+aircraft: batch 50/105, 106.8s
+aircraft: batch 60/105, 124.3s
+aircraft: batch 70/105, 142.4s
+aircraft: batch 80/105, 160.1s
+aircraft: batch 90/105, 177.7s
+aircraft: batch 100/105, 195.5s
+aircraft: batch 105/105, 202.5s
+{
+  "metrics": {
+    "baseline": {
+      "correct": 1222,
+      "accuracy_pct": 36.66366636663667,
+      "gained": 0,
+      "lost": 0,
+      "prediction_disagreements": 0
+    },
+    "sith": {
+      "correct": 1149,
+      "accuracy_pct": 34.473447344734474,
+      "gained": 69,
+      "lost": 142,
+      "prediction_disagreements": 569
+    },
+    "folded_identity": {
+      "correct": 1221,
+      "accuracy_pct": 36.633663366336634,
+      "gained": 0,
+      "lost": 1,
+      "prediction_disagreements": 3
+    },
+    "random_11": {
+      "correct": 1142,
+      "accuracy_pct": 34.26342634263426,
+      "gained": 66,
+      "lost": 146,
+      "prediction_disagreements": 554
+    },
+    "random_23": {
+      "correct": 1143,
+      "accuracy_pct": 34.293429342934296,
+      "gained": 67,
+      "lost": 146,
+      "prediction_disagreements": 573
+    },
+    "random_37": {
+      "correct": 1148,
+      "accuracy_pct": 34.44344434443444,
+      "gained": 72,
+      "lost": 146,
+      "prediction_disagreements": 565
+    },
+    "random_47": {
+      "correct": 1145,
+      "accuracy_pct": 34.35343534353436,
+      "gained": 68,
+      "lost": 145,
+      "prediction_disagreements": 568
+    },
+    "random_59": {
+      "correct": 1147,
+      "accuracy_pct": 34.41344134413441,
+      "gained": 69,
+      "lost": 144,
+      "prediction_disagreements": 566
+    }
+  },
+  "parity": {
+    "prefix_baseline_max_abs": 0.0,
+    "prefix_sith_max_abs": 0.0,
+    "folded_identity_max_abs": 0.010908126831054688,
+    "folded_identity_top1_disagreements": 3
+  }
+}

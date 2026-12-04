@@ -1,0 +1,14 @@
+{
+  "seed": 107,
+  "procedure": "Uniform sample of eight packet rows. Codex read the collage and concepts before joining model scores or arm labels. Table 22 rubric.",
+  "rows": [
+    {"id": "Q032", "audit_score": 2, "evidence": "Three panels prominently use red, matching the listed red color palette."},
+    {"id": "Q080", "audit_score": 1, "evidence": "One panel shows a phone taking a photo and two show cameras. The phone concept is only explicit in one panel."},
+    {"id": "Q075", "audit_score": 2, "evidence": "Three panels show flames, including a fireplace, so the fire-related concepts have repeated visual support."},
+    {"id": "Q094", "audit_score": 1, "evidence": "Maple leaves and Australian flags suggest listed locations. They do not establish Ontario or New South Wales specifically."},
+    {"id": "Q085", "audit_score": 2, "evidence": "Several panels show orange accents, one shows purple lighting, and one shows a glue bottle."},
+    {"id": "Q055", "audit_score": 1, "evidence": "The residential kitchen provides a weak cue for the listed housing concept."},
+    {"id": "Q062", "audit_score": 0, "evidence": "The photographed merchandise and food give no identifiable match to the listed concepts."},
+    {"id": "Q040", "audit_score": 1, "evidence": "The figurines and paired subjects suggest pairing. The listed situations are mostly absent."}
+  ]
+}

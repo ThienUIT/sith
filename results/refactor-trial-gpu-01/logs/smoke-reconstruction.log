@@ -1,0 +1,9 @@
+
+2026-12-04T03:24:31.354657+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/common/offline_run.py entry-point reproduction/modules/reconstruction/reconstruct_layer.py flowers --max-samples 8 --batch-size 4 --partial-grid
+Python 3.12.15, torch 2.11.0+cu128, open_clip 3.3.0, GPU NVIDIA GeForce RTX 5060 Ti
+SITH source: D:\CodingFunny\SITH\src\sith\__init__.py
+Working directory: D:\CodingFunny\SITH
+Encoding class names:   0%|          | 0/102 [00:00<?, ?it/s]Encoding class names:   1%|          | 1/102 [00:01<02:00,  1.19s/it]Encoding class names:  13%|█▎        | 13/102 [00:01<00:06, 13.56it/s]Encoding class names:  25%|██▌       | 26/102 [00:01<00:02, 28.34it/s]Encoding class names:  36%|███▋      | 37/102 [00:01<00:01, 41.09it/s]Encoding class names:  48%|████▊     | 49/102 [00:01<00:00, 54.86it/s]Encoding class names:  59%|█████▉    | 60/102 [00:01<00:00, 64.79it/s]Encoding class names:  70%|██████▉   | 71/102 [00:01<00:00, 74.00it/s]Encoding class names:  82%|████████▏ | 84/102 [00:01<00:00, 87.07it/s]Encoding class names:  95%|█████████▌| 97/102 [00:02<00:00, 95.46it/s]Encoding class names: 100%|██████████| 102/102 [00:02<00:00, 48.39it/s]
+flowers:   0%|          | 0/2 [00:00<?, ?it/s]flowers:  50%|█████     | 1/2 [00:01<00:01,  1.43s/it]flowers: 100%|██████████| 2/2 [00:01<00:00,  1.45it/s]flowers: 100%|██████████| 2/2 [00:01<00:00,  1.25it/s]
+{"dataset": "flowers", "n": 8, "counts": {"baseline": 8, "zero": 8, "zero_vo_keep_bias": 8, "folded_identity": 8, "topk_sparsity-5": 8}, "folded_identity_prediction_disagreements": 0}
+Elapsed seconds: 23.7

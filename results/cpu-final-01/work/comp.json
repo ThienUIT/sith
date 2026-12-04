@@ -1,0 +1,8 @@
+{
+  "source": "D:\\CodingFunny\\SITH\\src\\sith\\__init__.py",
+  "python": "3.12.15",
+  "torch": "2.11.0+cu128",
+  "cuda": true,
+  "open_clip": "3.3.0",
+  "comp": "passed"
+}

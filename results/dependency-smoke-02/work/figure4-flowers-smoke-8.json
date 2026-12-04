@@ -1,0 +1,12 @@
+{
+  "dataset": "flowers",
+  "n": 8,
+  "counts": {
+    "baseline": 8,
+    "zero": 8,
+    "zero_vo_keep_bias": 8,
+    "folded_identity": 8,
+    "topk_sparsity-5": 8
+  },
+  "folded_identity_prediction_disagreements": 0
+}

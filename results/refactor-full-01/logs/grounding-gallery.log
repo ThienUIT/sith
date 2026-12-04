@@ -1,0 +1,26 @@
+
+2026-12-04T04:30:05.004262+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/grounding/grounding_cc12m.py
+Python 3.12.15, torch 2.11.0+cu128, open_clip 3.3.0, GPU NVIDIA GeForce RTX 5060 Ti
+SITH source: D:\CodingFunny\SITH\src\sith\__init__.py
+Encoded 384 CC12M gallery images.
+Encoded 768 CC12M gallery images.
+Encoded 1152 CC12M gallery images.
+Encoded 1536 CC12M gallery images.
+Encoded 1920 CC12M gallery images.
+Encoded 2304 CC12M gallery images.
+Encoded 2688 CC12M gallery images.
+Encoded 3072 CC12M gallery images.
+Encoded 3456 CC12M gallery images.
+Encoded 3840 CC12M gallery images.
+Encoded 4224 CC12M gallery images.
+Encoded 4608 CC12M gallery images.
+Encoded 4992 CC12M gallery images.
+textspan: fitted and retrieved layer 20.
+textspan: fitted and retrieved layer 21.
+textspan: fitted and retrieved layer 22.
+textspan: fitted and retrieved layer 23.
+textspan-conceptnet: fitted and retrieved layer 20.
+textspan-conceptnet: fitted and retrieved layer 21.
+textspan-conceptnet: fitted and retrieved layer 22.
+textspan-conceptnet: fitted and retrieved layer 23.
+CC12M: 4017 gallery images, 96 blind collages, 60 appendix examples.

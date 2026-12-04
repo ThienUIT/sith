@@ -1,0 +1,99 @@
+case,metric,unit,variant,n,local,author,difference,match,relation,paper
+23/4/0/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept group of groups of women"
+23/4/0/left/1,weight,coefficient,fresh,1,0.23647929728031158,0.2365,-2.0702719688403537e-05,,comparison,Table 10
+23/4/0/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept saint agnes eves"
+23/4/0/left/2,weight,coefficient,fresh,1,0.21990682184696198,0.2199,6.821846961962974e-06,,comparison,Table 10
+23/4/0/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept women's writing"
+23/4/0/left/3,weight,coefficient,fresh,1,0.18352708220481873,0.1835,2.708220481872914e-05,,comparison,Table 10
+23/4/0/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept girlswear"
+23/4/0/left/4,weight,coefficient,fresh,1,0.16703730821609497,0.167,3.7308216094961155e-05,,comparison,Table 10
+23/4/0/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept business girl"
+23/4/0/left/5,weight,coefficient,fresh,1,0.15873420238494873,0.1587,3.420238494872274e-05,,comparison,Table 10
+23/4/0/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept father and son"
+23/4/0/right/1,weight,coefficient,fresh,1,0.1843637228012085,0.1844,-3.6277198791512255e-05,,comparison,Table 10
+23/4/0/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept men's aesthetic"
+23/4/0/right/2,weight,coefficient,fresh,1,0.16230855882167816,0.1623,8.558821678161799e-06,,comparison,Table 10
+23/4/0/right/3,concept_match,binary,fresh,1,0,1,-1.0,,comparison,"Table 10, concept gay male s"
+23/4/0/right/3,weight,coefficient,fresh,1,0.15300306677818298,0.153,3.066778182986285e-06,,comparison,Table 10
+23/4/0/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept groomsmen"
+23/4/0/right/4,weight,coefficient,fresh,1,0.13945364952087402,0.1394,5.36495208740273e-05,,comparison,Table 10
+23/4/0/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept sexy guys"
+23/4/0/right/5,weight,coefficient,fresh,1,0.08256455510854721,0.0826,-3.544489145279606e-05,,comparison,Table 10
+23/4/1/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept young boy"
+23/4/1/left/1,weight,coefficient,fresh,1,0.19562050700187683,0.1956,2.0507001876834963e-05,,comparison,Table 10
+23/4/1/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept solo comedian"
+23/4/1/left/2,weight,coefficient,fresh,1,0.15259474515914917,0.1526,-5.25484085084349e-06,,comparison,Table 10
+23/4/1/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept child in camp"
+23/4/1/left/3,weight,coefficient,fresh,1,0.14399394392967224,0.144,-6.056070327747909e-06,,comparison,Table 10
+23/4/1/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept juvenile vagrant"
+23/4/1/left/4,weight,coefficient,fresh,1,0.13484854996204376,0.1348,4.8549962043759054e-05,,comparison,Table 10
+23/4/1/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept transit worker"
+23/4/1/left/5,weight,coefficient,fresh,1,0.1347784847021103,0.1348,-2.1515297889712626e-05,,comparison,Table 10
+23/4/1/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept unhappy couples"
+23/4/1/right/1,weight,coefficient,fresh,1,0.2709815204143524,0.271,-1.847958564760166e-05,,comparison,Table 10
+23/4/1/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept tag team"
+23/4/1/right/2,weight,coefficient,fresh,1,0.20253533124923706,0.2025,3.5331249237047224e-05,,comparison,Table 10
+23/4/1/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept co founders"
+23/4/1/right/3,weight,coefficient,fresh,1,0.18600937724113464,0.186,9.377241134644887e-06,,comparison,Table 10
+23/4/1/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept tandem bicycles"
+23/4/1/right/4,weight,coefficient,fresh,1,0.17479828000068665,0.1748,-1.7199993133654168e-06,,comparison,Table 10
+23/4/1/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept couples together"
+23/4/1/right/5,weight,coefficient,fresh,1,0.08642484247684479,0.0864,2.4842476844783024e-05,,comparison,Table 10
+23/4/2/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept junior bridesmaids"
+23/4/2/left/1,weight,coefficient,fresh,1,0.2662518620491028,0.2663,-4.813795089719797e-05,,comparison,Table 10
+23/4/2/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept generic kids"
+23/4/2/left/2,weight,coefficient,fresh,1,0.18797573447227478,0.188,-2.426552772522017e-05,,comparison,Table 10
+23/4/2/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept children training"
+23/4/2/left/3,weight,coefficient,fresh,1,0.18338125944137573,0.1834,-1.874055862427504e-05,,comparison,Table 10
+23/4/2/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept kids who brothers"
+23/4/2/left/4,weight,coefficient,fresh,1,0.17122213542461395,0.1712,2.2135424613961563e-05,,comparison,Table 10
+23/4/2/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept kids together"
+23/4/2/left/5,weight,coefficient,fresh,1,0.09318001568317413,0.0932,-1.9984316825871762e-05,,comparison,Table 10
+23/4/2/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept man health worker"
+23/4/2/right/1,weight,coefficient,fresh,1,0.13224807381629944,0.1322,4.807381629942653e-05,,comparison,Table 10
+23/4/2/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept clumsy spouse"
+23/4/2/right/2,weight,coefficient,fresh,1,0.11374327540397644,0.1137,4.3275403976444915e-05,,comparison,Table 10
+23/4/2/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept heterosexual woman in love"
+23/4/2/right/3,weight,coefficient,fresh,1,0.10515940189361572,0.1052,-4.059810638427919e-05,,comparison,Table 10
+23/4/2/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept testing routine on spouse"
+23/4/2/right/4,weight,coefficient,fresh,1,0.10150768607854843,0.1015,7.686078548424513e-06,,comparison,Table 10
+23/4/2/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept spouse scares"
+23/4/2/right/5,weight,coefficient,fresh,1,0.07805163413286209,0.0781,-4.836586713791169e-05,,comparison,Table 10
+23/4/3/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept father and daughter"
+23/4/3/left/1,weight,coefficient,fresh,1,0.30785059928894043,0.3078,5.059928894041166e-05,,comparison,Table 10
+23/4/3/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept two children"
+23/4/3/left/2,weight,coefficient,fresh,1,0.17255090177059174,0.1726,-4.909822940826758e-05,,comparison,Table 10
+23/4/3/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept both periodicals"
+23/4/3/left/3,weight,coefficient,fresh,1,0.14354170858860016,0.1435,4.1708588600170016e-05,,comparison,Table 10
+23/4/3/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept both cities in california"
+23/4/3/left/4,weight,coefficient,fresh,1,0.12891456484794617,0.1289,1.4564847946180182e-05,,comparison,Table 10
+23/4/3/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept two pennies worth"
+23/4/3/left/5,weight,coefficient,fresh,1,0.12117594480514526,0.1212,-2.4055194854738504e-05,,comparison,Table 10
+23/4/3/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept vocal quintet"
+23/4/3/right/1,weight,coefficient,fresh,1,0.1820879876613617,0.1821,-1.2012338638317521e-05,,comparison,Table 10
+23/4/3/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept group of homosexuals"
+23/4/3/right/2,weight,coefficient,fresh,1,0.16094039380550385,0.1609,4.039380550385774e-05,,comparison,Table 10
+23/4/3/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept group complaining"
+23/4/3/right/3,weight,coefficient,fresh,1,0.14236211776733398,0.1424,-3.7882232666014426e-05,,comparison,Table 10
+23/4/3/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept group of men"
+23/4/3/right/4,weight,coefficient,fresh,1,0.09828618913888931,0.0983,-1.3810861110685746e-05,,comparison,Table 10
+23/4/3/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept five man group"
+23/4/3/right/5,weight,coefficient,fresh,1,0.06788259744644165,0.0679,-1.740255355835163e-05,,comparison,Table 10
+23/4/4/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept mother son"
+23/4/4/left/1,weight,coefficient,fresh,1,0.22721824049949646,0.2272,1.8240499496446905e-05,,comparison,Table 10
+23/4/4/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept friction between moms and sons"
+23/4/4/left/2,weight,coefficient,fresh,1,0.1833343505859375,0.1833,3.435058593750928e-05,,comparison,Table 10
+23/4/4/left/3,concept_match,binary,fresh,1,0,1,-1.0,,comparison,"Table 10, concept k i"
+23/4/4/left/3,weight,coefficient,fresh,1,0.18073761463165283,0.1807,3.761463165283252e-05,,comparison,Table 10
+23/4/4/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept businesswomen"
+23/4/4/left/4,weight,coefficient,fresh,1,0.1703672707080841,0.1704,-3.272929191588947e-05,,comparison,Table 10
+23/4/4/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept trans lesbians"
+23/4/4/left/5,weight,coefficient,fresh,1,0.15387411415576935,0.1539,-2.588584423066087e-05,,comparison,Table 10
+23/4/4/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept teen lolita"
+23/4/4/right/1,weight,coefficient,fresh,1,0.1559578776359558,0.156,-4.212236404418923e-05,,comparison,Table 10
+23/4/4/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept dads girl"
+23/4/4/right/2,weight,coefficient,fresh,1,0.15139621496200562,0.1514,-3.78503799439156e-06,,comparison,Table 10
+23/4/4/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept little girl's hair"
+23/4/4/right/3,weight,coefficient,fresh,1,0.11053451150655746,0.1105,3.45115065574636e-05,,comparison,Table 10
+23/4/4/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 10, concept daughter dad"
+23/4/4/right/4,weight,coefficient,fresh,1,0.08095871657133102,0.081,-4.1283428668978384e-05,,comparison,Table 10

@@ -1,0 +1,3 @@
+case,metric,unit,variant,n,local,author,difference,match,relation,paper
+flowers,baseline,%,table5-repo-codes-flowers,2463,76.53268371904181,76.5,0.03268371904181322,,comparison,Table 5
+flowers,edited,%,table5-repo-codes-flowers,2463,76.97929354445797,77.5,-0.520706455542026,,comparison,Table 5

@@ -1,0 +1,296 @@
+table,layer,head,rank,side,order,paper_concept,paper_weight,local_weight,concept_match,rounded_weight_match
+7,22,2,0,left,1,gogglebox,0.173,0.17303957045078278,True,True
+7,22,2,0,left,2,cleaning living room,0.1713,0.1713031828403473,True,True
+7,22,2,0,left,3,hotel suite,0.1609,0.1609438806772232,True,True
+7,22,2,0,left,4,kitchen bedroom bathroom,0.147,0.14701490104198456,True,True
+7,22,2,0,left,5,room of house,0.1068,0.1067802831530571,True,True
+7,22,2,0,right,1,outdoor concert,0.1937,0.193745955824852,True,True
+7,22,2,0,right,2,park near mall entrance,0.192,0.19202232360839844,True,True
+7,22,2,0,right,3,outside budget,0.189,0.1890171468257904,True,True
+7,22,2,0,right,4,having s outdoors,0.1883,0.18829047679901123,False,True
+7,22,2,0,right,5,outdoor stalls,0.1638,0.16379867494106293,True,True
+7,22,2,1,left,1,roadside trees,0.1622,0.16219444572925568,True,True
+7,22,2,1,left,2,street price,0.1557,0.1557360589504242,True,True
+7,22,2,1,left,3,getting outdoors,0.1546,0.15457777678966522,True,True
+7,22,2,1,left,4,product for car owners,0.137,0.13700520992279053,True,True
+7,22,2,1,left,5,street mobile,0.082,0.08202970027923584,True,True
+7,22,2,1,right,1,locker room,0.2331,0.23311148583889008,True,True
+7,22,2,1,right,2,conference center,0.1971,0.19712036848068237,True,True
+7,22,2,1,right,3,banquetting,0.1832,0.18314678966999054,True,False
+7,22,2,1,right,4,building institution club etc,0.1538,0.15382425487041473,True,True
+7,22,2,1,right,5,wedding hall,0.1244,0.12442386150360107,True,True
+7,22,2,2,left,1,balcony bra,0.2164,0.21643491089344025,True,True
+7,22,2,2,left,2,accommodation set aside for guests,0.2002,0.20015844702720642,True,True
+7,22,2,2,left,3,outdoor home,0.1697,0.1697235107421875,True,True
+7,22,2,2,left,4,lawn parties,0.1653,0.16525894403457642,True,True
+7,22,2,2,left,5,relaxing on porch,0.1228,0.1227630004286766,True,True
+7,22,2,2,right,1,checkout clerk at supermarket,0.1383,0.13831056654453278,True,True
+7,22,2,2,right,2,optical store,0.1296,0.1295771300792694,True,True
+7,22,2,2,right,3,store interior,0.11,0.11003744602203369,True,True
+7,22,2,2,right,4,in bookstore,0.1051,0.1051446720957756,True,True
+7,22,2,2,right,5,computer store owner,0.0852,0.08522961288690567,True,True
+7,22,2,3,left,1,play in back yard,0.1716,0.17159071564674377,True,True
+7,22,2,3,left,2,basement style foundation,0.1527,0.15265147387981415,True,True
+7,22,2,3,left,3,garden office,0.1522,0.15224123001098633,True,True
+7,22,2,3,left,4,work productive watch,0.1393,0.13928811252117157,True,True
+7,22,2,3,left,5,home office,0.1022,0.10213961452245712,True,False
+7,22,2,3,right,1,travel on roads,0.1859,0.18594366312026978,True,True
+7,22,2,3,right,2,nuptial procession,0.1784,0.17837657034397125,True,True
+7,22,2,3,right,3,escort bride,0.1742,0.17418994009494781,True,True
+7,22,2,3,right,4,automobile expo,0.1658,0.16579943895339966,True,True
+7,22,2,3,right,5,road maps,0.1534,0.15339051187038422,True,True
+7,22,2,4,left,1,wedding food,0.194,0.1940029263496399,True,True
+7,22,2,4,left,2,sales event,0.1519,0.1519220471382141,True,True
+7,22,2,4,left,3,car festooned for celebration,0.1513,0.1512981504201889,True,True
+7,22,2,4,left,4,birthday banquet,0.1222,0.12224212288856506,True,True
+7,22,2,4,left,5,outdoor party,0.1138,0.11372650414705276,True,False
+7,22,2,4,right,1,travel from city to city,0.1948,0.19476614892482758,True,True
+7,22,2,4,right,2,most stadiums,0.1629,0.1629520207643509,True,False
+7,22,2,4,right,3,boarding bridge,0.1555,0.1554698646068573,True,True
+7,22,2,4,right,4,metro stations,0.1076,0.10757175087928772,True,True
+7,22,2,4,right,5,located between flights of stairs,0.1046,0.10457322001457214,True,True
+8,22,3,0,left,1,pullover sweater,0.1905,0.19046494364738464,True,True
+8,22,3,0,left,2,necklacings,0.1726,0.17263124883174896,True,True
+8,22,3,0,left,3,museum bust,0.172,0.17202118039131165,True,True
+8,22,3,0,left,4,water on chest,0.1484,0.14834266901016235,True,False
+8,22,3,0,left,5,on chest,0.1204,0.12042154371738434,True,True
+8,22,3,0,right,1,frieze pants,0.1977,0.19768890738487244,True,True
+8,22,3,0,right,2,pair of short pantlegs,0.1654,0.16542339324951172,True,True
+8,22,3,0,right,3,curtains,0.158,0.15802283585071564,True,True
+8,22,3,0,right,4,classic pants,0.1186,0.11865141987800598,True,False
+8,22,3,0,right,5,summer trousers,0.1148,0.11477060616016388,True,True
+8,22,3,1,left,1,long jacket,0.1569,0.1568622887134552,True,True
+8,22,3,1,left,2,invite job applications,0.146,0.14600388705730438,True,True
+8,22,3,1,left,3,card case,0.1157,0.1156633123755455,True,True
+8,22,3,1,left,4,invitation card,0.0733,0.07328486442565918,True,True
+8,22,3,1,left,5,pc card,0.0571,0.05704737454652786,True,False
+8,22,3,1,right,1,shirt arm,0.304,0.3039771318435669,True,True
+8,22,3,1,right,2,nest table,0.1871,0.1870485544204712,True,False
+8,22,3,1,right,3,tablebases,0.1627,0.16267746686935425,True,True
+8,22,3,1,right,4,tabletopped,0.1433,0.14326460659503937,True,True
+8,22,3,1,right,5,table,0.063,0.06296108663082123,True,True
+8,22,3,2,left,1,open fence,0.1835,0.1835462898015976,True,True
+8,22,3,2,left,2,wig head,0.1754,0.17539988458156586,True,True
+8,22,3,2,left,3,hearing,0.1661,0.16611012816429138,True,True
+8,22,3,2,left,4,earsies,0.1175,0.11743266880512238,True,False
+8,22,3,2,left,5,human ears,0.0388,0.03887632489204407,True,False
+8,22,3,2,right,1,iliotibial band,0.2007,0.20076100528240204,True,False
+8,22,3,2,right,2,dress and skirts,0.1926,0.19254910945892334,True,False
+8,22,3,2,right,3,shirtdress,0.1881,0.18812496960163116,True,True
+8,22,3,2,right,4,drawer under telephone,0.1648,0.16479285061359406,True,True
+8,22,3,2,right,5,under dress,0.1175,0.11756018549203873,True,False
+8,22,3,3,left,1,backpack,0.1874,0.1873447746038437,True,False
+8,22,3,3,left,2,hairpin for bun,0.1719,0.17187200486660004,True,True
+8,22,3,3,left,3,shoulder blade,0.1514,0.15141065418720245,True,True
+8,22,3,3,left,4,back tee,0.1467,0.1467147022485733,True,True
+8,22,3,3,left,5,pin back hair,0.1119,0.11192218214273453,True,True
+8,22,3,3,right,1,facial,0.1993,0.19925828278064728,False,True
+8,22,3,3,right,2,inregisters,0.1785,0.17848087847232819,True,True
+8,22,3,3,right,3,polydactylies,0.1489,0.1489228904247284,True,True
+8,22,3,3,right,4,feet touch cold floor,0.1425,0.14254267513751984,True,True
+8,22,3,3,right,5,foot,0.0561,0.05608537793159485,False,True
+8,22,3,4,left,1,ceiling floor,0.177,0.17701783776283264,True,True
+8,22,3,4,left,2,outdoor ceiling,0.117,0.11698588728904724,True,True
+8,22,3,4,left,3,ceiling under roof,0.0685,0.06844443827867508,True,False
+8,22,3,4,left,4,something ceiling,0.0683,0.06831713020801544,True,True
+8,22,3,4,left,5,ceiling,0.0138,0.013849341310560703,True,True
+8,22,3,4,right,1,controlling wrist,0.1977,0.1977142095565796,True,True
+8,22,3,4,right,2,short jacket,0.1939,0.19392284750938416,True,True
+8,22,3,4,right,3,cool tankards,0.1829,0.18293823301792145,True,True
+8,22,3,4,right,4,small mug,0.1414,0.14140629768371582,True,True
+8,22,3,4,right,5,wrist timepiece,0.086,0.08603204786777496,True,True
+9,23,0,0,left,1,interknits,0.1811,0.18105491995811462,True,True
+9,23,0,0,left,2,comfortable clothes,0.1682,0.16820240020751953,True,True
+9,23,0,0,left,3,embroidered into cloth with sewing,0.1634,0.1633935570716858,True,True
+9,23,0,0,left,4,made from cloth,0.152,0.1519632637500763,True,True
+9,23,0,0,left,5,cloth car seat,0.1429,0.1429431438446045,True,True
+9,23,0,0,right,1,leathery skin,0.2421,0.24214112758636475,True,True
+9,23,0,0,right,2,encaustics,0.189,0.18901169300079346,True,True
+9,23,0,0,right,3,persulphates,0.1549,0.15491986274719238,True,True
+9,23,0,0,right,4,gloss stick,0.1489,0.14888958632946014,True,True
+9,23,0,0,right,5,rubber and latex,0.1392,0.13919182121753693,True,True
+9,23,0,1,left,1,steel aluminium,0.1945,0.1945020854473114,True,True
+9,23,0,1,left,2,played with small metal rod,0.1439,0.14392368495464325,True,True
+9,23,0,1,left,3,metal helmet,0.1322,0.13217896223068237,True,True
+9,23,0,1,left,4,metal jewelry,0.1264,0.1264553666114807,True,False
+9,23,0,1,left,5,piece of metal furniture,0.1173,0.11730050295591354,True,True
+9,23,0,1,right,1,embroidered into cloth with sewing,0.1977,0.19771496951580048,True,True
+9,23,0,1,right,2,suede leather,0.153,0.15299788117408752,True,True
+9,23,0,1,right,3,goatskins,0.1333,0.13325172662734985,True,True
+9,23,0,1,right,4,fruit leather,0.1299,0.1299332082271576,True,True
+9,23,0,1,right,5,soft leather,0.1166,0.11657746881246567,True,True
+9,23,0,2,left,1,food color,0.1818,0.18182159960269928,True,True
+9,23,0,2,left,2,look at paintings of food,0.1671,0.16710911691188812,True,True
+9,23,0,2,left,3,drinking yogurt,0.1571,0.1571081131696701,True,True
+9,23,0,2,left,4,packaged breakfast food,0.142,0.14198976755142212,True,True
+9,23,0,2,left,5,peanut pastes,0.1356,0.13561375439167023,True,True
+9,23,0,2,right,1,leather flower,0.14,0.1400524377822876,True,False
+9,23,0,2,right,2,leather trades,0.1352,0.135239839553833,True,True
+9,23,0,2,right,3,leatherwork,0.1072,0.10723491758108139,True,True
+9,23,0,2,right,4,upholstered with leather,0.1056,0.10561424493789673,True,True
+9,23,0,2,right,5,leather case,0.1003,0.10031413286924362,True,True
+9,23,0,3,left,1,knittabilities,0.2002,0.20016634464263916,True,True
+9,23,0,3,left,2,wood and plastic,0.186,0.18600599467754364,True,True
+9,23,0,3,left,3,credit plastic,0.1829,0.18287736177444458,True,True
+9,23,0,3,left,4,plastic art,0.1398,0.13986307382583618,True,False
+9,23,0,3,left,5,plastic furniture,0.1332,0.13321636617183685,True,True
+9,23,0,3,right,1,comforting drink,0.2469,0.24688959121704102,True,True
+9,23,0,3,right,2,paramount titles,0.1969,0.19687357544898987,True,True
+9,23,0,3,right,3,steel wines,0.1965,0.1964472234249115,True,False
+9,23,0,3,right,4,stainless iron,0.1802,0.18020525574684143,True,True
+9,23,0,4,left,1,glass making,0.2246,0.22460781037807465,True,True
+9,23,0,4,left,2,nanotherapeutics,0.1837,0.18373215198516846,True,True
+9,23,0,4,left,3,vodka luges,0.1649,0.16494667530059814,True,True
+9,23,0,4,left,4,mold on liquids,0.1409,0.1408500224351883,True,True
+9,23,0,4,left,5,glass ingredient,0.1257,0.1257483959197998,True,True
+9,23,0,4,right,1,uncensorship,0.1668,0.16679850220680237,True,True
+9,23,0,4,right,2,putting images on paper,0.1632,0.1631646603345871,True,True
+9,23,0,4,right,3,posting children's art work on,0.1536,0.15365180373191833,True,False
+9,23,0,4,right,4,paper tickets,0.1452,0.1452191025018692,True,True
+9,23,0,4,right,5,literary journalism,0.1344,0.1344057023525238,True,True
+10,23,4,0,left,1,group of groups of women,0.2365,0.23647929728031158,True,True
+10,23,4,0,left,2,saint agnes eves,0.2199,0.21990682184696198,True,True
+10,23,4,0,left,3,women's writing,0.1835,0.18352708220481873,True,True
+10,23,4,0,left,4,girlswear,0.167,0.16703730821609497,True,True
+10,23,4,0,left,5,business girl,0.1587,0.15873420238494873,True,True
+10,23,4,0,right,1,father and son,0.1844,0.1843637228012085,True,True
+10,23,4,0,right,2,men's aesthetic,0.1623,0.16230855882167816,True,True
+10,23,4,0,right,3,gay male s,0.153,0.15300306677818298,False,True
+10,23,4,0,right,4,groomsmen,0.1394,0.13945364952087402,True,False
+10,23,4,0,right,5,sexy guys,0.0826,0.08256455510854721,True,True
+10,23,4,1,left,1,young boy,0.1956,0.19562050700187683,True,True
+10,23,4,1,left,2,solo comedian,0.1526,0.15259474515914917,True,True
+10,23,4,1,left,3,child in camp,0.144,0.14399394392967224,True,True
+10,23,4,1,left,4,juvenile vagrant,0.1348,0.13484854996204376,True,True
+10,23,4,1,left,5,transit worker,0.1348,0.1347784847021103,True,True
+10,23,4,1,right,1,unhappy couples,0.271,0.2709815204143524,True,True
+10,23,4,1,right,2,tag team,0.2025,0.20253533124923706,True,True
+10,23,4,1,right,3,co founders,0.186,0.18600937724113464,True,True
+10,23,4,1,right,4,tandem bicycles,0.1748,0.17479828000068665,True,True
+10,23,4,1,right,5,couples together,0.0864,0.08642484247684479,True,True
+10,23,4,2,left,1,junior bridesmaids,0.2663,0.2662518620491028,True,True
+10,23,4,2,left,2,generic kids,0.188,0.18797573447227478,True,True
+10,23,4,2,left,3,children training,0.1834,0.18338125944137573,True,True
+10,23,4,2,left,4,kids who brothers,0.1712,0.17122213542461395,True,True
+10,23,4,2,left,5,kids together,0.0932,0.09318001568317413,True,True
+10,23,4,2,right,1,man health worker,0.1322,0.13224807381629944,True,True
+10,23,4,2,right,2,clumsy spouse,0.1137,0.11374327540397644,True,True
+10,23,4,2,right,3,heterosexual woman in love,0.1052,0.10515940189361572,True,True
+10,23,4,2,right,4,testing routine on spouse,0.1015,0.10150768607854843,True,True
+10,23,4,2,right,5,spouse scares,0.0781,0.07805163413286209,True,True
+10,23,4,3,left,1,father and daughter,0.3078,0.30785059928894043,True,False
+10,23,4,3,left,2,two children,0.1726,0.17255090177059174,True,True
+10,23,4,3,left,3,both periodicals,0.1435,0.14354170858860016,True,True
+10,23,4,3,left,4,both cities in california,0.1289,0.12891456484794617,True,True
+10,23,4,3,left,5,two pennies worth,0.1212,0.12117594480514526,True,True
+10,23,4,3,right,1,vocal quintet,0.1821,0.1820879876613617,True,True
+10,23,4,3,right,2,group of homosexuals,0.1609,0.16094039380550385,True,True
+10,23,4,3,right,3,group complaining,0.1424,0.14236211776733398,True,True
+10,23,4,3,right,4,group of men,0.0983,0.09828618913888931,True,True
+10,23,4,3,right,5,five man group,0.0679,0.06788259744644165,True,True
+10,23,4,4,left,1,mother son,0.2272,0.22721824049949646,True,True
+10,23,4,4,left,2,friction between moms and sons,0.1833,0.1833343505859375,True,True
+10,23,4,4,left,3,k i,0.1807,0.18073761463165283,False,True
+10,23,4,4,left,4,businesswomen,0.1704,0.1703672707080841,True,True
+10,23,4,4,left,5,trans lesbians,0.1539,0.15387411415576935,True,True
+10,23,4,4,right,1,teen lolita,0.156,0.1559578776359558,True,True
+10,23,4,4,right,2,dads girl,0.1514,0.15139621496200562,True,True
+10,23,4,4,right,3,little girl's hair,0.1105,0.11053451150655746,True,True
+10,23,4,4,right,4,daughter dad,0.081,0.08095871657133102,True,True
+11,23,8,0,left,1,ground zeroes,0.2402,0.24017681181430817,True,True
+11,23,8,0,left,2,yellow green color,0.1565,0.15647733211517334,True,True
+11,23,8,0,left,3,blue yellow,0.1186,0.11857733130455017,True,True
+11,23,8,0,left,4,bluish yellow,0.104,0.10405685007572174,True,False
+11,23,8,0,right,1,pink red,0.3144,0.314463347196579,True,False
+11,23,8,0,right,2,red telephone,0.1571,0.15713246166706085,True,True
+11,23,8,0,right,3,red and white factors,0.1503,0.15027035772800446,True,True
+11,23,8,0,right,4,scarlet reds,0.1473,0.14729519188404083,True,True
+11,23,8,0,right,5,red background,0.1369,0.13693031668663025,True,True
+11,23,8,1,left,1,orange green,0.2026,0.20263482630252838,True,True
+11,23,8,1,left,2,cyanodiethylgold,0.1773,0.17731699347496033,True,True
+11,23,8,1,left,3,orange blossoms,0.1121,0.11212198436260223,False,True
+11,23,8,1,left,4,peach color,0.1075,0.10747875273227692,True,True
+11,23,8,1,left,5,orange mint,0.0234,0.023388829082250595,True,True
+11,23,8,1,right,1,royal purple,0.2482,0.24821065366268158,True,True
+11,23,8,1,right,2,purple pills,0.1838,0.18381863832473755,True,True
+11,23,8,1,right,3,purple thing,0.1546,0.15454959869384766,True,False
+11,23,8,1,right,4,purple states,0.1496,0.14962145686149597,True,True
+11,23,8,1,right,5,violet purple,0.1063,0.1062827780842781,True,True
+11,23,8,2,left,1,yellowred,0.2565,0.2565624713897705,True,False
+11,23,8,2,left,2,yellow press,0.14,0.13995949923992157,True,True
+11,23,8,2,left,3,yellow clothes,0.1292,0.12922999262809753,True,True
+11,23,8,2,left,4,yellow fever,0.1128,0.1127699613571167,True,True
+11,23,8,2,left,5,yellow hot,0.0585,0.05853649228811264,True,True
+11,23,8,2,right,1,blue pink,0.2813,0.28130462765693665,True,True
+11,23,8,2,right,2,blue and white ceramics,0.1795,0.17947477102279663,True,True
+11,23,8,2,right,3,prussian blue,0.1376,0.13758085668087006,True,True
+11,23,8,2,right,4,blue films,0.1281,0.12808062136173248,True,True
+11,23,8,2,right,5,blue hair,0.0649,0.06491156667470932,True,True
+11,23,8,3,left,1,white and green,0.2461,0.2461698204278946,True,False
+11,23,8,3,left,2,bi asexual,0.1951,0.19509193301200867,True,True
+11,23,8,3,left,3,mint green,0.1517,0.15164537727832794,True,False
+11,23,8,3,left,4,variscite,0.1491,0.1490716189146042,True,True
+11,23,8,3,left,5,mint cream,0.1123,0.11233391612768173,True,True
+11,23,8,3,right,1,cobalt ocher,0.2203,0.22030487656593323,True,True
+11,23,8,3,right,2,orange red colored,0.2014,0.20143535733222961,True,True
+11,23,8,3,right,3,padparadscha sapphire,0.1789,0.17886298894882202,True,True
+11,23,8,3,right,4,orange revolution,0.1673,0.16736367344856262,True,False
+11,23,8,3,right,5,orange yellow,0.0787,0.07864658534526825,True,False
+11,23,8,4,left,1,copper brown,0.1957,0.1957309991121292,True,True
+11,23,8,4,left,2,browns,0.1584,0.1584346890449524,True,True
+11,23,8,4,left,3,brown packages,0.1409,0.14089323580265045,True,True
+11,23,8,4,left,4,brown shower,0.1259,0.12591922283172607,True,True
+11,23,8,4,left,5,brown notes,0.1227,0.12266802787780762,True,True
+11,23,8,4,right,1,nashville warbler,0.1951,0.19513337314128876,True,True
+11,23,8,4,right,2,navy look,0.1743,0.17426800727844238,True,True
+11,23,8,4,right,3,colors blue yellow and red,0.1707,0.1707804799079895,True,False
+11,23,8,4,right,4,facebook sl s,0.1658,0.16579163074493408,False,True
+11,23,8,4,right,5,blue yellow,0.1068,0.1068204715847969,True,True
+12,23,11,0,left,1,c t splice,0.1914,0.1914220005273819,False,True
+12,23,11,0,left,2,cjd,0.1284,0.1283547729253769,True,True
+12,23,11,0,left,3,csdl,0.0907,0.09067291021347046,True,True
+12,23,11,0,left,4,cpsa,0.0829,0.08290492743253708,True,True
+12,23,11,0,left,5,cpsu,0.0688,0.06884340941905975,True,True
+12,23,11,0,right,1,mcos,0.0904,0.09035587310791016,True,True
+12,23,11,0,right,2,msfc,0.0805,0.08046575635671616,True,True
+12,23,11,0,right,3,mvcs,0.0779,0.07789061218500137,True,True
+12,23,11,0,right,4,mcls,0.0678,0.06779778003692627,True,True
+12,23,11,0,right,5,μcs,0.0656,0.0655999481678009,True,True
+12,23,11,1,left,1,surname ma,0.1616,0.16165007650852203,True,False
+12,23,11,1,left,2,msw,0.1225,0.12250712513923645,True,True
+12,23,11,1,left,3,vsv marv,0.0733,0.07325521111488342,True,True
+12,23,11,1,left,4,μsv,0.0496,0.049644697457551956,True,True
+12,23,11,1,right,1,p adic numbers,0.1837,0.18372304737567902,True,True
+12,23,11,1,right,2,fims,0.1502,0.15024983882904053,True,True
+12,23,11,1,right,3,pcas,0.1478,0.14781832695007324,True,True
+12,23,11,1,right,4,pbem,0.1368,0.13672764599323273,True,False
+12,23,11,2,left,1,dilli bags,0.172,0.1719972938299179,True,True
+12,23,11,2,left,2,ohle,0.1633,0.1633346527814865,True,True
+12,23,11,2,left,3,dalk,0.1148,0.11476709693670273,True,True
+12,23,11,2,left,4,dillies,0.0817,0.08173687756061554,True,True
+12,23,11,2,left,5,dalks,0.0614,0.06138957664370537,True,True
+12,23,11,2,right,1,isopolitical,0.1671,0.1670607179403305,True,True
+12,23,11,2,right,2,isonyms,0.1439,0.14391914010047913,True,True
+12,23,11,2,right,3,isoniazid,0.1303,0.130330428481102,True,True
+12,23,11,2,right,4,isonym,0.039,0.03901010751724243,True,True
+12,23,11,2,right,5,isonymic,0.0082,0.00821581482887268,True,True
+12,23,11,3,left,1,linnaean taxonomy,0.2169,0.2168491929769516,True,False
+12,23,11,3,left,2,lccns,0.1738,0.17380253970623016,True,True
+12,23,11,3,left,3,uaw,0.1724,0.1724446713924408,True,True
+12,23,11,3,left,4,limans,0.1192,0.11917047202587128,True,True
+12,23,11,3,left,5,lccn,0.0164,0.016424499452114105,True,True
+12,23,11,3,right,1,sci information,0.1868,0.18682216107845306,True,True
+12,23,11,3,right,2,skil,0.1837,0.18369145691394806,True,True
+12,23,11,3,right,3,sacrococcygeal fistula,0.1702,0.17017483711242676,True,True
+12,23,11,3,right,4,splotchiness,0.1547,0.1547057330608368,True,True
+12,23,11,3,right,5,stelliform,0.1277,0.1276693493127823,True,True
+12,23,11,4,left,1,c t fart,0.1888,0.18883104622364044,False,True
+12,23,11,4,left,2,filial child,0.1805,0.18050625920295715,True,True
+12,23,11,4,left,3,fnma,0.1659,0.16590237617492676,True,True
+12,23,11,4,left,4,feal,0.1173,0.1172718033194542,True,True
+12,23,11,4,left,5,fulah,0.0979,0.09792967140674591,True,True
+12,23,11,4,right,1,dioxin,0.1743,0.17433302104473114,True,True
+12,23,11,4,right,2,disenvelopment,0.1489,0.14893943071365356,True,True
+12,23,11,4,right,3,dbcs,0.1391,0.13915693759918213,True,False
+12,23,11,4,right,4,dasc,0.1074,0.10745062679052353,True,False
+12,23,11,4,right,5,dohcs,0.0598,0.0597701258957386,True,True

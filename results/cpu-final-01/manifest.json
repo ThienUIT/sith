@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "mode": "smoke",
+  "created": "2026-12-03T18:39:35.617422+00:00",
+  "stages": {
+    "comp": {
+      "status": "complete",
+      "updated": "2026-12-03T18:39:44.639453+00:00",
+      "identity": {
+        "code": {
+          "commit": "f728c732130a80f8c625831233598318e15cb23c",
+          "sha256": "251f48a62ce0f6bead219483655573061c88dc6e5278aa7aa0eea4897769df6f"
+        },
+        "stage": {
+          "command": [
+            "reproduction/common/smoke.py",
+            "{work}/comp.json"
+          ],
+          "outputs": [
+            "{work}/comp.json"
+          ]
+        },
+        "inputs": {},
+        "files": {},
+        "dependencies": {}
+      },
+      "outputs": {
+        "D:\\CodingFunny\\SITH\\results\\cpu-final-01\\work\\comp.json": "8c1a51803e2b31b0cea625c7dbe1b96a63e216ed0928ac0c7c44831201000ee7"
+      },
+      "log": "D:\\CodingFunny\\SITH\\results\\cpu-final-01\\logs\\comp.log",
+      "exit_code": 0,
+      "command": [
+        "D:\\CodingFunny\\SITH\\reports\\reproduction-validation\\venv\\Scripts\\python.exe",
+        "-B",
+        "reproduction/common/smoke.py",
+        "D:\\CodingFunny\\SITH\\results\\cpu-final-01\\work/comp.json"
+      ]
+    }
+  },
+  "source": {
+    "commit": "f728c732130a80f8c625831233598318e15cb23c",
+    "sha256": "251f48a62ce0f6bead219483655573061c88dc6e5278aa7aa0eea4897769df6f"
+  },
+  "items": {
+    "environment": {
+      "status": "complete",
+      "stages": {
+        "comp": "complete"
+      }
+    }
+  },
+  "status": "complete"
+}

@@ -1,0 +1,3 @@
+
+2026-12-04T04:18:54.718952+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/common/report.py table-05 D:\CodingFunny\SITH\results\refactor-full-01\work/comparisons/table-05.csv native D:\CodingFunny\SITH\results\refactor-full-01\work/table5-repo-codes-flowers.json D:\CodingFunny\SITH\results\refactor-full-01\work/random-flowers.json D:\CodingFunny\SITH\results\refactor-full-01\work/table5-repo-codes-aircraft.json D:\CodingFunny\SITH\results\refactor-full-01\work/random-aircraft.json D:\CodingFunny\SITH\results\refactor-full-01\work/table5-repo-codes-textures.json D:\CodingFunny\SITH\results\refactor-full-01\work/random-textures.json
+table-05: 30 comparison rows

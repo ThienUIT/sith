@@ -1,0 +1,81 @@
+
+2026-12-04T04:05:44.601868+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/classification/table5_random.py flowers --output D:\CodingFunny\SITH\results\refactor-full-01\work/random-flowers.json
+Python 3.12.15, torch 2.11.0+cu128, open_clip 3.3.0, GPU NVIDIA GeForce RTX 5060 Ti
+SITH source: D:\CodingFunny\SITH\src\sith\__init__.py
+Encoding class names:   0%|          | 0/102 [00:00<?, ?it/s]Encoding class names:   1%|          | 1/102 [00:00<01:04,  1.56it/s]Encoding class names:  22%|██▏       | 22/102 [00:00<00:02, 39.02it/s]Encoding class names:  43%|████▎     | 44/102 [00:00<00:00, 75.88it/s]Encoding class names:  70%|██████▉   | 71/102 [00:00<00:00, 118.32it/s]Encoding class names:  95%|█████████▌| 97/102 [00:01<00:00, 152.05it/s]Encoding class names: 100%|██████████| 102/102 [00:01<00:00, 94.93it/s]
+flowers: 2463 test images. Calculating SITH interventions.
+flowers: batch 1/77, 22.9s
+flowers: batch 10/77, 36.3s
+flowers: batch 20/77, 51.1s
+flowers: batch 30/77, 65.9s
+flowers: batch 40/77, 80.8s
+flowers: batch 50/77, 95.7s
+flowers: batch 60/77, 110.6s
+flowers: batch 70/77, 125.5s
+flowers: batch 77/77, 135.9s
+{
+  "metrics": {
+    "baseline": {
+      "correct": 1885,
+      "accuracy_pct": 76.53268371904181,
+      "gained": 0,
+      "lost": 0,
+      "prediction_disagreements": 0
+    },
+    "sith": {
+      "correct": 1896,
+      "accuracy_pct": 76.97929354445799,
+      "gained": 44,
+      "lost": 33,
+      "prediction_disagreements": 140
+    },
+    "folded_identity": {
+      "correct": 1885,
+      "accuracy_pct": 76.53268371904181,
+      "gained": 0,
+      "lost": 0,
+      "prediction_disagreements": 0
+    },
+    "random_11": {
+      "correct": 1895,
+      "accuracy_pct": 76.93869265123833,
+      "gained": 40,
+      "lost": 30,
+      "prediction_disagreements": 130
+    },
+    "random_23": {
+      "correct": 1893,
+      "accuracy_pct": 76.85749086479903,
+      "gained": 40,
+      "lost": 32,
+      "prediction_disagreements": 129
+    },
+    "random_37": {
+      "correct": 1897,
+      "accuracy_pct": 77.01989443767762,
+      "gained": 40,
+      "lost": 28,
+      "prediction_disagreements": 124
+    },
+    "random_47": {
+      "correct": 1894,
+      "accuracy_pct": 76.89809175801867,
+      "gained": 41,
+      "lost": 32,
+      "prediction_disagreements": 136
+    },
+    "random_59": {
+      "correct": 1897,
+      "accuracy_pct": 77.01989443767762,
+      "gained": 41,
+      "lost": 29,
+      "prediction_disagreements": 135
+    }
+  },
+  "parity": {
+    "prefix_baseline_max_abs": 0.0,
+    "prefix_sith_max_abs": 0.0,
+    "folded_identity_max_abs": 0.009877204895019531,
+    "folded_identity_top1_disagreements": 0
+  }
+}

@@ -1,0 +1,10 @@
+
+2026-12-04T04:29:09.363303+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/appendix/appendix_architectures_local.py mobileclip2-l-14
+Python 3.12.15, torch 2.11.0+cu128, open_clip 3.3.0, GPU NVIDIA GeForce RTX 5060 Ti
+SITH source: D:\CodingFunny\SITH\src\sith\__init__.py
+Loading MobileCLIP2-L-14 dfndr2b.
+Encoded 1280 CC12M images.
+Encoded 32768 ConceptNet entries.
+Finished Table 18.
+Finished Table 19.
+Finished Table 20.

@@ -1,0 +1,4 @@
+
+2026-12-04T04:04:02.613206+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/waterbirds/waterbirds_packet.py export
+Exported 4096 vectors from checkout f728c73 to D:\CodingFunny\SITH\results\refactor-full-01\work\hybrid\waterbirds-packet.json
+Packet SHA-256: 4d962ab09083ff005ec347770b15ac59262a64071c024110ea1fedb1e4abc1ad

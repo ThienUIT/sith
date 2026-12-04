@@ -1,0 +1,101 @@
+case,metric,unit,variant,n,local,author,difference,match,relation,paper
+22/2/0/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept gogglebox"
+22/2/0/left/1,weight,coefficient,fresh,1,0.17303957045078278,0.173,3.957045078278876e-05,,comparison,Table 7
+22/2/0/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept cleaning living room"
+22/2/0/left/2,weight,coefficient,fresh,1,0.1713031828403473,0.1713,3.182840347282223e-06,,comparison,Table 7
+22/2/0/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept hotel suite"
+22/2/0/left/3,weight,coefficient,fresh,1,0.1609438806772232,0.1609,4.388067722321809e-05,,comparison,Table 7
+22/2/0/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept kitchen bedroom bathroom"
+22/2/0/left/4,weight,coefficient,fresh,1,0.14701490104198456,0.147,1.4901041984566321e-05,,comparison,Table 7
+22/2/0/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept room of house"
+22/2/0/left/5,weight,coefficient,fresh,1,0.1067802831530571,0.1068,-1.971684694290765e-05,,comparison,Table 7
+22/2/0/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept outdoor concert"
+22/2/0/right/1,weight,coefficient,fresh,1,0.193745955824852,0.1937,4.595582485197869e-05,,comparison,Table 7
+22/2/0/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept park near mall entrance"
+22/2/0/right/2,weight,coefficient,fresh,1,0.19202232360839844,0.192,2.2323608398433503e-05,,comparison,Table 7
+22/2/0/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept outside budget"
+22/2/0/right/3,weight,coefficient,fresh,1,0.1890171468257904,0.189,1.714682579040394e-05,,comparison,Table 7
+22/2/0/right/4,concept_match,binary,fresh,1,0,1,-1.0,,comparison,"Table 7, concept having s outdoors"
+22/2/0/right/4,weight,coefficient,fresh,1,0.18829047679901123,0.1883,-9.52320098876469e-06,,comparison,Table 7
+22/2/0/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept outdoor stalls"
+22/2/0/right/5,weight,coefficient,fresh,1,0.16379867494106293,0.1638,-1.3250589370739085e-06,,comparison,Table 7
+22/2/1/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept roadside trees"
+22/2/1/left/1,weight,coefficient,fresh,1,0.16219444572925568,0.1622,-5.554270744334566e-06,,comparison,Table 7
+22/2/1/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept street price"
+22/2/1/left/2,weight,coefficient,fresh,1,0.1557360589504242,0.1557,3.605895042418927e-05,,comparison,Table 7
+22/2/1/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept getting outdoors"
+22/2/1/left/3,weight,coefficient,fresh,1,0.15457777678966522,0.1546,-2.2223210334765264e-05,,comparison,Table 7
+22/2/1/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept product for car owners"
+22/2/1/left/4,weight,coefficient,fresh,1,0.13700520992279053,0.137,5.209922790516686e-06,,comparison,Table 7
+22/2/1/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept street mobile"
+22/2/1/left/5,weight,coefficient,fresh,1,0.08202970027923584,0.082,2.9700279235836402e-05,,comparison,Table 7
+22/2/1/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept locker room"
+22/2/1/right/1,weight,coefficient,fresh,1,0.23311148583889008,0.2331,1.148583889007404e-05,,comparison,Table 7
+22/2/1/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept conference center"
+22/2/1/right/2,weight,coefficient,fresh,1,0.19712036848068237,0.1971,2.0368480682375623e-05,,comparison,Table 7
+22/2/1/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept banquetting"
+22/2/1/right/3,weight,coefficient,fresh,1,0.18314678966999054,0.1832,-5.321033000946218e-05,,comparison,Table 7
+22/2/1/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept building institution club etc"
+22/2/1/right/4,weight,coefficient,fresh,1,0.15382425487041473,0.1538,2.4254870414741614e-05,,comparison,Table 7
+22/2/1/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept wedding hall"
+22/2/1/right/5,weight,coefficient,fresh,1,0.12442386150360107,0.1244,2.3861503601077527e-05,,comparison,Table 7
+22/2/2/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept balcony bra"
+22/2/2/left/1,weight,coefficient,fresh,1,0.21643491089344025,0.2164,3.491089344023757e-05,,comparison,Table 7
+22/2/2/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept accommodation set aside for guests"
+22/2/2/left/2,weight,coefficient,fresh,1,0.20015844702720642,0.2002,-4.155297279356818e-05,,comparison,Table 7
+22/2/2/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept outdoor home"
+22/2/2/left/3,weight,coefficient,fresh,1,0.1697235107421875,0.1697,2.351074218751026e-05,,comparison,Table 7
+22/2/2/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept lawn parties"
+22/2/2/left/4,weight,coefficient,fresh,1,0.16525894403457642,0.1653,-4.105596542358647e-05,,comparison,Table 7
+22/2/2/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept relaxing on porch"
+22/2/2/left/5,weight,coefficient,fresh,1,0.1227630004286766,0.1228,-3.699957132340115e-05,,comparison,Table 7
+22/2/2/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept checkout clerk at supermarket"
+22/2/2/right/1,weight,coefficient,fresh,1,0.13831056654453278,0.1383,1.0566544532769617e-05,,comparison,Table 7
+22/2/2/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept optical store"
+22/2/2/right/2,weight,coefficient,fresh,1,0.1295771300792694,0.1296,-2.2869920730583804e-05,,comparison,Table 7
+22/2/2/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept store interior"
+22/2/2/right/3,weight,coefficient,fresh,1,0.11003744602203369,0.11,3.744602203369085e-05,,comparison,Table 7
+22/2/2/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept in bookstore"
+22/2/2/right/4,weight,coefficient,fresh,1,0.1051446720957756,0.1051,4.467209577560527e-05,,comparison,Table 7
+22/2/2/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept computer store owner"
+22/2/2/right/5,weight,coefficient,fresh,1,0.08522961288690567,0.0852,2.961288690567221e-05,,comparison,Table 7
+22/2/3/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept play in back yard"
+22/2/3/left/1,weight,coefficient,fresh,1,0.17159071564674377,0.1716,-9.284353256228117e-06,,comparison,Table 7
+22/2/3/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept basement style foundation"
+22/2/3/left/2,weight,coefficient,fresh,1,0.15265147387981415,0.1527,-4.852612018585445e-05,,comparison,Table 7
+22/2/3/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept garden office"
+22/2/3/left/3,weight,coefficient,fresh,1,0.15224123001098633,0.1522,4.123001098632617e-05,,comparison,Table 7
+22/2/3/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept work productive watch"
+22/2/3/left/4,weight,coefficient,fresh,1,0.13928811252117157,0.1393,-1.1887478828437326e-05,,comparison,Table 7
+22/2/3/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept home office"
+22/2/3/left/5,weight,coefficient,fresh,1,0.10213961452245712,0.1022,-6.0385477542876376e-05,,comparison,Table 7
+22/2/3/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept travel on roads"
+22/2/3/right/1,weight,coefficient,fresh,1,0.18594366312026978,0.1859,4.366312026976571e-05,,comparison,Table 7
+22/2/3/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept nuptial procession"
+22/2/3/right/2,weight,coefficient,fresh,1,0.17837657034397125,0.1784,-2.342965602875058e-05,,comparison,Table 7
+22/2/3/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept escort bride"
+22/2/3/right/3,weight,coefficient,fresh,1,0.17418994009494781,0.1742,-1.0059905052178797e-05,,comparison,Table 7
+22/2/3/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept automobile expo"
+22/2/3/right/4,weight,coefficient,fresh,1,0.16579943895339966,0.1658,-5.610466003447279e-07,,comparison,Table 7
+22/2/3/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept road maps"
+22/2/3/right/5,weight,coefficient,fresh,1,0.15339051187038422,0.1534,-9.488129615792262e-06,,comparison,Table 7
+22/2/4/left/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept wedding food"
+22/2/4/left/1,weight,coefficient,fresh,1,0.1940029263496399,0.194,2.926349639886805e-06,,comparison,Table 7
+22/2/4/left/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept sales event"
+22/2/4/left/2,weight,coefficient,fresh,1,0.1519220471382141,0.1519,2.204713821410409e-05,,comparison,Table 7
+22/2/4/left/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept car festooned for celebration"
+22/2/4/left/3,weight,coefficient,fresh,1,0.1512981504201889,0.1513,-1.8495798110862438e-06,,comparison,Table 7
+22/2/4/left/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept birthday banquet"
+22/2/4/left/4,weight,coefficient,fresh,1,0.12224212288856506,0.1222,4.212288856506041e-05,,comparison,Table 7
+22/2/4/left/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept outdoor party"
+22/2/4/left/5,weight,coefficient,fresh,1,0.11372650414705276,0.1138,-7.349585294723349e-05,,comparison,Table 7
+22/2/4/right/1,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept travel from city to city"
+22/2/4/right/1,weight,coefficient,fresh,1,0.19476614892482758,0.1948,-3.385107517242525e-05,,comparison,Table 7
+22/2/4/right/2,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept most stadiums"
+22/2/4/right/2,weight,coefficient,fresh,1,0.1629520207643509,0.1629,5.202076435090186e-05,,comparison,Table 7
+22/2/4/right/3,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept boarding bridge"
+22/2/4/right/3,weight,coefficient,fresh,1,0.1554698646068573,0.1555,-3.013539314269953e-05,,comparison,Table 7
+22/2/4/right/4,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept metro stations"
+22/2/4/right/4,weight,coefficient,fresh,1,0.10757175087928772,0.1076,-2.8249120712281472e-05,,comparison,Table 7
+22/2/4/right/5,concept_match,binary,fresh,1,1,1,0.0,,comparison,"Table 7, concept located between flights of stairs"
+22/2/4/right/5,weight,coefficient,fresh,1,0.10457322001457214,0.1046,-2.677998542785498e-05,,comparison,Table 7

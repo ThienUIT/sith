@@ -1,0 +1,31 @@
+case,metric,unit,variant,n,local,author,difference,match,relation,paper
+flowers,baseline,%,table5-repo-codes-flowers,2463,76.53268371904181,76.5,0.03268371904181322,,comparison,Table 5
+flowers,edited,%,table5-repo-codes-flowers,2463,76.97929354445797,77.5,-0.520706455542026,,comparison,Table 5
+flowers,top1,%,baseline,2463,76.53268371904181,,,,paper reference unavailable,
+flowers,top1,%,sith,2463,76.97929354445799,,,,paper reference unavailable,
+flowers,top1,%,folded_identity,2463,76.53268371904181,,,,paper reference unavailable,
+flowers,top1,%,random_11,2463,76.93869265123833,,,,paper reference unavailable,
+flowers,top1,%,random_23,2463,76.85749086479903,,,,paper reference unavailable,
+flowers,top1,%,random_37,2463,77.01989443767762,,,,paper reference unavailable,
+flowers,top1,%,random_47,2463,76.89809175801867,,,,paper reference unavailable,
+flowers,top1,%,random_59,2463,77.01989443767762,,,,paper reference unavailable,
+aircraft,baseline,%,table5-repo-codes-aircraft,3333,36.66366636663666,36.6,0.06366636663666014,,comparison,Table 5
+aircraft,edited,%,table5-repo-codes-aircraft,3333,34.473447344734474,36.9,-2.4265526552655245,,comparison,Table 5
+aircraft,top1,%,baseline,3333,36.66366636663667,,,,paper reference unavailable,
+aircraft,top1,%,sith,3333,34.473447344734474,,,,paper reference unavailable,
+aircraft,top1,%,folded_identity,3333,36.633663366336634,,,,paper reference unavailable,
+aircraft,top1,%,random_11,3333,34.26342634263426,,,,paper reference unavailable,
+aircraft,top1,%,random_23,3333,34.293429342934296,,,,paper reference unavailable,
+aircraft,top1,%,random_37,3333,34.44344434443444,,,,paper reference unavailable,
+aircraft,top1,%,random_47,3333,34.35343534353436,,,,paper reference unavailable,
+aircraft,top1,%,random_59,3333,34.41344134413441,,,,paper reference unavailable,
+textures,baseline,%,table5-repo-codes-textures,1692,50.118203309692674,50.1,0.01820330969267303,,comparison,Table 5
+textures,edited,%,table5-repo-codes-textures,1692,50.945626477541374,50.9,0.04562647754137572,,comparison,Table 5
+textures,top1,%,baseline,1692,50.11820330969267,,,,paper reference unavailable,
+textures,top1,%,sith,1692,50.945626477541374,,,,paper reference unavailable,
+textures,top1,%,folded_identity,1692,50.11820330969267,,,,paper reference unavailable,
+textures,top1,%,random_11,1692,50.82742316784869,,,,paper reference unavailable,
+textures,top1,%,random_23,1692,50.945626477541374,,,,paper reference unavailable,
+textures,top1,%,random_37,1692,50.88652482269504,,,,paper reference unavailable,
+textures,top1,%,random_47,1692,50.82742316784869,,,,paper reference unavailable,
+textures,top1,%,random_59,1692,50.59101654846335,,,,paper reference unavailable,

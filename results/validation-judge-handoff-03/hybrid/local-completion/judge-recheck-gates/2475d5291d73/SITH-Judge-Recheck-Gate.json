@@ -1,0 +1,18 @@
+{
+  "schema": "sith-judge-recheck-gate-v1",
+  "protocol_sha256": "a8536e77dc3770a80fa5cd92158a1c3c322bdd94aeeabea02a667549d6aefed8",
+  "roster_sha256": "3f7bb735b7a1f1baf5078dcdb03f4fe641c8198133c81cc63acaf27c32201eb1",
+  "approved": {
+    "figure8": {
+      "judge": {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "method": "generate-rubric-label-v1",
+        "dtype": "float16",
+        "transformers": "4.57.3"
+      },
+      "input_sha256": "48fa05f88e86fe854e65ac6862d13d5e4a619bd2183fc40f518bcb0243e919cb",
+      "pilot_sha256": "0bf3de353e48b454c5eb0dbcd68df7e1bac72e2d9e9d459af8d1236d409666ae"
+    }
+  }
+}

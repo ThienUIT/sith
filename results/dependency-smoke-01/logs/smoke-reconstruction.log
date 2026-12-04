@@ -1,0 +1,23 @@
+
+2026-12-03T18:27:36.865879+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/common/offline_run.py entry-point reproduction/modules/reconstruction/reconstruct_layer.py flowers --max-samples 8 --batch-size 4
+Python 3.12.15, torch 2.11.0+cu128, open_clip 3.3.0, GPU NVIDIA GeForce RTX 5060 Ti
+SITH source: D:\CodingFunny\SITH\src\sith\__init__.py
+Working directory: D:\CodingFunny\SITH
+Encoding class names:   0%|          | 0/102 [00:00<?, ?it/s]Encoding class names:   1%|          | 1/102 [00:00<01:10,  1.42it/s]Encoding class names:  17%|█▋        | 17/102 [00:00<00:03, 28.24it/s]Encoding class names:  33%|███▎      | 34/102 [00:00<00:01, 55.36it/s]Encoding class names:  52%|█████▏    | 53/102 [00:01<00:00, 83.88it/s]Encoding class names:  70%|██████▉   | 71/102 [00:01<00:00, 105.76it/s]Encoding class names:  86%|████████▋ | 88/102 [00:01<00:00, 121.70it/s]Encoding class names: 100%|██████████| 102/102 [00:01<00:00, 78.91it/s]
+Traceback (most recent call last):
+  File "D:\CodingFunny\SITH\reproduction\common\offline_run.py", line 159, in <module>
+    main()
+  File "D:\CodingFunny\SITH\reproduction\common\offline_run.py", line 154, in main
+    runpy.run_path(str(REPO / source), run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\CodingFunny\SITH\reproduction\modules\reconstruction\reconstruct_layer.py", line 174, in <module>
+    main()
+  File "D:\CodingFunny\SITH\reports\reproduction-validation\venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodingFunny\SITH\reproduction\modules\reconstruction\reconstruct_layer.py", line 134, in main
+    assert len(patterns) == 20, len(patterns)
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: 1

@@ -1,0 +1,3 @@
+
+2026-12-04T04:29:09.066221+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/common/report.py table-15 D:\CodingFunny\SITH\results\refactor-full-01\work/comparisons/table-15.csv native D:\CodingFunny\SITH\results\refactor-full-01\work/hybrid/appendix-architectures/vit-h-14/results.json
+table-15: 10 comparison rows

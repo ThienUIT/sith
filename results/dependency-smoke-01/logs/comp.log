@@ -1,0 +1,3 @@
+
+2026-12-03T18:27:05.725429+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/common/smoke.py D:\CodingFunny\SITH\results\dependency-smoke-01\work/comp.json
+COMP OK

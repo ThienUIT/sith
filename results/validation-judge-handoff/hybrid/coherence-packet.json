@@ -1,0 +1,501 @@
+{
+  "schema": "sith-coherence-judge-input-v1",
+  "task": "layer23-coherence-pilot",
+  "commit": "f728c732130a80f8c625831233598318e15cb23c",
+  "prompt": "You will be given a list of short textual concepts, each associated with a relevance score.  \nYour task is to judge **how monosemantic** the list is — that is, to judge how strongly the concepts point to a single, coherent, and unambiguous meaning or theme.\n\n## Instructions\n- Analyze each item for its semantic content and its associated relevance score. Give greater influence to higher-scoring items when determining if a dominant theme exists.\n- The main theme can be either explicit (directly named) or abstract (inferred from conceptual overlap). Seek both direct and indirect relationships across the items.\n- If one distinct, coherent theme dominates, provide that theme in 1-5 words. If no unifying theme is apparent, return `none`.\n- Assign a **monosemanticity score** from 1 to 5:\n  - 1 = completely unrelated or incoherent\n  - 2 = weakly related or multiple meanings\n  - 3 = partially related around a vague or mixed theme\n  - 4 = mostly coherent with minor outliers\n  - 5 = clearly coherent, all pointing to one unambiguous meaning\n\n## Input Format\nYou will receive a list formatted as follows:\n- <relevance score> <concept>\n\n## Output Format\nTheme: <short theme or \"none\">\nScore: <integer 1–5>\n\n## Examples\nExample A:\n- 0.32 cat whiskers\n- 0.20 feline fur\n- 0.15 purring sound\nExpected output:\nTheme: cats\nScore: 5\n\nExample B:\n- 0.48 color red\n- 0.28 poppy flower\n- 0.23 apple fruit\n- 0.15 ferrari car\nExpected output:\nTheme: red objects\nScore: 5\n\nExample C:\n- 0.29 quantum tunneling\n- 0.21 vintage toaster\n- 0.19 municipal zoning\n- 0.12 hiking trail\nExpected output:\nTheme: none\nScore: 1\n\n## Evaluation Task\nReview the following input list and provide your assessment:\n{concepts}\n",
+  "dictionary_sha256": "006e2db8e2fabe32323afc9073861229fcba8a893f7045ace947aa4ed9c1d3b1",
+  "code_sha256": {
+    "topk/k=5": "744743a50aca6027e74a1adab6c378fc278dbeb81e7ff682e4240c73a8be39f5",
+    "topk/k=20": "b8211c17b3dcb520eb604b988e8b2ba9b4236f698f1115d46387ac5ceeaebc48",
+    "omp/k=5": "d149e8f990dc9cff5fe59ca8e1f889085102833585123b0878cb44d2f3d91a20",
+    "omp/k=20": "9146cf4e0ac2af3ec14a1339e4aa77dc2543d1f81e039f6be3d3d6425e833458",
+    "comp-0.2/k=5": "be2d5c8f72dd4c4dc50a09e6499584b86d7961ef346a598b729c1856a10d02b3",
+    "comp-0.2/k=20": "2611653af2ee3e84edda3e99c70cbbbd81d5f41a6f0de554192616f4bb95c23f",
+    "comp-0.3/k=5": "654e01d9ad0d58781acebad6daf22078e9847aad83b6c9c464b85f0904db70d9",
+    "comp-0.3/k=20": "0ed9aae4df657a06b9294a3fdc042f279deb7e8aca788ac14c377b438184ee51",
+    "comp-0.4/k=5": "6a7671f4a0c774ba7fbd375cf8a86b99c15056b02d1cdcffe9c2772025b52dd7",
+    "comp-0.4/k=20": "651951512ef2aefb93f7dc6eef71c146fcec1d5e826aea2da08eb2e380eee88f"
+  },
+  "rows": [
+    {
+      "id": "coh-000",
+      "concepts": "- 0.21 zenji\n- 0.13 coral bleaching\n- 0.12 white matter\n- 0.09 white buds\n- 0.08 white blood cells"
+    },
+    {
+      "id": "coh-001",
+      "concepts": "- 0.15 field of rape\n- 0.13 russia germans\n- 0.12 country in europe\n- 0.09 nissan vehicle\n- 0.08 nissan motor"
+    },
+    {
+      "id": "coh-002",
+      "concepts": "- 0.24 cut purse\n- 0.24 phenomenized\n- 0.20 wisteria pergola\n- 0.20 touching titties\n- 0.20 interagency\n- 0.19 cake four wheeler\n- 0.19 shame reels\n- 0.18 disequilibrates\n- 0.16 nlm\n- 0.16 galante\n- 0.15 oxophilicity\n- 0.14 concluding festivities\n- 0.14 radioiron\n- 0.14 soople\n- 0.14 gross anatomy\n- 0.14 apgar score\n- 0.13 widely read book\n- 0.13 ethmosphenoid\n- 0.11 electrochronograph\n- 0.08 accordian bag"
+    },
+    {
+      "id": "coh-003",
+      "concepts": "- 0.21 aol program\n- 0.18 aleksandrovite\n- 0.11 joe nobodies\n- 0.10 joe nobody\n- 0.06 joe public"
+    },
+    {
+      "id": "coh-004",
+      "concepts": "- 0.25 interstratification\n- 0.22 balletwear\n- 0.20 asleep first\n- 0.18 papillomatous\n- 0.18 setting own course\n- 0.17 showiness\n- 0.17 fager\n- 0.16 gram weight\n- 0.16 mirinda\n- 0.15 dissected maps\n- 0.15 superlightweight\n- 0.15 genuine photograph\n- 0.14 wine keys\n- 0.14 esophagogastroduodenoscopically\n- 0.13 chemosyndromes\n- 0.13 all fish breathe water and\n- 0.12 national butterfly\n- 0.12 politico economically\n- 0.03 butterfly keyboards"
+    },
+    {
+      "id": "coh-005",
+      "concepts": "- 0.28 gardai\n- 0.26 al ain\n- 0.20 las vegas records\n- 0.15 hypothetical questions\n- 0.14 knock out hore"
+    },
+    {
+      "id": "coh-006",
+      "concepts": "- 0.22 audism\n- 0.20 switchyards\n- 0.18 give tinker's\n- 0.18 encaustic painting\n- 0.16 wedding festivities\n- 0.16 air heels\n- 0.15 diamorphine\n- 0.15 filtering software bypass fault\n- 0.15 shabby\n- 0.15 npl\n- 0.15 burningman\n- 0.15 destructive criticisms\n- 0.14 myelotomy\n- 0.13 underwater life beautiful\n- 0.13 bone marrow stroma\n- 0.10 beautiful flowers\n- 0.06 visual novels\n- 0.01 lolita fashion"
+    },
+    {
+      "id": "coh-007",
+      "concepts": "- 0.21 cut purse\n- 0.16 electrochronograph\n- 0.16 touching titties\n- 0.14 cake four wheeler\n- 0.12 accordian bag"
+    },
+    {
+      "id": "coh-008",
+      "concepts": "- 0.19 gardai\n- 0.17 normally only in irritated questions\n- 0.17 hafner\n- 0.15 proclamation\n- 0.15 drummondville\n- 0.15 repiquing\n- 0.14 arab mythology\n- 0.14 semiconductor processing tool chamber\n- 0.14 scary bits\n- 0.14 knockin\n- 0.14 syringeless\n- 0.14 las vegas records\n- 0.13 scrub oaks\n- 0.13 doll's eyes\n- 0.13 extended phenotypes\n- 0.11 ulsterisation\n- 0.09 al ain\n- 0.09 qatariness\n- 0.09 laughlin\n- 0.03 northern ireland"
+    },
+    {
+      "id": "coh-009",
+      "concepts": "- 0.19 demotivators\n- 0.19 lyric video\n- 0.18 statistical yearbook\n- 0.13 best selling book\n- 0.04 year books"
+    },
+    {
+      "id": "coh-010",
+      "concepts": "- 0.11 mountain scops owl\n- 0.10 mountain leaf warbler\n- 0.06 grasshopper warbler\n- 0.04 connecticut warbler\n- 0.01 grass warbler"
+    },
+    {
+      "id": "coh-011",
+      "concepts": "- 0.24 zenji\n- 0.21 coral bleaching\n- 0.18 early childhood development\n- 0.18 wood drakes\n- 0.17 overmoulded"
+    },
+    {
+      "id": "coh-012",
+      "concepts": "- 0.20 open source software\n- 0.20 mountain leaf warbler\n- 0.19 andorra\n- 0.17 outgrossed\n- 0.15 leg irons"
+    },
+    {
+      "id": "coh-013",
+      "concepts": "- 0.21 statistical yearbook\n- 0.19 lifetime\n- 0.18 most populous state\n- 0.17 diram\n- 0.17 demotivators\n- 0.15 inaccessibles\n- 0.15 avon catalog\n- 0.14 nonrigorous\n- 0.13 cutscenes\n- 0.13 scriptio continua\n- 0.13 make old bones\n- 0.12 beechier\n- 0.12 lyric video\n- 0.12 except as fend for oneself\n- 0.12 glassworm\n- 0.12 sound for calling cat\n- 0.12 trend diagram\n- 0.11 roadeos\n- 0.11 british pharmaceutical codex"
+    },
+    {
+      "id": "coh-014",
+      "concepts": "- 0.19 tag team\n- 0.15 cutensils\n- 0.14 user handbook\n- 0.14 railway dual gauge\n- 0.14 unhappy couples\n- 0.14 flir\n- 0.13 spagyrists\n- 0.11 active couples\n- 0.11 plovers near shore\n- 0.11 honey bees\n- 0.11 prior to their being properly distinguished\n- 0.11 procedure involving two people\n- 0.10 ferdinand and isabella\n- 0.10 nickel and dime\n- 0.10 dobles\n- 0.09 senoritas\n- 0.09 co founders\n- 0.08 humorists\n- 0.04 tandem bicycles"
+    },
+    {
+      "id": "coh-015",
+      "concepts": "- 0.24 zenji\n- 0.23 funaris\n- 0.21 modulino\n- 0.21 sticking plaster\n- 0.21 bpel\n- 0.18 hysterophytes\n- 0.18 not word or movement\n- 0.17 gay chicken\n- 0.17 coral bleaching\n- 0.16 early childhood development\n- 0.15 what gambler does\n- 0.15 vitaceae\n- 0.15 white hats\n- 0.15 roseborough\n- 0.14 yero\n- 0.14 curled pasta\n- 0.13 diphosgene\n- 0.13 become seasick\n- 0.13 entrepreneurialisms\n- 0.13 wood drakes"
+    },
+    {
+      "id": "coh-016",
+      "concepts": "- 0.26 zenji\n- 0.23 epistases\n- 0.20 coral bleaching\n- 0.19 overmoulded\n- 0.18 yero\n- 0.18 passion for gambling\n- 0.17 whitehats\n- 0.16 humdrummeries\n- 0.16 guinea flower\n- 0.16 proport\n- 0.15 early childhood development\n- 0.15 wood drakes\n- 0.15 whitney moore young jr\n- 0.15 same book\n- 0.14 modulin\n- 0.14 eating spaghetti\n- 0.13 hysterophytal\n- 0.13 fablon\n- 0.13 coriolis effect\n- 0.12 raccroc stitches"
+    },
+    {
+      "id": "coh-017",
+      "concepts": "- 0.22 in central saudi arabia\n- 0.19 gardai\n- 0.10 northern ireland\n- 0.07 irish county\n- 0.03 province of ireland"
+    },
+    {
+      "id": "coh-018",
+      "concepts": "- 0.21 encaustic painting\n- 0.12 lolita fashion\n- 0.10 visual novels\n- 0.08 cyberpunk anime series\n- 0.02 light novel"
+    },
+    {
+      "id": "coh-019",
+      "concepts": "- 0.27 wheeltapper\n- 0.23 hydromorphone\n- 0.23 exhibitionistic\n- 0.22 lendable\n- 0.22 phytopathology\n- 0.20 train footballers\n- 0.20 fence door\n- 0.19 perfect manuscript\n- 0.18 turkish vans\n- 0.17 crownes\n- 0.17 expressed succinctly\n- 0.16 fuck prof\n- 0.16 dimensional stabilities\n- 0.16 cheadle möller barlow syndrome\n- 0.15 school has\n- 0.15 meeting chicks in park\n- 0.15 recipe for soup\n- 0.15 sirree\n- 0.14 narayan\n- 0.12 mosca muerta"
+    },
+    {
+      "id": "coh-020",
+      "concepts": "- 0.21 lifetime\n- 0.17 hausman\n- 0.16 dislustres\n- 0.15 demotivators\n- 0.15 gorlic acid\n- 0.14 trend diagram\n- 0.14 lyric video\n- 0.13 most populous state\n- 0.13 statistical yearbook\n- 0.13 be unable to move\n- 0.13 british pharmaceutical codex\n- 0.12 cover all of one's bases\n- 0.12 avon catalog\n- 0.11 recompensing item\n- 0.11 soft keys\n- 0.10 collect paycheck\n- 0.10 cutscenes\n- 0.09 year of grace"
+    },
+    {
+      "id": "coh-021",
+      "concepts": "- 0.26 syndesmosis\n- 0.22 autolithify\n- 0.21 flourishing art\n- 0.20 leather case\n- 0.19 become broken\n- 0.19 darger\n- 0.19 bluespot butterflyfish\n- 0.19 visual novels\n- 0.18 shabby\n- 0.18 campanilid\n- 0.16 female ejaculations\n- 0.15 pit boss\n- 0.15 emp\n- 0.15 travel on roads\n- 0.14 concentrating solar power\n- 0.14 ethylenediaminetetraacetate\n- 0.14 peltons\n- 0.14 airs of official\n- 0.13 wingeing\n- 0.12 having sex in shower"
+    },
+    {
+      "id": "coh-022",
+      "concepts": "- 0.38 disambiguate\n- 0.26 pyrgomantis signatifrons\n- 0.22 remort\n- 0.22 cajuput oils\n- 0.19 media mogul"
+    },
+    {
+      "id": "coh-023",
+      "concepts": "- 0.11 tortoiseshell butterfly\n- 0.10 lepidopterological\n- 0.09 butterfly keyboard\n- 0.08 national butterfly\n- 0.05 butterfly keyboards"
+    },
+    {
+      "id": "coh-024",
+      "concepts": "- 0.19 balletwear\n- 0.13 all fish breathe water and\n- 0.09 salmon trout\n- 0.08 tortoiseshell butterfly\n- 0.07 butterfly keyboards\n- 0.06 lepidopterological\n- 0.04 lepidopterologically\n- 0.04 butterfly kisses\n- 0.02 butterfly keyboard\n- 0.02 national butterfly\n- 0.02 swallowtail butterfly\n- 0.01 one spot butterfly"
+    },
+    {
+      "id": "coh-025",
+      "concepts": "- 0.34 disambiguate\n- 0.24 pyrgomantis signatifrons\n- 0.23 curette\n- 0.22 haymond\n- 0.19 output mode\n- 0.19 servitudinal\n- 0.19 cajuput oils\n- 0.18 buy christmas presents\n- 0.17 armpit farts\n- 0.16 feig\n- 0.16 remort\n- 0.16 combined into one super vegetable\n- 0.15 beograd\n- 0.14 strawberries and cream\n- 0.14 earthquake storms\n- 0.13 media mogul\n- 0.13 monotungstate\n- 0.13 seats in car\n- 0.12 somatologists\n- 0.11 nonaluminium"
+    },
+    {
+      "id": "coh-026",
+      "concepts": "- 0.21 interstratification\n- 0.20 midcourse\n- 0.20 papillomatous\n- 0.20 balletwear\n- 0.19 pway\n- 0.18 gram weight\n- 0.17 all fish breathe water and\n- 0.16 wine keys\n- 0.16 genuine photograph\n- 0.16 asleep first\n- 0.15 dissected maps\n- 0.15 superstylish\n- 0.14 politico economically\n- 0.13 white lipped snail\n- 0.13 marking cost\n- 0.10 lepidopterological\n- 0.05 tortoiseshell butterfly\n- 0.04 national butterfly\n- 0.02 butterfly keyboards"
+    },
+    {
+      "id": "coh-027",
+      "concepts": "- 0.18 cut purse\n- 0.16 accordian bag\n- 0.05 purse for winner\n- 0.03 money purse"
+    },
+    {
+      "id": "coh-028",
+      "concepts": "- 0.10 joe nobodies\n- 0.09 joe q public\n- 0.08 joe nobody\n- 0.08 joe jobs"
+    },
+    {
+      "id": "coh-029",
+      "concepts": "- 0.13 visual novels\n- 0.13 shabby\n- 0.11 flourishing art\n- 0.11 encaustic painting\n- 0.09 electric flower cars\n- 0.09 fairy wings\n- 0.07 underwater life beautiful\n- 0.06 watercolor\n- 0.04 bridal showers\n- 0.04 celebrate wedding\n- 0.04 wedding jewelry\n- 0.03 abstract art\n- 0.01 bridal salon\n- 0.01 transparent watercolor"
+    },
+    {
+      "id": "coh-030",
+      "concepts": "- 0.28 grudgeries\n- 0.27 isolectotype\n- 0.24 sweepable\n- 0.21 allen socket head\n- 0.20 morphophysiology\n- 0.20 political awareness\n- 0.18 blaring\n- 0.17 chais\n- 0.16 do burnouts\n- 0.16 necessary to get prescription\n- 0.16 minny\n- 0.15 panton\n- 0.15 reform bill\n- 0.14 russia germans\n- 0.14 upright bassists\n- 0.13 field of rape\n- 0.12 build better mousetrap and world will beat path to your door\n- 0.12 quinnat salmon\n- 0.12 past this village\n- 0.11 nissan infiniti"
+    },
+    {
+      "id": "coh-031",
+      "concepts": "- 0.15 coral bleaching\n- 0.07 octocoral\n- 0.04 brain corals\n- 0.02 mushroom coral"
+    },
+    {
+      "id": "coh-032",
+      "concepts": "- 0.17 mountain leaf warbler\n- 0.05 grasshopper warbler\n- 0.03 grass warbler\n- 0.01 gansu leaf warbler\n- 0.00 arctic warbler\n- 0.00 radde's warbler"
+    },
+    {
+      "id": "coh-033",
+      "concepts": "- 0.17 nissan motor\n- 0.14 country in europe\n- 0.09 russia germans\n- 0.05 swiss germans"
+    },
+    {
+      "id": "coh-034",
+      "concepts": "- 0.33 disambiguate\n- 0.21 cajuput oils\n- 0.19 begomovirus\n- 0.19 craigmont\n- 0.18 remort"
+    },
+    {
+      "id": "coh-035",
+      "concepts": "- 0.18 switchyards\n- 0.18 encaustic painting\n- 0.17 shabby\n- 0.17 beautiful flowers\n- 0.17 visual novels"
+    },
+    {
+      "id": "coh-036",
+      "concepts": "- 0.18 data access objects\n- 0.09 albarracins\n- 0.06 newfoundland and cape breton island\n- 0.06 national forest in nevada\n- 0.06 andorra\n- 0.05 vallatory\n- 0.05 grass warbler\n- 0.05 mountain scops owl\n- 0.04 cairngorms\n- 0.04 chinese leaf warbler\n- 0.04 lake baikal\n- 0.04 pale legged leaf warbler\n- 0.02 connecticut warbler\n- 0.00 aran valley"
+    },
+    {
+      "id": "coh-037",
+      "concepts": "- 0.25 train footballers\n- 0.21 phytopathology\n- 0.19 exhibitionistic\n- 0.19 perfect manuscript\n- 0.15 wheeltapper"
+    },
+    {
+      "id": "coh-038",
+      "concepts": "- 0.22 kieselgurs\n- 0.20 scary bits\n- 0.19 gardai\n- 0.18 las vegas records\n- 0.17 qatariness\n- 0.17 family winteraceae\n- 0.16 proclamation\n- 0.16 normally only in irritated questions\n- 0.15 al ain\n- 0.15 mazak\n- 0.14 cytopathicity\n- 0.14 hyperpneic\n- 0.14 smoothing implement\n- 0.13 feminine modesty\n- 0.13 jumping out of\n- 0.13 ulsterisation\n- 0.12 drummondville\n- 0.11 knockin\n- 0.11 activated sludges\n- 0.08 laughlin"
+    },
+    {
+      "id": "coh-039",
+      "concepts": "- 0.23 statistical yearbook\n- 0.21 demotivators\n- 0.18 lifetime\n- 0.18 lyric video\n- 0.15 avon catalog"
+    },
+    {
+      "id": "coh-040",
+      "concepts": "- 0.16 gardai\n- 0.14 mournes\n- 0.10 irish county\n- 0.08 northern ireland\n- 0.01 province of ireland"
+    },
+    {
+      "id": "coh-041",
+      "concepts": "- 0.21 delicate texture\n- 0.20 hydromorphone\n- 0.18 good professor\n- 0.17 e society\n- 0.16 showalterian\n- 0.16 london particular\n- 0.15 cdls\n- 0.14 tunnel muck\n- 0.14 chromocytes\n- 0.13 zeptonewtons\n- 0.13 media whores\n- 0.13 annals biographies form\n- 0.12 fenced grassy field\n- 0.12 phytopathology\n- 0.12 train footballers\n- 0.08 construction trailer\n- 0.07 school gate\n- 0.03 pro footballer"
+    },
+    {
+      "id": "coh-042",
+      "concepts": "- 0.11 tortoiseshell butterfly\n- 0.10 lepidopterological\n- 0.09 butterfly keyboard\n- 0.08 national butterfly\n- 0.05 butterfly keyboards"
+    },
+    {
+      "id": "coh-043",
+      "concepts": "- 0.19 grudgeries\n- 0.18 initiate political action\n- 0.17 allen socket head\n- 0.17 field of rape\n- 0.16 russia germans"
+    },
+    {
+      "id": "coh-044",
+      "concepts": "- 0.25 joe nobodies\n- 0.22 aol program\n- 0.20 nonpenetrative sex\n- 0.18 tellurium glance\n- 0.18 fleshpottery"
+    },
+    {
+      "id": "coh-045",
+      "concepts": "- 0.14 phytopathology\n- 0.13 train footballers\n- 0.11 digital humanities\n- 0.09 civil transport\n- 0.08 good professor\n- 0.04 nursery school bus\n- 0.04 professional society for scientist\n- 0.04 classical scholar\n- 0.03 pro footballer\n- 0.03 school of popular writing\n- 0.03 kindergarten bus\n- 0.03 professional soccer\n- 0.03 one type of professor\n- 0.02 professor's office\n- 0.01 british professor\n- 0.01 school doctor\n- 0.01 popular school sport"
+    },
+    {
+      "id": "coh-046",
+      "concepts": "- 0.19 good professor\n- 0.17 train footballers\n- 0.08 professional soccer\n- 0.04 professional football"
+    },
+    {
+      "id": "coh-047",
+      "concepts": "- 0.13 stagnant economy\n- 0.12 bugworts\n- 0.10 agnominate\n- 0.10 craigmont\n- 0.10 thorogummite\n- 0.09 hygromiid\n- 0.09 disambiguate\n- 0.08 stagnant blood\n- 0.08 disambiguatest\n- 0.07 asigmoidal\n- 0.07 degriming\n- 0.06 isigqumo\n- 0.01 agamont\n- 0.00 disambiguated"
+    },
+    {
+      "id": "coh-048",
+      "concepts": "- 0.28 disambiguate\n- 0.24 pyrgomantis signatifrons\n- 0.19 field questions afterward\n- 0.18 hand knife to\n- 0.17 hornful\n- 0.17 cajuput oils\n- 0.17 de soto\n- 0.16 craigmont\n- 0.16 negative sum\n- 0.15 glamour model\n- 0.15 remort\n- 0.15 superscaffolds\n- 0.14 curling\n- 0.14 organouranium\n- 0.13 begomovirus\n- 0.13 who commute\n- 0.12 buy christmas presents\n- 0.12 bloodgoods\n- 0.12 from east german judge\n- 0.11 cloud street"
+    },
+    {
+      "id": "coh-049",
+      "concepts": "- 0.18 grudgeries\n- 0.17 allen socket head\n- 0.17 political awareness\n- 0.15 field of rape\n- 0.15 russia germans"
+    },
+    {
+      "id": "coh-050",
+      "concepts": "- 0.17 laughlin\n- 0.11 gardai\n- 0.09 mournes\n- 0.08 real irish republican army\n- 0.08 in central saudi arabia\n- 0.07 al ain\n- 0.07 umm al quwain\n- 0.06 gaeilge\n- 0.05 irish county\n- 0.05 qatari municipality\n- 0.02 donegal\n- 0.01 northern ireland\n- 0.01 county down\n- 0.01 galway bay\n- 0.01 county armagh"
+    },
+    {
+      "id": "coh-051",
+      "concepts": "- 0.21 shabby\n- 0.21 diamorphine\n- 0.21 syndesmosis\n- 0.19 encaustic painting\n- 0.18 flye\n- 0.17 wedding festivities\n- 0.16 get soccer boots\n- 0.16 switchyards\n- 0.16 happen to hear\n- 0.16 airstruck\n- 0.16 pellars\n- 0.15 complete map\n- 0.15 acetogens\n- 0.15 autolithify\n- 0.14 belle of ball\n- 0.14 cloud seeder\n- 0.13 indicates dissatisfaction\n- 0.13 deadly problem on australian roads\n- 0.12 visual novels\n- 0.07 beautiful flowers"
+    },
+    {
+      "id": "coh-052",
+      "concepts": "- 0.21 cut purse\n- 0.16 electrochronograph\n- 0.16 touching titties\n- 0.14 cake four wheeler\n- 0.12 accordian bag"
+    },
+    {
+      "id": "coh-053",
+      "concepts": "- 0.27 latson\n- 0.25 phenomenized\n- 0.24 disequilibrates\n- 0.24 interagency\n- 0.24 touching titties\n- 0.19 cake four wheeler\n- 0.18 scopolamine\n- 0.18 wisteria pergola\n- 0.17 cut purse\n- 0.17 widely read book\n- 0.16 hemoglobin molecule\n- 0.15 shame reels\n- 0.15 molalities\n- 0.14 saint david's day\n- 0.13 total victory\n- 0.13 electrochronograph\n- 0.13 compound process\n- 0.12 accordian bag\n- 0.11 short mane\n- 0.11 merry go sorry"
+    },
+    {
+      "id": "coh-054",
+      "concepts": "- 0.25 disambiguate\n- 0.23 craigmont\n- 0.20 subtomograms\n- 0.18 stagnant blood"
+    },
+    {
+      "id": "coh-055",
+      "concepts": "- 0.13 aleksandrovite\n- 0.12 aol program\n- 0.11 josephologists\n- 0.11 nonpenetrative sex\n- 0.11 sex neutral\n- 0.10 joe six pack\n- 0.10 jcb\n- 0.10 able ratings\n- 0.07 aoi\n- 0.05 acbl\n- 0.05 joe millerism\n- 0.05 joe nobodies\n- 0.03 aosp\n- 0.02 joe nobody\n- 0.01 able official"
+    },
+    {
+      "id": "coh-056",
+      "concepts": "- 0.19 encaustic painting\n- 0.17 beautiful flowers\n- 0.15 shabby\n- 0.15 visual novels\n- 0.04 light novel"
+    },
+    {
+      "id": "coh-057",
+      "concepts": "- 0.25 embrew\n- 0.22 fence material\n- 0.21 secretolytic\n- 0.20 tassone\n- 0.20 good professor\n- 0.19 wheeltapper\n- 0.18 phytopathology\n- 0.18 digital humanities\n- 0.18 mononucleocytes\n- 0.16 turkish vans\n- 0.16 hard weeping\n- 0.16 chickie\n- 0.16 lignosulfonate\n- 0.15 names and shames\n- 0.13 reminder of days past\n- 0.13 hydromorphone\n- 0.13 professional soccer\n- 0.12 train footballers\n- 0.12 london particular\n- 0.12 quadruple test"
+    },
+    {
+      "id": "coh-058",
+      "concepts": "- 0.22 flameworking\n- 0.22 aleksandrovite\n- 0.21 coherentization\n- 0.20 organic plant matter\n- 0.20 aol program\n- 0.18 steroid nucleus\n- 0.18 cunning old man\n- 0.17 no thoroughfare\n- 0.17 jostaberry\n- 0.17 belted plaid\n- 0.16 jcb\n- 0.16 tsgirls\n- 0.15 non abducible predicate\n- 0.15 sex neutral\n- 0.14 all prefectures\n- 0.14 ocean depths\n- 0.13 xenium\n- 0.09 joe nobodies\n- 0.04 joe public\n- 0.01 joe nobody"
+    },
+    {
+      "id": "coh-059",
+      "concepts": "- 0.25 disambiguate\n- 0.22 craigmont\n- 0.17 agnominate\n- 0.03 disambiguated\n- 0.01 disambiguating"
+    },
+    {
+      "id": "coh-060",
+      "concepts": "- 0.17 aol program\n- 0.13 aoi\n- 0.12 joe nobodies\n- 0.09 joe nobody\n- 0.06 joe public"
+    },
+    {
+      "id": "coh-061",
+      "concepts": "- 0.23 audism\n- 0.21 give tinker's\n- 0.21 switchyards\n- 0.20 encaustic painting\n- 0.19 beautiful flowers\n- 0.18 parasymplesite\n- 0.18 diamorphine\n- 0.17 burningman\n- 0.17 filtering software bypass fault\n- 0.17 autostrades\n- 0.17 wedding festivities\n- 0.16 2d cir\n- 0.16 air heels\n- 0.15 become out of breath\n- 0.15 shabby\n- 0.14 hoi polloi\n- 0.14 large shoal\n- 0.14 myelotomy\n- 0.07 visual novels\n- 0.01 light novel"
+    },
+    {
+      "id": "coh-062",
+      "concepts": "- 0.20 laughlin\n- 0.17 in central saudi arabia\n- 0.12 gardai\n- 0.10 ulsterisation\n- 0.08 mournes\n- 0.04 county down\n- 0.04 northern irelanders\n- 0.04 church of ireland\n- 0.03 real irish republican army\n- 0.03 irish mythology\n- 0.02 fairly sizable irish population\n- 0.02 gaeilge\n- 0.01 eire\n- 0.01 irish county\n- 0.00 county armagh"
+    },
+    {
+      "id": "coh-063",
+      "concepts": "- 0.24 statistical yearbook\n- 0.20 demotivator\n- 0.18 lifetime\n- 0.18 cutscenes\n- 0.16 avon catalog"
+    },
+    {
+      "id": "coh-064",
+      "concepts": "- 0.38 joe nobodies\n- 0.25 commuter railway\n- 0.24 ois\n- 0.22 tellurium glance\n- 0.21 acd\n- 0.21 nonpenetrative sex\n- 0.20 theocratic republic\n- 0.18 as you wish\n- 0.18 fleshpottery\n- 0.16 stand alone machine\n- 0.15 old albanian\n- 0.15 depackaging\n- 0.15 floralturbation\n- 0.14 pieces of blotting paper\n- 0.14 raising kids\n- 0.13 titres non pris en charge croisillon\n- 0.13 actual parameters\n- 0.12 quantum soup\n- 0.12 sunbirds\n- 0.11 aol program"
+    },
+    {
+      "id": "coh-065",
+      "concepts": "- 0.24 unhappy couples\n- 0.20 tag team\n- 0.17 cheralites\n- 0.16 hydrovolcanic\n- 0.15 procedure involving two people\n- 0.15 buzbees\n- 0.14 monoribosomes\n- 0.13 railway dual gauge\n- 0.13 nickel and dime\n- 0.13 splendid food\n- 0.13 previewed movie\n- 0.12 raking together\n- 0.11 rossiters\n- 0.11 users manual\n- 0.11 senoritas\n- 0.10 2sto\n- 0.10 co founders\n- 0.09 plovers near shore\n- 0.07 tandem bicycles"
+    },
+    {
+      "id": "coh-066",
+      "concepts": "- 0.17 grudgeries\n- 0.11 sweeney todd\n- 0.10 social audit\n- 0.09 industrialised countries\n- 0.09 calluna vulgaris\n- 0.08 allen socket head\n- 0.08 socket pipe\n- 0.08 field of rape\n- 0.08 garden rodent\n- 0.07 euro nationalists\n- 0.06 nissan vehicle\n- 0.04 russia and france\n- 0.04 nissan motor\n- 0.03 country in europe\n- 0.03 russia germans\n- 0.02 nissan infiniti\n- 0.01 swiss germans"
+    },
+    {
+      "id": "coh-067",
+      "concepts": "- 0.17 zenji\n- 0.14 yero\n- 0.11 egg fu yung\n- 0.10 white matter\n- 0.09 octopoteuthids\n- 0.09 coral bleaching\n- 0.08 pseudoalbinos\n- 0.06 white hats\n- 0.04 bleeds white\n- 0.04 white sticks\n- 0.04 octocoral\n- 0.04 brain coral\n- 0.03 white boys\n- 0.02 white buds\n- 0.00 whitehats"
+    },
+    {
+      "id": "coh-068",
+      "concepts": "- 0.24 gardai\n- 0.17 al ain\n- 0.17 las vegas records\n- 0.15 ulsterisation\n- 0.14 laughlin"
+    },
+    {
+      "id": "coh-069",
+      "concepts": "- 0.25 statistical yearbook\n- 0.21 number of households\n- 0.21 lifetime\n- 0.20 diram\n- 0.19 avon catalog\n- 0.19 demotivators\n- 0.18 originless\n- 0.17 cutscenes\n- 0.16 commercial port\n- 0.16 placentophagic\n- 0.15 tendinosus\n- 0.15 be supple\n- 0.14 daguerreotyper\n- 0.14 rattle bones\n- 0.14 lyric video\n- 0.12 keep trout\n- 0.12 colewort\n- 0.12 stick in one's gizzard\n- 0.12 include respect for all world populations\n- 0.09 modus ponendo ponens"
+    },
+    {
+      "id": "coh-070",
+      "concepts": "- 0.22 gardai\n- 0.17 al ain\n- 0.16 las vegas records\n- 0.14 northern ireland\n- 0.14 laughlin"
+    },
+    {
+      "id": "coh-071",
+      "concepts": "- 0.27 balletwear\n- 0.22 good nose for wine\n- 0.20 interstratification\n- 0.19 whose ways\n- 0.19 fdi\n- 0.18 syringeability\n- 0.18 papillomatous\n- 0.17 1 esdras\n- 0.17 mount clemens\n- 0.16 sea trout\n- 0.15 hepatic coma\n- 0.15 genuine photograph\n- 0.14 dissected maps\n- 0.14 becoming richer\n- 0.14 pressurized container\n- 0.13 lagging jackets\n- 0.13 asleep first\n- 0.12 butterfly keyboard\n- 0.12 thermoluminescences\n- 0.11 national butterfly"
+    },
+    {
+      "id": "coh-072",
+      "concepts": "- 0.22 antifashionable\n- 0.21 panton\n- 0.20 grudgeries\n- 0.19 allen socket head\n- 0.18 rapping at\n- 0.17 widal test\n- 0.17 backyard rodent\n- 0.17 nissan motor\n- 0.16 physiologic ph\n- 0.16 book learned\n- 0.16 sweeney todd\n- 0.16 isolichenan\n- 0.15 messages requesting more information\n- 0.14 country in europe\n- 0.14 chequis\n- 0.14 bronchopulmonary sequestration\n- 0.14 contrarians\n- 0.03 russia germans"
+    },
+    {
+      "id": "coh-073",
+      "concepts": "- 0.32 cut purse\n- 0.26 porphyrinogenic\n- 0.23 occupied taxi\n- 0.21 nlm\n- 0.20 wisteria pergola\n- 0.19 touching titties\n- 0.19 exteriorized\n- 0.18 cakebakers\n- 0.17 shame reels\n- 0.17 andrea guarneri\n- 0.17 first meaning\n- 0.15 delco\n- 0.15 bismuth trisulfate\n- 0.15 electrochronograph\n- 0.15 agonus\n- 0.14 unsaddles\n- 0.14 important activity\n- 0.12 radiometabolic\n- 0.12 helm wind\n- 0.11 shitly"
+    },
+    {
+      "id": "coh-074",
+      "concepts": "- 0.27 butterfly keyboard\n- 0.26 colobronchial\n- 0.23 balletwear\n- 0.22 unwashed masses\n- 0.20 fdi\n- 0.19 peaceful nights sleep\n- 0.19 age without losing taste\n- 0.18 scenopinidae\n- 0.18 regionalised\n- 0.18 asymmetric meters\n- 0.17 genuine photograph\n- 0.16 abraham work\n- 0.16 superplume\n- 0.16 drinking one's glass dry\n- 0.15 hsts\n- 0.15 nero\n- 0.14 followup exam\n- 0.14 payor\n- 0.13 redcoat\n- 0.12 whismans"
+    },
+    {
+      "id": "coh-075",
+      "concepts": "- 0.19 statistical yearbook\n- 0.18 demotivators\n- 0.18 lyric video\n- 0.14 avon catalog\n- 0.10 best selling book"
+    },
+    {
+      "id": "coh-076",
+      "concepts": "- 0.27 unhappy couples\n- 0.20 tag team\n- 0.19 co founders\n- 0.17 tandem bicycles\n- 0.09 couples together"
+    },
+    {
+      "id": "coh-077",
+      "concepts": "- 0.19 national butterfly\n- 0.18 balletwear\n- 0.17 wine keys\n- 0.09 butterfly keyboard"
+    },
+    {
+      "id": "coh-078",
+      "concepts": "- 0.24 couples together\n- 0.23 plovers near shore\n- 0.21 form tag team\n- 0.19 railway dual gauge\n- 0.19 nanomedicine\n- 0.17 cheralites\n- 0.17 spitroast\n- 0.17 prior to their being properly distinguished\n- 0.16 cutensils\n- 0.16 balbises\n- 0.16 unrapt\n- 0.14 liquor thieves\n- 0.14 ferdinand and isabella\n- 0.13 hydroxycarbolic\n- 0.13 user handbook\n- 0.13 deobstructed\n- 0.13 gemini twins\n- 0.12 θα οδηγήσεισ\n- 0.12 most healthy plants\n- 0.12 zip lock"
+    },
+    {
+      "id": "coh-079",
+      "concepts": "- 0.21 backsources\n- 0.20 mountain leaf warbler\n- 0.19 largest city in nevada\n- 0.18 perished\n- 0.17 vallatory"
+    },
+    {
+      "id": "coh-080",
+      "concepts": "- 0.18 sweeney todd\n- 0.17 colza oil\n- 0.17 garden rodent\n- 0.16 vassalling\n- 0.16 ntigrams\n- 0.15 messages requesting more information\n- 0.13 nissan motor\n- 0.13 russophiles\n- 0.12 country in europe\n- 0.05 french german\n- 0.04 russianizes\n- 0.01 russian doll"
+    },
+    {
+      "id": "coh-081",
+      "concepts": "- 0.12 unhappy couples\n- 0.10 couple of lovebirds\n- 0.09 active couples\n- 0.08 matching clothing worn by couples\n- 0.08 two couples\n- 0.07 power couples\n- 0.05 outcouples\n- 0.05 dual earner couple\n- 0.03 couples\n- 0.03 couple consisting of celebrities\n- 0.01 bridal couple\n- 0.00 matching outfit for couples"
+    },
+    {
+      "id": "coh-082",
+      "concepts": "- 0.28 initiate political action\n- 0.24 grudgeries\n- 0.23 necessary to get prescription\n- 0.21 symphonise\n- 0.20 blaring\n- 0.19 allen socket head\n- 0.18 build elaborate underground dwellings\n- 0.17 panton\n- 0.17 arencibia\n- 0.16 too fat to move\n- 0.16 mammals\n- 0.16 russia germans\n- 0.16 dweeby\n- 0.15 squelchingly\n- 0.14 cut construction paper\n- 0.14 roastest\n- 0.13 nissan truck\n- 0.13 field of rape\n- 0.13 microfibrils\n- 0.12 calluna"
+    },
+    {
+      "id": "coh-083",
+      "concepts": "- 0.15 cut purse\n- 0.14 touching titties\n- 0.13 wisteria pergola\n- 0.12 chronograph\n- 0.10 hockey helmet\n- 0.10 power generator\n- 0.09 accordian bag\n- 0.03 satchel bags\n- 0.02 birkin bags\n- 0.01 put money in purse\n- 0.01 purse for winner\n- 0.00 purse store"
+    },
+    {
+      "id": "coh-084",
+      "concepts": "- 0.18 cut purse\n- 0.16 accordian bag\n- 0.05 purse for winner\n- 0.03 money purse"
+    },
+    {
+      "id": "coh-085",
+      "concepts": "- 0.22 flourishing art\n- 0.21 visual novels\n- 0.20 shabby\n- 0.18 leather case\n- 0.18 syndesmosis"
+    },
+    {
+      "id": "coh-086",
+      "concepts": "- 0.20 phytopathology\n- 0.17 good professor\n- 0.17 train footballers\n- 0.08 professional soccer\n- 0.02 professional football"
+    },
+    {
+      "id": "coh-087",
+      "concepts": "- 0.10 swiss germans\n- 0.09 european russia\n- 0.09 russia germans"
+    },
+    {
+      "id": "coh-088",
+      "concepts": "- 0.19 train footballers\n- 0.19 phytopathology\n- 0.18 good professor\n- 0.17 london particular\n- 0.16 wallpaper glue"
+    },
+    {
+      "id": "coh-089",
+      "concepts": "- 0.22 zenji\n- 0.17 early childhood development\n- 0.17 yero\n- 0.15 white blood cells\n- 0.14 coral bleaching"
+    },
+    {
+      "id": "coh-090",
+      "concepts": "- 0.26 jcb\n- 0.22 joe nobodies\n- 0.20 aleksandr scriabin\n- 0.19 sclerotal\n- 0.18 normalizing constant\n- 0.18 terbequinil\n- 0.18 flamework\n- 0.18 as nation\n- 0.17 feedback transfer functions\n- 0.17 thousand base pair\n- 0.17 organic plant matter\n- 0.17 nonpenetrative sex\n- 0.15 as much as one can\n- 0.15 old clothesmen\n- 0.15 oceanitidae\n- 0.14 aol program\n- 0.14 selfpubs\n- 0.14 tri tips\n- 0.13 slow streets\n- 0.13 put away toys"
+    },
+    {
+      "id": "coh-091",
+      "concepts": "- 0.19 fleabrain\n- 0.19 sir alexander mackenzie\n- 0.18 age matched\n- 0.17 aol program\n- 0.17 obsidionary\n- 0.17 on departure\n- 0.16 octal notation\n- 0.16 store sells kitchens\n- 0.15 no till farming\n- 0.15 nonpenetrative sex\n- 0.12 josephologists\n- 0.12 jds rs\n- 0.11 jcb\n- 0.07 joe nobodies\n- 0.06 joe six pack"
+    },
+    {
+      "id": "coh-092",
+      "concepts": "- 0.19 aol program\n- 0.19 nonpenetrative sex\n- 0.19 joe nobodies\n- 0.18 aleksandr scriabin\n- 0.17 jcb"
+    },
+    {
+      "id": "coh-093",
+      "concepts": "- 0.23 mountain leaf warbler\n- 0.21 andorra\n- 0.20 outgrossed\n- 0.20 snowbases\n- 0.18 machine word\n- 0.18 flesh injury\n- 0.18 daneman\n- 0.17 tetillids\n- 0.17 rebatch\n- 0.17 oligopolistic\n- 0.16 open source software\n- 0.16 haaf netting\n- 0.15 purées\n- 0.15 school or workplace code of conduct\n- 0.15 objection to\n- 0.14 plastic hair\n- 0.13 learning establishment\n- 0.13 leg irons\n- 0.12 found in las vegas\n- 0.11 jimcracks"
+    },
+    {
+      "id": "coh-094",
+      "concepts": "- 0.26 disambiguate\n- 0.22 hornful\n- 0.20 pyrgomantis signatifrons\n- 0.18 craigmont\n- 0.17 cajuput oils\n- 0.16 prerequisite\n- 0.15 demand better working conditions\n- 0.15 glamour model\n- 0.15 hand knife to\n- 0.15 getting around subway system\n- 0.14 fluoroketolide\n- 0.14 autoradiograms\n- 0.14 symposium\n- 0.14 wore rose colored glasses\n- 0.13 remort\n- 0.12 begomovirus\n- 0.12 eisenstaedt\n- 0.12 snowsqualls\n- 0.12 ground pot\n- 0.11 negative sum"
+    },
+    {
+      "id": "coh-095",
+      "concepts": "- 0.14 coral bleaching\n- 0.13 octopoteuthids\n- 0.07 brain coral\n- 0.03 gorgonian"
+    },
+    {
+      "id": "coh-096",
+      "concepts": "- 0.17 statistical yearbook\n- 0.12 avon catalog\n- 0.12 cutscenes\n- 0.11 lyric video\n- 0.11 demotivators\n- 0.09 best original musical or comedy score motion picture\n- 0.05 demotivator\n- 0.05 buy new book\n- 0.04 new general catalogue\n- 0.03 watch ending credits\n- 0.02 bus catalog\n- 0.02 best selling book\n- 0.01 year books"
+    },
+    {
+      "id": "coh-097",
+      "concepts": "- 0.18 mountain leaf warbler\n- 0.11 albarracins\n- 0.09 andorra\n- 0.04 andorra serra d arcs\n- 0.02 andorra la vella"
+    },
+    {
+      "id": "coh-098",
+      "concepts": "- 0.27 unhappy couples\n- 0.20 tag team\n- 0.19 co founders\n- 0.17 tandem bicycles\n- 0.09 couples together"
+    },
+    {
+      "id": "coh-099",
+      "concepts": "- 0.20 phytopathology\n- 0.17 london particular\n- 0.17 good professor\n- 0.16 train footballers\n- 0.09 professional soccer"
+    },
+    {
+      "id": "coh-100",
+      "concepts": "- 0.28 cut purse\n- 0.18 electrochronograph\n- 0.16 occupied taxi\n- 0.15 touching titties\n- 0.15 radiometabolic"
+    },
+    {
+      "id": "coh-101",
+      "concepts": "- 0.20 statistical yearbook\n- 0.19 lyric video\n- 0.16 demotivators\n- 0.13 best selling book\n- 0.04 demotivator"
+    },
+    {
+      "id": "coh-102",
+      "concepts": "- 0.21 zenji\n- 0.21 coral bleaching\n- 0.18 wood drakes\n- 0.18 early childhood development\n- 0.17 yero"
+    },
+    {
+      "id": "coh-103",
+      "concepts": "- 0.34 couples together\n- 0.20 plovers near shore\n- 0.19 gemini twins\n- 0.19 prior to their being properly distinguished\n- 0.17 balbises"
+    },
+    {
+      "id": "coh-104",
+      "concepts": "- 0.27 butterfly keyboard\n- 0.20 balletwear\n- 0.19 age without losing taste\n- 0.18 regionalised\n- 0.17 unwashed masses"
+    },
+    {
+      "id": "coh-105",
+      "concepts": "- 0.22 early childhood development\n- 0.21 epistases\n- 0.19 overmoulded\n- 0.18 hattusa\n- 0.18 zenji\n- 0.18 white grafts\n- 0.17 modulino\n- 0.17 yero\n- 0.16 spinning yarn\n- 0.16 adron\n- 0.15 coral bleaching\n- 0.15 all or nothing gambler\n- 0.14 liquefacient\n- 0.14 gay chicken\n- 0.14 pimping\n- 0.14 headcounts\n- 0.13 person from dominica\n- 0.12 binary blob\n- 0.09 wood drakes\n- 0.06 white blood cells"
+    },
+    {
+      "id": "coh-106",
+      "concepts": "- 0.12 hockey helmet\n- 0.12 cutting cake\n- 0.11 accordian bag\n- 0.09 cut purse\n- 0.07 satchel bags\n- 0.04 sliced cake\n- 0.03 purse store\n- 0.03 purse for winner\n- 0.02 jade purse\n- 0.01 put money in purse\n- 0.01 prison purse\n- 0.01 boston bag\n- 0.01 birkin bag"
+    },
+    {
+      "id": "coh-107",
+      "concepts": "- 0.27 al ain\n- 0.24 gardai\n- 0.24 las vegas records\n- 0.20 brush attachment\n- 0.20 snigglings\n- 0.19 creepified\n- 0.18 knock out hore\n- 0.18 msa\n- 0.16 islamicness\n- 0.16 toy building blocks\n- 0.16 south of pennsylvania\n- 0.16 factor in\n- 0.16 ulsterisation\n- 0.15 hypothetical questions\n- 0.15 cod fishing\n- 0.14 geokinesis\n- 0.14 panner's disease\n- 0.13 iduronates\n- 0.12 precipitously\n- 0.11 regarding workplace etc"
+    },
+    {
+      "id": "coh-108",
+      "concepts": "- 0.26 good professor\n- 0.20 self mutilation\n- 0.19 eb\n- 0.19 secretolytic\n- 0.18 club hopped\n- 0.18 landborne\n- 0.18 privies\n- 0.18 london particular\n- 0.16 bissel trucks\n- 0.15 baby's tears\n- 0.15 wallpaper glue\n- 0.15 pasture used for grazing horses\n- 0.15 decompression schedule\n- 0.14 showalterian\n- 0.14 chromotypes\n- 0.14 mobile showroom\n- 0.13 docosahexenoate\n- 0.13 undemocratizes\n- 0.10 train footballers\n- 0.09 phytopathology"
+    },
+    {
+      "id": "coh-109",
+      "concepts": "- 0.21 good nose for wine\n- 0.21 balletwear\n- 0.19 interstratification\n- 0.16 national butterfly\n- 0.12 butterfly keyboard"
+    },
+    {
+      "id": "coh-110",
+      "concepts": "- 0.33 disambiguate\n- 0.21 cajuput oils\n- 0.19 begomovirus\n- 0.19 craigmont\n- 0.18 remort"
+    },
+    {
+      "id": "coh-111",
+      "concepts": "- 0.26 perished\n- 0.24 strengthening legs\n- 0.23 backsources\n- 0.23 largest city in nevada\n- 0.23 mountain leaf warbler\n- 0.21 dajid\n- 0.19 humanics\n- 0.19 stemloop\n- 0.19 extradictionary\n- 0.17 vallatory\n- 0.17 whitefaces\n- 0.16 crystal sugar\n- 0.15 fan lobster\n- 0.15 or plastic\n- 0.14 aragon\n- 0.14 organotechnetium\n- 0.14 folliculitis barbæ\n- 0.13 telling on\n- 0.12 gossipry\n- 0.12 fine clothing"
+    },
+    {
+      "id": "coh-112",
+      "concepts": "- 0.21 mountain leaf warbler\n- 0.02 gansu leaf warbler\n- 0.00 japanese leaf warbler"
+    },
+    {
+      "id": "coh-113",
+      "concepts": "- 0.17 visual novels\n- 0.16 encaustic painting\n- 0.14 fairy wings\n- 0.12 flourishing art\n- 0.12 beautiful flowers"
+    },
+    {
+      "id": "coh-114",
+      "concepts": "- 0.20 unhappy couples\n- 0.13 active couples\n- 0.12 power couples\n- 0.09 couples\n- 0.07 couples together"
+    },
+    {
+      "id": "coh-115",
+      "concepts": "- 0.20 unhappy couples\n- 0.13 active couples\n- 0.12 power couples\n- 0.09 couples\n- 0.07 couples together"
+    },
+    {
+      "id": "coh-116",
+      "concepts": "- 0.20 certification prerequisite\n- 0.19 war turmoil\n- 0.18 handyman tool\n- 0.17 on opposite sides of australia\n- 0.16 carangoids\n- 0.16 subtomograms\n- 0.16 notoungulate\n- 0.15 glamour model\n- 0.15 textile\n- 0.13 bergamot\n- 0.12 iwamoto\n- 0.12 disambiguate\n- 0.11 stagnant blood\n- 0.11 berquist\n- 0.10 hognut\n- 0.10 figuratively of texts words etc\n- 0.09 asigmoidal\n- 0.09 degriming\n- 0.08 craigmont"
+    },
+    {
+      "id": "coh-117",
+      "concepts": "- 0.30 statistical yearbook\n- 0.26 lifetime\n- 0.20 demotivator\n- 0.19 cutscenes\n- 0.19 albuminised\n- 0.18 deadlegs\n- 0.18 want to protect country\n- 0.16 avon catalog\n- 0.16 other fish in sea\n- 0.15 forcipiger\n- 0.14 modus ponendo ponens\n- 0.14 be supple\n- 0.14 glucoronosyl\n- 0.13 number of households\n- 0.13 chapathi\n- 0.12 schematic\n- 0.12 bridle bell\n- 0.12 great acts\n- 0.11 trichuriases\n- 0.11 handwringings"
+    },
+    {
+      "id": "coh-118",
+      "concepts": "- 0.21 mountain leaf warbler\n- 0.02 gansu leaf warbler\n- 0.00 japanese leaf warbler"
+    },
+    {
+      "id": "coh-119",
+      "concepts": "- 0.19 tag team\n- 0.18 unhappy couples\n- 0.15 plovers near shore\n- 0.14 senoritas\n- 0.13 co founders\n- 0.11 procedure involving two people\n- 0.11 dobles\n- 0.11 tandem bicycles\n- 0.08 king and queen or queen and prince consort\n- 0.04 active couples\n- 0.04 couples do\n- 0.03 matching outfit for couples\n- 0.02 commitment couples\n- 0.01 two couples"
+    }
+  ]
+}

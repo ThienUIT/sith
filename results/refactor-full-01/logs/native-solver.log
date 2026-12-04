@@ -1,0 +1,9 @@
+
+2026-12-04T03:47:30.967637+00:00 D:\CodingFunny\SITH\reports\reproduction-validation\venv\Scripts\python.exe -B reproduction/modules/fidelity/build_nnls.py D:\CodingFunny\SITH\results\refactor-full-01\work/solver/coordinate_descent.dll
+**********************************************************************
+** Visual Studio 2026 Developer Command Prompt v18.8.2
+** Copyright (c) 2026 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+coordinate_descent.c
+   Creating library coordinate_descent.lib and object coordinate_descent.exp
